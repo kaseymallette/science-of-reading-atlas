@@ -222,6 +222,16 @@ Each document will retain the following metadata:
 
 Downloaded source files are not redistributed in this repository. The SHA-256 hash identifies the exact file analyzed.
 
+### 2.8 Conceptual Supplement
+
+A supplemental scholarly corpus of 50 conceptual articles (document IDs `SCC-001` onward) is collected separately from the main scholarly corpus, so that analyses can be run with and without it.
+
+- **Inclusion:** conceptual, theoretical, review, or commentary articles (including narrative research reviews, position papers, and critiques) whose main subject is the science of reading: its research base, its definition, the debates about it, or its implications for teaching beginning readers (prekindergarten through grade 3), including reading policy and teacher preparation. Authors may be from any country, because commentary is written from the author's own perspective; the main scholarly corpus remains limited to U.S. studies.
+- **Exclusion:** empirical studies (these belong to the main scholarly corpus), statistical meta-analyses, short editorials, issue introductions, columns, interviews, book reviews, conference abstracts, corrections, dissertations, articles mainly about adolescent or adult reading, and articles under 8 pages.
+- **Search:** OpenAlex journal articles in English, 2016–2025, with `"science of reading"` in the title or abstract, in peer-reviewed sources (DOAJ or OpenAlex core), with no open-access or country filter (195 candidates). There is no per-year quota.
+- **Researcher-selected articles:** seven articles were chosen by the researchers before seeded selection (`SCC-001` to `SCC-007`): five from the *Reading Research Quarterly* science of reading special issue (2020–2021), Reinking et al. (2023), and Castles, Rastle, and Nation (2018). The last does not match the search phrase and was added by the researchers.
+- **Seeded selection:** the remaining candidates are sorted by normalized source URL, shuffled with `random.Random(42)`, and screened in that order until the corpus reaches 50. Open-access articles are screened on full text. Paywalled articles are screened on their abstract; those that pass are retrieved manually by the researchers (`data/manual_retrieval_conceptual.csv`) and screened again on full text.
+
 ## 3. Text Processing
 
 ### 3.1 Text Extraction
