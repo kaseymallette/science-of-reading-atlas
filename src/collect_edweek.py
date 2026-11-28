@@ -45,6 +45,11 @@ PHRASES = [
     "reading instruction", "early literacy", "science of reading",
     # National Reading Panel components
     "phonemic awareness", "phonics", "reading fluency", "vocabulary", "reading comprehension",
+    # Extended subject areas (same phrases as the scholarly search groups)
+    "oral language", "reading motivation", "reading engagement",
+    "english learners", "english language learners", "dual language learners", "bilingual",
+    "reading assessment", "reading screening", "progress monitoring",
+    "writing instruction", "spelling instruction", "spelling",
 ]
 INVENTORY = INVENTORY_DIR / CORPUS / "edweek.json"
 

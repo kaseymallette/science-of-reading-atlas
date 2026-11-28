@@ -33,10 +33,16 @@ CORPUS_RULES = {
         "commentary, op-eds, letters, sponsored content, and advertisements are NOT eligible."
     ),
     "legislation": (
-        "It is an enacted bill whose primary purpose concerns reading or literacy. Enactment "
-        "has already been verified from source metadata. Budget, appropriations, and omnibus "
-        "bills, and other bills whose main purpose is not reading or literacy, are NOT eligible "
-        "even if they contain reading-related provisions. Failed or pending bills are NOT eligible."
+        "It is an enacted bill that concerns reading or literacy. Enactment has already been "
+        "verified from source metadata. A bill is eligible if its primary purpose is reading or "
+        "literacy (including dyslexia and reading-difficulty bills), OR if it contains a named or "
+        "substantive reading or literacy act or part (for example, a \"Reads Act\" or \"Right to "
+        "Read Act\") even when that part sits inside a larger or omnibus bill. For legislation, "
+        "the K–3 condition is met if the bill's reading provisions apply to students in "
+        "kindergarten through grade 3, even if they also apply to other grades. Budget and "
+        "appropriations bills that only fund programs without setting reading policy, and bills "
+        "whose reading provisions are only incidental, are NOT eligible. Failed or pending bills "
+        "are NOT eligible."
     ),
     "agency": (
         "It is an official instructional standard, regulation, or literacy guidance document "
@@ -50,13 +56,13 @@ RESPONSE_FORMAT = """Respond with JSON only:
 _client: OpenAI | None = None
 
 
-def screen(corpus: str, title: str, text: str) -> dict:
+def screen(corpus: str, title: str, text: str, max_chars: int = MAX_CHARS) -> dict:
     """Return {"eligible": bool, "criterion": str, "reason": str, "model": str}."""
     global _client
     if _client is None:
         _client = OpenAI()
     system = COMMON.format(corpus_rule=CORPUS_RULES[corpus]) + "\n\n" + RESPONSE_FORMAT
-    user = f"Screen this document and respond in JSON.\n\nTitle: {title}\n\nText:\n{text[:MAX_CHARS]}"
+    user = f"Screen this document and respond in JSON.\n\nTitle: {title}\n\nText:\n{text[:max_chars]}"
     resp = _client.responses.create(
         model=MODEL,
         instructions=system,

@@ -116,7 +116,7 @@ Corpus-specific inclusion and exclusion criteria:
 |---|---|---|
 | Scholarly research | Peer-reviewed empirical journal articles | Editorials, dissertations, literature reviews |
 | Popular press | Reported articles concerning reading instruction | Opinion pieces, advertisements |
-| State legislation | Enacted bills whose primary purpose concerns reading or literacy | Failed or pending bills; budget, appropriations, and omnibus bills, and other bills whose main purpose is not reading or literacy |
+| State legislation | Enacted bills whose primary purpose is reading or literacy (including dyslexia bills), or that contain a named or substantive reading act or part (such as a "Reads Act"), even within a larger bill; reading provisions must apply to K–3 | Failed or pending bills; budget and appropriations bills that only fund programs; bills whose reading provisions are incidental |
 | State educational agencies | Official instructional standards, regulations, and literacy guidance | Unofficial third-party summaries |
 
 ### 1.4 Search Strategy
@@ -142,7 +142,7 @@ All searches are run once, and the search date is recorded.
 | Assessment | `"reading assessment" OR "reading screening" OR "progress monitoring"` |
 | Writing and spelling | `"writing instruction" OR "spelling instruction" OR spelling` |
 
-**Popular press (Education Week).** The inventory consists of Education Week articles listed in its public sitemap whose headline contains `"reading instruction"`, `"early literacy"`, `"science of reading"`, or one of the five National Reading Panel components: `"phonemic awareness"`, `"phonics"`, `"reading fluency"`, `"vocabulary"`, or `"reading comprehension"`. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
+**Popular press (Education Week).** The inventory consists of Education Week articles listed in its public sitemap whose headline contains `"reading instruction"`, `"early literacy"`, `"science of reading"`, or a phrase for one of the ten subject areas, matching the scholarly search groups: `"phonemic awareness"`, `"phonics"`, `"reading fluency"`, `"vocabulary"`, `"reading comprehension"`, `"oral language"`, `"reading motivation"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"reading assessment"`, `"reading screening"`, `"progress monitoring"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
 
 **State legislation (Shanker Institute).** Each state's inventory consists of the enacted laws listed for that state in the Albert Shanker Institute's Survey of State Reading Legislation, retrieved from its "State View" sheet on Tableau Public with requests spaced 10 seconds apart per Tableau Public's crawl delay. The bill text used is the PDF linked for each law in the Shanker database.
 
@@ -171,7 +171,7 @@ For scholarly research, accessible full text means a PDF that yields at least 5,
 
 For popular press, accessible full text means the article page yields at least 2,000 characters of extracted text without authentication.
 
-For state legislation, accessible full text means the bill text PDF linked in the Shanker database yields at least 1,000 characters of extractable text.
+For state legislation, accessible full text means the bill text PDF linked in the Shanker database yields at least 1,000 characters of extractable text. Bills longer than 40,000 characters are screened on an excerpt: the first 4,000 characters plus every passage mentioning reading or literacy, each with six lines of context, capped at 40,000 characters.
 
 The remaining criteria (K–3 relevance, empirical versus review articles, and reported versus opinion articles) are screened by an OpenAI language model (`gpt-6.1-sol`, medium reasoning effort) against the inclusion criteria in Section 1.3. A document concerns K–3 reading if its primary focus is children in kindergarten through grade 3 or beginning readers. For empirical studies, participants and reading outcomes must be in prekindergarten through grade 3; studies that use early measures only to predict reading in grade 4 or later are excluded. Borderline documents are excluded.
 

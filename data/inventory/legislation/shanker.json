@@ -1,0 +1,3812 @@
+{
+ "corpus": "legislation",
+ "source": "Albert Shanker Institute, Survey of State Reading Legislation",
+ "url": "https://public.tableau.com/views/SurveyofStateReadingLegislation/StateView.csv",
+ "search_date": "2026-11-28T08:59:02+00:00",
+ "count": 463,
+ "states": {
+  "Alabama": [
+   {
+    "bill": "HB 135",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Students of Diverse Backgrounds, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/13jiRJLxTQzWJ-5y6U0WFGadnJbbXLb7s/view?usp=drive_link",
+    "drive_id": "13jiRJLxTQzWJ-5y6U0WFGadnJbbXLb7s"
+   },
+   {
+    "bill": "HB 145",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/15-OOcpH4IN_2o9xP2mgZz1miKiQAvqjz/view?usp=drive_link",
+    "drive_id": "15-OOcpH4IN_2o9xP2mgZz1miKiQAvqjz"
+   },
+   {
+    "bill": "HB 187",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1rNbtSum_W-8L5XGG3k6c2IYQJqyCwO6l/view?usp=drive_link",
+    "drive_id": "1rNbtSum_W-8L5XGG3k6c2IYQJqyCwO6l"
+   },
+   {
+    "bill": "HB 220",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Family Engagement, Professional Development, Reading Plan, School Leadership, Summer Program, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1M-lcvps06cANJv7s_ly8zEzdSR2RCljx/view?usp=drive_link",
+    "drive_id": "1M-lcvps06cANJv7s_ly8zEzdSR2RCljx"
+   },
+   {
+    "bill": "HB 388",
+    "enacted_year": "2019",
+    "flagship": true,
+    "priority_areas": "Assessment, Curriculum, Students with Dyslexia, Professional Development, Reading Plan, School Leadership, Summer Program, Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1BfoWVkaK6ag4PF5S7X9lbHIc9-yKK-Ys/view?usp=drive_link",
+    "drive_id": "1BfoWVkaK6ag4PF5S7X9lbHIc9-yKK-Ys"
+   },
+   {
+    "bill": "HB 430",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1fTEGVblM9faMdDdaGRBC-633jqHZbS32/view?usp=drive_link",
+    "drive_id": "1fTEGVblM9faMdDdaGRBC-633jqHZbS32"
+   },
+   {
+    "bill": "SB 48",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1N-l4yTYKAjhkMOPYaNkXrBvPyDTEraeN/view?usp=drive_link",
+    "drive_id": "1N-l4yTYKAjhkMOPYaNkXrBvPyDTEraeN"
+   },
+   {
+    "bill": "SB 112",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "After School Program, Summer Program",
+    "text_url": "https://drive.google.com/file/d/1zwmkwvHRM9DZJb7HuafnLFW8A4fSsIIR/view?usp=drive_link",
+    "drive_id": "1zwmkwvHRM9DZJb7HuafnLFW8A4fSsIIR"
+   },
+   {
+    "bill": "SB 189",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Students of Diverse Backgrounds, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/194wDvTywzfjBM-Mj9k1rp7lNHlhkVu9a/view?usp=drive_link",
+    "drive_id": "194wDvTywzfjBM-Mj9k1rp7lNHlhkVu9a"
+   },
+   {
+    "bill": "SB 199",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1XzLFr-XXUEkEAcAYBs2rfacmF9-sJ0mf/view?usp=drive_link",
+    "drive_id": "1XzLFr-XXUEkEAcAYBs2rfacmF9-sJ0mf"
+   },
+   {
+    "bill": "SB 200",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Students of Diverse Backgrounds, Curriculum, Students with Dyslexia, Family Engagement, Reading Plan, Summer Program",
+    "text_url": "https://drive.google.com/file/d/1D_WdVyQzc5dfzg9hMViuRdDXTT8H0xBN/view?usp=drive_link",
+    "drive_id": "1D_WdVyQzc5dfzg9hMViuRdDXTT8H0xBN"
+   },
+   {
+    "bill": "SB 280",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1Cy96PZJ48Kb0F76ryawdbwIx4bITemtl/view?usp=drive_link",
+    "drive_id": "1Cy96PZJ48Kb0F76ryawdbwIx4bITemtl"
+   },
+   {
+    "bill": "SB 300",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1naasvhmtX5KMjEQTDQEGZYqTfoJzuKVU/view?usp=drive_link",
+    "drive_id": "1naasvhmtX5KMjEQTDQEGZYqTfoJzuKVU"
+   }
+  ],
+  "Alaska": [
+   {
+    "bill": "HB 114",
+    "enacted_year": "2022",
+    "flagship": true,
+    "priority_areas": "Assessment, Multilingual Students, Community Engagement, Students of Diverse Backgrounds, Curriculum, Students with Dyslexia, Family Engagement, Professional Development, Reading Plan, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1WeR2BFXEqEVSKhcAAQXWVtog_iGhKcVp/view?usp=drive_link",
+    "drive_id": "1WeR2BFXEqEVSKhcAAQXWVtog_iGhKcVp"
+   }
+  ],
+  "Arizona": [
+   {
+    "bill": "HB 2026",
+    "enacted_year": "2022",
+    "flagship": true,
+    "priority_areas": "Curriculum, Students with Dyslexia, Professional Development, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/14ftr3yopBMgx696-dj3u0sKnhaG9Y_Mv/view?usp=drive_link",
+    "drive_id": "14ftr3yopBMgx696-dj3u0sKnhaG9Y_Mv"
+   },
+   {
+    "bill": "HB 2060",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1tIqf32ToBkg8uqF5Mesilvix3V-nIFsY/view?usp=drive_link",
+    "drive_id": "1tIqf32ToBkg8uqF5Mesilvix3V-nIFsY"
+   },
+   {
+    "bill": "HB 2083",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1HxzqHDQq_Dw_ClEnQOuIV-t1ZAiulSwF/view?usp=drive_link",
+    "drive_id": "1HxzqHDQq_Dw_ClEnQOuIV-t1ZAiulSwF"
+   },
+   {
+    "bill": "HB 2906",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Family Engagement, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1tXrC0ELjg4Wjh4w14RjwVuBf97uCJtXM/view?usp=drive_link",
+    "drive_id": "1tXrC0ELjg4Wjh4w14RjwVuBf97uCJtXM"
+   },
+   {
+    "bill": "SB 1071",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1urguB-UYrAjsigKKGj8KiDrcE8guocxx/view?usp=drive_link",
+    "drive_id": "1urguB-UYrAjsigKKGj8KiDrcE8guocxx"
+   },
+   {
+    "bill": "SB 1159",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Professional Development, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1GFzvgLKAFCnU3TeXXndxJWVGn9c72GuK/view?usp=drive_link",
+    "drive_id": "1GFzvgLKAFCnU3TeXXndxJWVGn9c72GuK"
+   },
+   {
+    "bill": "SB 1318",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Curriculum, Students with Dyslexia, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1hjRfvwvrhYO_EbLMPuwRnB6qG2BBCl9G/view?usp=drive_link",
+    "drive_id": "1hjRfvwvrhYO_EbLMPuwRnB6qG2BBCl9G"
+   },
+   {
+    "bill": "SB 1404",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Multilingual Students",
+    "text_url": "https://drive.google.com/file/d/17JGeeXVwoqqz1H3VfcnRZJ7ZXOGWX2oj/view?usp=drive_link",
+    "drive_id": "17JGeeXVwoqqz1H3VfcnRZJ7ZXOGWX2oj"
+   },
+   {
+    "bill": "SB 1502",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/10-QuiRLYy_NNLNRO6jF6eOLlIQdNqiRJ/view?usp=drive_link",
+    "drive_id": "10-QuiRLYy_NNLNRO6jF6eOLlIQdNqiRJ"
+   },
+   {
+    "bill": "SB 1572",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Curriculum, Students with Dyslexia, Professional Development, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1AHn-lsYKhmHKRGIMcOuwY3ZeQ3yawygY/view?usp=drive_link",
+    "drive_id": "1AHn-lsYKhmHKRGIMcOuwY3ZeQ3yawygY"
+   },
+   {
+    "bill": "SB 1636",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Multilingual Students, Students with Dyslexia, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1rd6Gw9P3-Xweyh0NxjtGLMpmtf75irh5/view?usp=drive_link",
+    "drive_id": "1rd6Gw9P3-Xweyh0NxjtGLMpmtf75irh5"
+   },
+   {
+    "bill": "SB 1720",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1up3USii9g_5K-Fi-QBS2U7Ley5gcVRKT/view?usp=drive_link",
+    "drive_id": "1up3USii9g_5K-Fi-QBS2U7Ley5gcVRKT"
+   },
+   {
+    "bill": "SB 1735",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1WX9M9m4Y5Rb8ygzlFsVtawWJpfzQDzDR/view?usp=drive_link",
+    "drive_id": "1WX9M9m4Y5Rb8ygzlFsVtawWJpfzQDzDR"
+   }
+  ],
+  "Arkansas": [
+   {
+    "bill": "HB 1512",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1hZzFKF5I1YnnXphT7vYwytA7cLQBxXW-/view?usp=drive_link",
+    "drive_id": "1hZzFKF5I1YnnXphT7vYwytA7cLQBxXW-"
+   },
+   {
+    "bill": "HB 1609",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1kPU0ryarIvBz07zRDS2_Owyazjhf8pSX/view?usp=drive_link",
+    "drive_id": "1kPU0ryarIvBz07zRDS2_Owyazjhf8pSX"
+   },
+   {
+    "bill": "HB 1763",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1aVa1j3mRvq02TlvX6YEmIJZ4BfOAsUtM/view?usp=drive_link",
+    "drive_id": "1aVa1j3mRvq02TlvX6YEmIJZ4BfOAsUtM"
+   },
+   {
+    "bill": "HB 1891",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Professional Development",
+    "text_url": "https://drive.google.com/file/d/147M6-ORdb3t66vIscUFZOYQipyfOKuYN/view?usp=drive_link",
+    "drive_id": "147M6-ORdb3t66vIscUFZOYQipyfOKuYN"
+   },
+   {
+    "bill": "HB 1938",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/10eeWZWLFyC-MRurNLtFnzHRBWJv6Yv7_/view?usp=drive_link",
+    "drive_id": "10eeWZWLFyC-MRurNLtFnzHRBWJv6Yv7_"
+   },
+   {
+    "bill": "SB 62",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1kxDXA7FwmPUulvZJy2ZXsHt_8If1W4ZB/view?usp=drive_link",
+    "drive_id": "1kxDXA7FwmPUulvZJy2ZXsHt_8If1W4ZB"
+   },
+   {
+    "bill": "SB 153",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Curriculum, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1E40iNSfPpBExM-K0QZEprQ0fHtDqId4L/view?usp=drive_link",
+    "drive_id": "1E40iNSfPpBExM-K0QZEprQ0fHtDqId4L"
+   },
+   {
+    "bill": "SB 206",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Curriculum, Tutoring",
+    "text_url": "https://drive.google.com/file/d/172PfMc5yGuCOyxJpIW1t7fS0VzbiHfom/view?usp=drive_link",
+    "drive_id": "172PfMc5yGuCOyxJpIW1t7fS0VzbiHfom"
+   },
+   {
+    "bill": "SB 246",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1nf1c9ect5_jcwleRnyKj6Pcz0WyXvv3z/view?usp=drive_link",
+    "drive_id": "1nf1c9ect5_jcwleRnyKj6Pcz0WyXvv3z"
+   },
+   {
+    "bill": "SB 294",
+    "enacted_year": "2023",
+    "flagship": true,
+    "priority_areas": "Coaching, Students with Dyslexia, Family Engagement, Professional Development, Reading Plan, School Leadership, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1HYQhPRT5E5I8WxnM-FahhSIBVpFMvvs3/view?usp=drive_link",
+    "drive_id": "1HYQhPRT5E5I8WxnM-FahhSIBVpFMvvs3"
+   },
+   {
+    "bill": "SB 349",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1odh-Un07Mzu27jkeXposLEOCYXy3ZDMd/view?usp=drive_link",
+    "drive_id": "1odh-Un07Mzu27jkeXposLEOCYXy3ZDMd"
+   },
+   {
+    "bill": "SB 358",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/10gBpTUIKmMVPnOIq5-4d37175t9Fc4eZ/view?usp=drive_link",
+    "drive_id": "10gBpTUIKmMVPnOIq5-4d37175t9Fc4eZ"
+   },
+   {
+    "bill": "SB 416",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Community Engagement",
+    "text_url": "https://drive.google.com/file/d/1TQQbAZ91BlZcMrKvFI1Aplcs_rdAqf-L/view?usp=drive_link",
+    "drive_id": "1TQQbAZ91BlZcMrKvFI1Aplcs_rdAqf-L"
+   },
+   {
+    "bill": "SB 502",
+    "enacted_year": "2017",
+    "flagship": true,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1wVL59rXI7TosFtSnq_2gehvIoVuNvyG8/view?usp=drive_link",
+    "drive_id": "1wVL59rXI7TosFtSnq_2gehvIoVuNvyG8"
+   },
+   {
+    "bill": "SB 571",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/1E7F-9_ri8Y4akLICk4I11z9tIhrgjFJr/view?usp=drive_link",
+    "drive_id": "1E7F-9_ri8Y4akLICk4I11z9tIhrgjFJr"
+   },
+   {
+    "bill": "SB 603",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1CHIsXyMv7SsfU9MWY7FaUKdm-A2APnkO/view?usp=drive_link",
+    "drive_id": "1CHIsXyMv7SsfU9MWY7FaUKdm-A2APnkO"
+   },
+   {
+    "bill": "SB 677",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1oOD3aI2OzSE9pR6NcNMBUXhRdKBfuCe3/view?usp=drive_link",
+    "drive_id": "1oOD3aI2OzSE9pR6NcNMBUXhRdKBfuCe3"
+   }
+  ],
+  "California": [
+   {
+    "bill": "AB 100",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1xFOCtglnH9g6HAGtHtxnDaCROhzHN1_H/view?usp=drive_link",
+    "drive_id": "1xFOCtglnH9g6HAGtHtxnDaCROhzHN1_H"
+   },
+   {
+    "bill": "AB 107",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1Kf_D-2Obgw9X2izb_K5S5LwIx748K7qf/view?usp=drive_link",
+    "drive_id": "1Kf_D-2Obgw9X2izb_K5S5LwIx748K7qf"
+   },
+   {
+    "bill": "AB 121",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Multilingual Students, Coaching, Family Engagement, Professional Development, School Leadership, Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/104kfFbOjih_EeKLTM86C68ihb7BXQCLf/view?usp=drive_link",
+    "drive_id": "104kfFbOjih_EeKLTM86C68ihb7BXQCLf"
+   },
+   {
+    "bill": "AB 130",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Multilingual Students, Students of Diverse Backgrounds, Students with Dyslexia, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1RuYHWlGhXu4ekR_EGtBemrteLBW-WSkP/view?usp=drive_link",
+    "drive_id": "1RuYHWlGhXu4ekR_EGtBemrteLBW-WSkP"
+   },
+   {
+    "bill": "AB 178",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Family Engagement",
+    "text_url": "https://drive.google.com/file/d/13RhPo-O85L4RfOT-ciSX6kwgQV7IxZ4O/view?usp=drive_link",
+    "drive_id": "13RhPo-O85L4RfOT-ciSX6kwgQV7IxZ4O"
+   },
+   {
+    "bill": "AB 181",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "After School Program, Assessment, Multilingual Students, Coaching, Community Engagement, Students of Diverse Backgrounds, Curriculum, Students with Dyslexia, Family Engagement, Professional Development, School Leadership, Summer Program, Reading Specialist, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1N09MwiTHAlQOzkgGEBQvR2IZhySMtOWh/view?usp=drive_link",
+    "drive_id": "1N09MwiTHAlQOzkgGEBQvR2IZhySMtOWh"
+   },
+   {
+    "bill": "AB 320",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Students of Diverse Backgrounds, Family Engagement, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1bjyEaONEVf3Yon49Tt0UguKSLsEJh3A2/view?usp=drive_link",
+    "drive_id": "1bjyEaONEVf3Yon49Tt0UguKSLsEJh3A2"
+   },
+   {
+    "bill": "AB 1034",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/13KPrthP95bi_o907sF4UVduy0dCcpY-U/view?usp=drive_link",
+    "drive_id": "13KPrthP95bi_o907sF4UVduy0dCcpY-U"
+   },
+   {
+    "bill": "AB 1454",
+    "enacted_year": "2025",
+    "flagship": true,
+    "priority_areas": "Multilingual Students, Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1Dwp3IOllYCjaBPPzoyYsYKHGTCSHTxIL/view?usp=drive_link",
+    "drive_id": "1Dwp3IOllYCjaBPPzoyYsYKHGTCSHTxIL"
+   },
+   {
+    "bill": "AB 2268",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Multilingual Students",
+    "text_url": "https://drive.google.com/file/d/1DCb5ckD-xEDlSdwnjuCQGBv-KSoRt7Os/view?usp=drive_link",
+    "drive_id": "1DCb5ckD-xEDlSdwnjuCQGBv-KSoRt7Os"
+   },
+   {
+    "bill": "SB 98",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment, Multilingual Students, Curriculum, Students with Dyslexia, Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1QCXF6aM6Jv7RaZUmsk0HepOigNm1fRsh/view?usp=drive_link",
+    "drive_id": "1QCXF6aM6Jv7RaZUmsk0HepOigNm1fRsh"
+   },
+   {
+    "bill": "SB 101",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1U4Fp2mQweG7h4RFsFhz5In2mbB9TKeNs/view?usp=drive_link",
+    "drive_id": "1U4Fp2mQweG7h4RFsFhz5In2mbB9TKeNs"
+   },
+   {
+    "bill": "SB 114",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Multilingual Students, Coaching, Students of Diverse Backgrounds, Curriculum, Students with Dyslexia, Family Engagement, Reading Plan, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/10OB60A35xkrgksH49rFwuMOY0ZA6pk4Y/view?usp=drive_link",
+    "drive_id": "10OB60A35xkrgksH49rFwuMOY0ZA6pk4Y"
+   },
+   {
+    "bill": "SB 117",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1Slq802d-5wdHe4nSTWCPOpR2JG7XpPoY/view?usp=drive_link",
+    "drive_id": "1Slq802d-5wdHe4nSTWCPOpR2JG7XpPoY"
+   },
+   {
+    "bill": "SB 147",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/1hjN1CKM4yn13m-nDuxClGEgJ1sV81zq2/view?usp=drive_link",
+    "drive_id": "1hjN1CKM4yn13m-nDuxClGEgJ1sV81zq2"
+   },
+   {
+    "bill": "SB 153",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students of Diverse Backgrounds, Students with Dyslexia, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1v15au0tbo7OSnCNMuCNWDWXbzwosB5RH/view?usp=drive_link",
+    "drive_id": "1v15au0tbo7OSnCNMuCNWDWXbzwosB5RH"
+   },
+   {
+    "bill": "SB 170",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Community Engagement, Students of Diverse Backgrounds, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1rn_c7ON_QSfR4q_XAQiBRK2KvO1d28Xm/view?usp=drive_link",
+    "drive_id": "1rn_c7ON_QSfR4q_XAQiBRK2KvO1d28Xm"
+   },
+   {
+    "bill": "SB 488",
+    "enacted_year": "2021",
+    "flagship": true,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1VJ9dhpsXEv9Jcq8rKAUXw3HC83LGF6OP/view?usp=drive_link",
+    "drive_id": "1VJ9dhpsXEv9Jcq8rKAUXw3HC83LGF6OP"
+   },
+   {
+    "bill": "SB 820",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Multilingual Students, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1GmvZL_KXIA9qGhVCxn2BY51RmcSfBskX/view?usp=drive_link",
+    "drive_id": "1GmvZL_KXIA9qGhVCxn2BY51RmcSfBskX"
+   }
+  ],
+  "Colorado": [
+   {
+    "bill": "HB 12-1238",
+    "enacted_year": "2012",
+    "flagship": true,
+    "priority_areas": "Assessment, Students of Diverse Backgrounds, Family Engagement, Reading Plan, Summer Program, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1isIfBp7Sxz0pqh3Zc0SHvcN_kQXWHOye/view?usp=drive_link",
+    "drive_id": "1isIfBp7Sxz0pqh3Zc0SHvcN_kQXWHOye"
+   },
+   {
+    "bill": "HB 19-1134",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1toqnU5-UamA1iVWBQfY_q8k-l6vv7jRG/view?usp=drive_link",
+    "drive_id": "1toqnU5-UamA1iVWBQfY_q8k-l6vv7jRG"
+   },
+   {
+    "bill": "HB 22-1295",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Community Engagement, Students of Diverse Backgrounds, Curriculum, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1nPuQWmxtF34Cqiefl1J2nkrnwCkNg48F/view?usp=drive_link",
+    "drive_id": "1nPuQWmxtF34Cqiefl1J2nkrnwCkNg48F"
+   },
+   {
+    "bill": "HB 22-1390",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1jl9ZvAZCayG8Nf0zXWtWCKQXmm6ag2wi/view?usp=drive_link",
+    "drive_id": "1jl9ZvAZCayG8Nf0zXWtWCKQXmm6ag2wi"
+   },
+   {
+    "bill": "HB 23-1231",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/1dLn0f4sTwBKnnAI4x34CGXEFmX50wUao/view?usp=drive_link",
+    "drive_id": "1dLn0f4sTwBKnnAI4x34CGXEFmX50wUao"
+   },
+   {
+    "bill": "HB 24-1205",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Community Engagement",
+    "text_url": "https://drive.google.com/file/d/18v66otzJnH1QI9WUrfDJdaZTTIMn0wYV/view?usp=drive_link",
+    "drive_id": "18v66otzJnH1QI9WUrfDJdaZTTIMn0wYV"
+   },
+   {
+    "bill": "HB 25-1278",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1QOmwZ2oyC3X6buO7Zx8wl1oly1R_5tND/view?usp=drive_link",
+    "drive_id": "1QOmwZ2oyC3X6buO7Zx8wl1oly1R_5tND"
+   },
+   {
+    "bill": "SB 19-190",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1DUrrfxU2BVXOrbTpDXr07nGL1azQnuz9/view?usp=drive_link",
+    "drive_id": "1DUrrfxU2BVXOrbTpDXr07nGL1azQnuz9"
+   },
+   {
+    "bill": "SB 19-199",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Coaching, Community Engagement, Curriculum, Family Engagement, Professional Development, Reading Plan, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1u9TmiET9v7uZOqHu6aM_JCkltB8UspVA/view?usp=drive_link",
+    "drive_id": "1u9TmiET9v7uZOqHu6aM_JCkltB8UspVA"
+   },
+   {
+    "bill": "SB 20-158",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1G83sQEwXrlihWqL5001RtsPvhgUZbm7d/view?usp=drive_link",
+    "drive_id": "1G83sQEwXrlihWqL5001RtsPvhgUZbm7d"
+   },
+   {
+    "bill": "SB 20-185",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Community Engagement, Students of Diverse Backgrounds",
+    "text_url": "https://drive.google.com/file/d/1A9vs02ReVRy2UVqbBHTCiZNxYEn-6iLc/view?usp=drive_link",
+    "drive_id": "1A9vs02ReVRy2UVqbBHTCiZNxYEn-6iLc"
+   },
+   {
+    "bill": "SB 21-151",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Curriculum",
+    "text_url": "https://drive.google.com/file/d/15pXx4M8Jcl0GW-0nE2_hVXFNOr9n5AZX/view?usp=drive_link",
+    "drive_id": "15pXx4M8Jcl0GW-0nE2_hVXFNOr9n5AZX"
+   },
+   {
+    "bill": "SB 22-004",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Coaching, Community Engagement, Family Engagement, Professional Development, School Leadership, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1LuoYSnhTtaxK1TLNINXWaxVFe_3ExMSO/view?usp=drive_link",
+    "drive_id": "1LuoYSnhTtaxK1TLNINXWaxVFe_3ExMSO"
+   },
+   {
+    "bill": "SB 23-115",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1_1eY6UclTtnTBwHZpxLyioxJ2591UbDN/view?usp=drive_link",
+    "drive_id": "1_1eY6UclTtnTBwHZpxLyioxJ2591UbDN"
+   },
+   {
+    "bill": "SB 23-258",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1dCZ1U7TKUD1Oq6QfZt5ZJ1E0fWSiLe7L/view?usp=drive_link",
+    "drive_id": "1dCZ1U7TKUD1Oq6QfZt5ZJ1E0fWSiLe7L"
+   },
+   {
+    "bill": "SB 25-200",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1dlSzNED0_rCfYm7qRoXAPPOmvOLv-kgV/view?usp=drive_link",
+    "drive_id": "1dlSzNED0_rCfYm7qRoXAPPOmvOLv-kgV"
+   }
+  ],
+  "Connecticut": [
+   {
+    "bill": "HB 5001",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/18lzv-wluKMSIKqmAk4tOtEIva8piSAMH/view?usp=drive_link",
+    "drive_id": "18lzv-wluKMSIKqmAk4tOtEIva8piSAMH"
+   },
+   {
+    "bill": "HB 5436",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1ty6kbDtXjBoushNVsItB3BwAKkxtc8y9/view?usp=drive_link",
+    "drive_id": "1ty6kbDtXjBoushNVsItB3BwAKkxtc8y9"
+   },
+   {
+    "bill": "HB 6517",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1gYpljxdBTKXYyfbNm7AeGV8YxhRIHkPy/view?usp=drive_link",
+    "drive_id": "1gYpljxdBTKXYyfbNm7AeGV8YxhRIHkPy"
+   },
+   {
+    "bill": "HB 6762",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Multilingual Students, School Leadership",
+    "text_url": "https://drive.google.com/file/d/19oI0SeK7qUpE2gPfe9Z7CKIchY2m62_E/view?usp=drive_link",
+    "drive_id": "19oI0SeK7qUpE2gPfe9Z7CKIchY2m62_E"
+   },
+   {
+    "bill": "HB 6880",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1prv5w_sTymFIEenlsJ1dU7iPbLK__g_h/view?usp=drive_link",
+    "drive_id": "1prv5w_sTymFIEenlsJ1dU7iPbLK__g_h"
+   },
+   {
+    "bill": "HB 6941",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1DODBsK9VR2puyi6jok6GFa_GcG5UD-rL/view?usp=drive_link",
+    "drive_id": "1DODBsK9VR2puyi6jok6GFa_GcG5UD-rL"
+   },
+   {
+    "bill": "SB 1",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Curriculum, School Leadership",
+    "text_url": "https://drive.google.com/file/d/11nAMky3j6Hpwv_-AlKUpPS6y4UThgDAi/view?usp=drive_link",
+    "drive_id": "11nAMky3j6Hpwv_-AlKUpPS6y4UThgDAi"
+   },
+   {
+    "bill": "SB 14",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Curriculum, Students with Dyslexia, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1nSBaNX6lw0AlCIG9Rx_sFjalyLWdpB3y/view?usp=drive_link",
+    "drive_id": "1nSBaNX6lw0AlCIG9Rx_sFjalyLWdpB3y"
+   },
+   {
+    "bill": "SB 154",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/17MhGu-VENJYDly9bs9oB1fbLgOQJ_uz4/view?usp=drive_link",
+    "drive_id": "17MhGu-VENJYDly9bs9oB1fbLgOQJ_uz4"
+   },
+   {
+    "bill": "SB 945",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/11YRKDmuvg6UZhE3doIBiib_XlpqXxI6Z/view?usp=drive_link",
+    "drive_id": "11YRKDmuvg6UZhE3doIBiib_XlpqXxI6Z"
+   },
+   {
+    "bill": "SB 1018",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1Rog-eWti5Hq6HAknwFyVCQL9RzaUiCCa/view?usp=drive_link",
+    "drive_id": "1Rog-eWti5Hq6HAknwFyVCQL9RzaUiCCa"
+   },
+   {
+    "bill": "SB 1032",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1QrR5ahu7G3-Po-L4Jk9radSOyB8-fd9X/view?usp=drive_link",
+    "drive_id": "1QrR5ahu7G3-Po-L4Jk9radSOyB8-fd9X"
+   },
+   {
+    "bill": "SB 1067",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1VU_Tj68ynC7w-F1jOaatGxJtBv0WfL5L/view?usp=drive_link",
+    "drive_id": "1VU_Tj68ynC7w-F1jOaatGxJtBv0WfL5L"
+   },
+   {
+    "bill": "SB 1202",
+    "enacted_year": "2021",
+    "flagship": true,
+    "priority_areas": "Assessment, Multilingual Students, Coaching, Students of Diverse Backgrounds, Curriculum, Professional Development, Reading Plan, School Leadership, Summer Program, Reading Specialist, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1vb9SVyYHFAgroR6vwzgPS1vPvil5z20Q/view?usp=drive_link",
+    "drive_id": "1vb9SVyYHFAgroR6vwzgPS1vPvil5z20Q"
+   }
+  ],
+  "Delaware": [
+   {
+    "bill": "HB 15",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/160uvCEvqWliaYC_123cSOyMKuMf-4u0Y/view?usp=drive_link",
+    "drive_id": "160uvCEvqWliaYC_123cSOyMKuMf-4u0Y"
+   },
+   {
+    "bill": "HB 225",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1BAKEE-PwL8wUgd9_BwSdzxaqtGZuCsol/view?usp=drive_link",
+    "drive_id": "1BAKEE-PwL8wUgd9_BwSdzxaqtGZuCsol"
+   },
+   {
+    "bill": "HB 250",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Multilingual Students, Professional Development, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1wKxznaVjEGFw5sK4dsgcf7C3gx8F6tou/view?usp=drive_link",
+    "drive_id": "1wKxznaVjEGFw5sK4dsgcf7C3gx8F6tou"
+   },
+   {
+    "bill": "HB 265",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1Q2EeqC-zorXDaFMrORVvOtwT_3GVeNrP/view?usp=drive_link",
+    "drive_id": "1Q2EeqC-zorXDaFMrORVvOtwT_3GVeNrP"
+   },
+   {
+    "bill": "HB 304",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1uf_W_2Q3akGAqHxJYEwL9flMCamI072B/view?usp=drive_link",
+    "drive_id": "1uf_W_2Q3akGAqHxJYEwL9flMCamI072B"
+   },
+   {
+    "bill": "SB 4",
+    "enacted_year": "2022",
+    "flagship": true,
+    "priority_areas": "Curriculum, Professional Development",
+    "text_url": "https://drive.google.com/file/d/165SzraxhKhXJqdzY7edMBI2yOciNSqGC/view?usp=drive_link",
+    "drive_id": "165SzraxhKhXJqdzY7edMBI2yOciNSqGC"
+   },
+   {
+    "bill": "SB 133",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1G88-nbPmNewjpK2G2py_TC2bDXJXH7og/view?usp=drive_link",
+    "drive_id": "1G88-nbPmNewjpK2G2py_TC2bDXJXH7og"
+   },
+   {
+    "bill": "SB 252",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/19lTg1k-l8R3Ae9zc2xU-rbLaasrT36mV/view?usp=drive_link",
+    "drive_id": "19lTg1k-l8R3Ae9zc2xU-rbLaasrT36mV"
+   },
+   {
+    "bill": "SB 325",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1I-SYE39EefrmXJAkrCTDG8QGqiizLyLA/view?usp=drive_link",
+    "drive_id": "1I-SYE39EefrmXJAkrCTDG8QGqiizLyLA"
+   }
+  ],
+  "Florida": [
+   {
+    "bill": "CS/CS/HB 419",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Curriculum, Professional Development, Summer Program",
+    "text_url": "https://drive.google.com/file/d/1o8mt9RoQujMTFrzdmafZR3HbEiieELNc/view?usp=drive_link",
+    "drive_id": "1o8mt9RoQujMTFrzdmafZR3HbEiieELNc"
+   },
+   {
+    "bill": "CS/CS/HB 875",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Curriculum, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1DkGne-8jb3nSYv16zVwaeLrip-tCw8xW/view?usp=drive_link",
+    "drive_id": "1DkGne-8jb3nSYv16zVwaeLrip-tCw8xW"
+   },
+   {
+    "bill": "CS/CS/HB 1255",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1XhBt3jBTT28fsZGBXnDIwC_RiUiUXkU9/view?usp=drive_link",
+    "drive_id": "1XhBt3jBTT28fsZGBXnDIwC_RiUiUXkU9"
+   },
+   {
+    "bill": "CS/CS/SB 112",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1lnKVrQG9jT_sLXSVKJhQ-AGy6VG0m6t0/view?usp=drive_link",
+    "drive_id": "1lnKVrQG9jT_sLXSVKJhQ-AGy6VG0m6t0"
+   },
+   {
+    "bill": "CS/HB 443",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1rEHWMhoR8gbj01j3qRB-7dy6vJyG7A4v/view?usp=drive_link",
+    "drive_id": "1rEHWMhoR8gbj01j3qRB-7dy6vJyG7A4v"
+   },
+   {
+    "bill": "CS/HB 1069",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1HhzLp-OlUGcEm76-Su73uHSHY0CrkWVM/view?usp=drive_link",
+    "drive_id": "1HhzLp-OlUGcEm76-Su73uHSHY0CrkWVM"
+   },
+   {
+    "bill": "CS/HB 1159",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1UEUy4uyqbR8KPQBu6G7-OkVephnAgA9c/view?usp=drive_link",
+    "drive_id": "1UEUy4uyqbR8KPQBu6G7-OkVephnAgA9c"
+   },
+   {
+    "bill": "CS/HB 1361",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Community Engagement, Family Engagement, Professional Development, School Leadership, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1zXqW3ZpuAiy8sV2k6PPMgo16f-Pi3CyH/view?usp=drive_link",
+    "drive_id": "1zXqW3ZpuAiy8sV2k6PPMgo16f-Pi3CyH"
+   },
+   {
+    "bill": "CS/HB 1537",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Assessment, Professional Development, School Leadership, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/13N6OemQf-kd8jw8vz8zOfxZaVeqwVCTc/view?usp=drive_link",
+    "drive_id": "13N6OemQf-kd8jw8vz8zOfxZaVeqwVCTc"
+   },
+   {
+    "bill": "CS/HB 7002",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1yGHQqtUsEFhzlWGmZcI_o6Tt07t-RkwO/view?usp=drive_link",
+    "drive_id": "1yGHQqtUsEFhzlWGmZcI_o6Tt07t-RkwO"
+   },
+   {
+    "bill": "CS/HB 7004",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Family Engagement, Summer Program",
+    "text_url": "https://drive.google.com/file/d/1A_VxFJOrUn57ODuB7z_Gh2A0oBdashhk/view?usp=drive_link",
+    "drive_id": "1A_VxFJOrUn57ODuB7z_Gh2A0oBdashhk"
+   },
+   {
+    "bill": "CS/HB 7011",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Coaching, Curriculum, Students with Dyslexia, Family Engagement, Professional Development, School Leadership, Summer Program, Teacher Preparation, Multi-tiered Systems of Support, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1AYgh4HsXcBQKPezFufERl_QafeCDfyQp/view?usp=drive_link",
+    "drive_id": "1AYgh4HsXcBQKPezFufERl_QafeCDfyQp"
+   },
+   {
+    "bill": "CS/HB 7039",
+    "enacted_year": "2023",
+    "flagship": true,
+    "priority_areas": "After School Program, Assessment, Coaching, Curriculum, Students with Dyslexia, Family Engagement, Professional Development, Reading Plan, School Leadership, Summer Program, Teacher Preparation, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1rfwPCDtrLQVzJ5PyTXfJH1l1fGpY4yrN/view?usp=drive_link",
+    "drive_id": "1rfwPCDtrLQVzJ5PyTXfJH1l1fGpY4yrN"
+   },
+   {
+    "bill": "CS/SB 240",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/19uV6w9TX4L8rjydgt0Ozb6FMypDaHatk/view?usp=drive_link",
+    "drive_id": "19uV6w9TX4L8rjydgt0Ozb6FMypDaHatk"
+   },
+   {
+    "bill": "CS/SB 290",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/15yYEoU8lAM2jA81ZrJTmq6pV4sOArAz-/view?usp=drive_link",
+    "drive_id": "15yYEoU8lAM2jA81ZrJTmq6pV4sOArAz-"
+   },
+   {
+    "bill": "CS/SB 738",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1tL08dM4HIVww182yenHt5MMQMBnWOGic/view?usp=drive_link",
+    "drive_id": "1tL08dM4HIVww182yenHt5MMQMBnWOGic"
+   },
+   {
+    "bill": "CS/SB 1048",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Community Engagement, Curriculum, Students with Dyslexia, Family Engagement, Reading Plan, Summer Program, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1067SB0hTD6s5v9dwODNZs5qnTAyqaT6T/view?usp=drive_link",
+    "drive_id": "1067SB0hTD6s5v9dwODNZs5qnTAyqaT6T"
+   },
+   {
+    "bill": "CS/SB 7012",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1-22GczhZ8ypXULbpEdrSK4mD6jP9sbi5/view?usp=drive_link",
+    "drive_id": "1-22GczhZ8ypXULbpEdrSK4mD6jP9sbi5"
+   },
+   {
+    "bill": "CS/SB 7070",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/10dWWrc8n201CsX4OUfY71U_h-RK0fVv_/view?usp=drive_link",
+    "drive_id": "10dWWrc8n201CsX4OUfY71U_h-RK0fVv_"
+   },
+   {
+    "bill": "HB 5001",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1fr_3R1V50cRg7H0qcT42smncnpLzH2rq/view?usp=drive_link",
+    "drive_id": "1fr_3R1V50cRg7H0qcT42smncnpLzH2rq"
+   },
+   {
+    "bill": "HB 5101 (2023)",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Coaching, Curriculum, Professional Development, School Leadership, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1-oUWgPbD8sFo6xH3T_nNfK-VkZpsnXE-/view?usp=drive_link",
+    "drive_id": "1-oUWgPbD8sFo6xH3T_nNfK-VkZpsnXE-"
+   },
+   {
+    "bill": "HB 5101 (2024)",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Summer Program",
+    "text_url": "https://drive.google.com/file/d/1c7dnw9CunT3-Ndwf53ZP3KP61PheYDJ-/view?usp=drive_link",
+    "drive_id": "1c7dnw9CunT3-Ndwf53ZP3KP61PheYDJ-"
+   },
+   {
+    "bill": "SB 42 (2023)",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Curriculum",
+    "text_url": "https://drive.google.com/file/d/1_JOgkYKIwgtsch8a9erNnZKxgqHXyh44/view?usp=drive_link",
+    "drive_id": "1_JOgkYKIwgtsch8a9erNnZKxgqHXyh44"
+   },
+   {
+    "bill": "SB 42 (2025)",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "School Leadership",
+    "text_url": "https://drive.google.com/file/d/1BPllYFKZYna6-S2k4tuKunwScoXzHV_B/view?usp=drive_link",
+    "drive_id": "1BPllYFKZYna6-S2k4tuKunwScoXzHV_B"
+   },
+   {
+    "bill": "SB 46",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Tutoring",
+    "text_url": "https://drive.google.com/file/d/1Z6oYE4pxV2nTonmufVkTfl6K_w50KPm_/view?usp=drive_link",
+    "drive_id": "1Z6oYE4pxV2nTonmufVkTfl6K_w50KPm_"
+   },
+   {
+    "bill": "SB 80",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Coaching, Curriculum, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1eLRIQWPA82a7dnPFZ7eacsW0xQ30N0mi/view?usp=drive_link",
+    "drive_id": "1eLRIQWPA82a7dnPFZ7eacsW0xQ30N0mi"
+   },
+   {
+    "bill": "SB 2500 (2021)",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Family Engagement, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1KsEqQ-zpycRPwZ09fP-UAskwJ_Q8VjE1/view?usp=drive_link",
+    "drive_id": "1KsEqQ-zpycRPwZ09fP-UAskwJ_Q8VjE1"
+   },
+   {
+    "bill": "SB 2500 (2023)",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Tutoring",
+    "text_url": "https://drive.google.com/file/d/1PBy4F2cuZ9QgyvgkoKdNF1wrX96UAFJK/view?usp=drive_link",
+    "drive_id": "1PBy4F2cuZ9QgyvgkoKdNF1wrX96UAFJK"
+   },
+   {
+    "bill": "SB 2510",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1var2oaraRNY3DcwtoPt-bZ5UNFoqjgZu/view?usp=drive_link",
+    "drive_id": "1var2oaraRNY3DcwtoPt-bZ5UNFoqjgZu"
+   },
+   {
+    "bill": "SB 2524",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "After School Program, Assessment, Multilingual Students, Community Engagement, Students of Diverse Backgrounds, Curriculum, Family Engagement, Professional Development, Summer Program, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1k-qiwrAl7WX9cuaYBTdKd8Z4gm7Rj4FE/view?usp=drive_link",
+    "drive_id": "1k-qiwrAl7WX9cuaYBTdKd8Z4gm7Rj4FE"
+   }
+  ],
+  "Georgia": [
+   {
+    "bill": "HB 307",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Coaching, Curriculum, Students with Dyslexia, Professional Development, Reading Plan, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1XGMuvYdI-vTzePr2ULbiqxcAKgJ01u27/view?usp=drive_link",
+    "drive_id": "1XGMuvYdI-vTzePr2ULbiqxcAKgJ01u27"
+   },
+   {
+    "bill": "HB 538",
+    "enacted_year": "2023",
+    "flagship": true,
+    "priority_areas": "Assessment, Professional Development, Teacher Preparation, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1_BQPsHauAHP641ziNqiJ-HowBNp9W3B-/view?usp=drive_link",
+    "drive_id": "1_BQPsHauAHP641ziNqiJ-HowBNp9W3B-"
+   },
+   {
+    "bill": "HB 916",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Multilingual Students, Coaching, Community Engagement, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1HDYVJxsw5ULgZrlsSYdM9zOpVer6idEv/view?usp=drive_link",
+    "drive_id": "1HDYVJxsw5ULgZrlsSYdM9zOpVer6idEv"
+   },
+   {
+    "bill": "SB 48",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Professional Development, Teacher Preparation, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1Z6qMWyqpX-wfn2SEHMuHYFPXtcfBaZAb/view?usp=drive_link",
+    "drive_id": "1Z6qMWyqpX-wfn2SEHMuHYFPXtcfBaZAb"
+   },
+   {
+    "bill": "SB 88",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/17ydyBH3NAR4zEAFMednbCKdvG8KfNw4K/view?usp=drive_link",
+    "drive_id": "17ydyBH3NAR4zEAFMednbCKdvG8KfNw4K"
+   },
+   {
+    "bill": "SB 93",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1VkkAxBJxfvuL_cRoL8Q4MpevSHUpsjud/view?usp=drive_link",
+    "drive_id": "1VkkAxBJxfvuL_cRoL8Q4MpevSHUpsjud"
+   },
+   {
+    "bill": "SB 211",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1Ss1PrkO5Lfqf--xXCccyr6V39qVLf226/view?usp=drive_link",
+    "drive_id": "1Ss1PrkO5Lfqf--xXCccyr6V39qVLf226"
+   },
+   {
+    "bill": "SB 367",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1RlV9SNA7QSeY-lysBNOPVVcV6-A9OxLF/view?usp=drive_link",
+    "drive_id": "1RlV9SNA7QSeY-lysBNOPVVcV6-A9OxLF"
+   },
+   {
+    "bill": "SB 464",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/1ZDoMCeS5HhMTa8uJhDZAQh3SBwBvsuSq/view?usp=drive_link",
+    "drive_id": "1ZDoMCeS5HhMTa8uJhDZAQh3SBwBvsuSq"
+   }
+  ],
+  "Hawaii": [],
+  "Idaho": [
+   {
+    "bill": "H 566",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1_QKmaVV7_u0sXUSj0mxRo6WMpF8aLgc2/view?usp=drive_link",
+    "drive_id": "1_QKmaVV7_u0sXUSj0mxRo6WMpF8aLgc2"
+   },
+   {
+    "bill": "HB 93",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1EzZVXS3FsGeP7GFwrkGhEsKrmeXYe9Pl/view?usp=drive_link",
+    "drive_id": "1EzZVXS3FsGeP7GFwrkGhEsKrmeXYe9Pl"
+   },
+   {
+    "bill": "HB 353",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1AmzH_zUfYtSykF_VBf8JC8DDT6-vYKEz/view?usp=drive_link",
+    "drive_id": "1AmzH_zUfYtSykF_VBf8JC8DDT6-vYKEz"
+   },
+   {
+    "bill": "HB 555",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1SfnP298BBF7mkwNlq5go-wj4KH3Evlag/view?usp=drive_link",
+    "drive_id": "1SfnP298BBF7mkwNlq5go-wj4KH3Evlag"
+   },
+   {
+    "bill": "HB 599",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1JXMhOJZlCTBiSEJXQ9LHhnUTfFf33leF/view?usp=drive_link",
+    "drive_id": "1JXMhOJZlCTBiSEJXQ9LHhnUTfFf33leF"
+   },
+   {
+    "bill": "HB 731",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Professional Development, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1hFXNz2T32EXVAE9brK4MQECnBF_fIwYM/view?usp=drive_link",
+    "drive_id": "1hFXNz2T32EXVAE9brK4MQECnBF_fIwYM"
+   },
+   {
+    "bill": "HB 795",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/17uMyLjE7KwD8frs2qo_hQyHKKjfJF7vX/view?usp=drive_link",
+    "drive_id": "17uMyLjE7KwD8frs2qo_hQyHKKjfJF7vX"
+   },
+   {
+    "bill": "S 1069",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Curriculum, Family Engagement, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1ifRD25OSglkERH1WAuVKUbDjgyLJMikK/view?usp=drive_link",
+    "drive_id": "1ifRD25OSglkERH1WAuVKUbDjgyLJMikK"
+   },
+   {
+    "bill": "S 1213",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/1JfdvdvvB6EzbhCB7RNEfz2nomEwinwPs/view?usp=drive_link",
+    "drive_id": "1JfdvdvvB6EzbhCB7RNEfz2nomEwinwPs"
+   },
+   {
+    "bill": "SB 1006",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Family Engagement, Professional Development, Reading Plan, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1pLJDRDkt7QosEj8sD3b76ISmhuZnJHhS/view?usp=drive_link",
+    "drive_id": "1pLJDRDkt7QosEj8sD3b76ISmhuZnJHhS"
+   }
+  ],
+  "Illinois": [
+   {
+    "bill": "HB 2170",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1zCoto4ANeSBBfo82-DRbBzlf4sXjorjH/view?usp=drive_link",
+    "drive_id": "1zCoto4ANeSBBfo82-DRbBzlf4sXjorjH"
+   },
+   {
+    "bill": "HB 4844",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Multilingual Students, Students of Diverse Backgrounds, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1EVD6WQKZGvQYJoNN8bCxThsFOtbVer_E/view?usp=drive_link",
+    "drive_id": "1EVD6WQKZGvQYJoNN8bCxThsFOtbVer_E"
+   },
+   {
+    "bill": "SB 0001",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/14TAPZydXJ_9EXCNVr9KM9PvFl1wUtdoQ/view?usp=drive_link",
+    "drive_id": "14TAPZydXJ_9EXCNVr9KM9PvFl1wUtdoQ"
+   },
+   {
+    "bill": "SB 0463",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1WqSdxGzLQuJBhNUKR1-i-B5Vi4ky4n-Y/view?usp=drive_link",
+    "drive_id": "1WqSdxGzLQuJBhNUKR1-i-B5Vi4ky4n-Y"
+   },
+   {
+    "bill": "SB 1569",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1RnnV4UKCxCHTwR6atHwscetGhx_z_iQM/view?usp=drive_link",
+    "drive_id": "1RnnV4UKCxCHTwR6atHwscetGhx_z_iQM"
+   },
+   {
+    "bill": "SB 1583",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1eK21R1s0Ow4kaziXhu06S1GiIrSYubB_/view?usp=drive_link",
+    "drive_id": "1eK21R1s0Ow4kaziXhu06S1GiIrSYubB_"
+   },
+   {
+    "bill": "SB 1672",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1G8VS4GVhXzJ8TFet4ooiapQNG8v1VuH4/view?usp=drive_link",
+    "drive_id": "1G8VS4GVhXzJ8TFet4ooiapQNG8v1VuH4"
+   },
+   {
+    "bill": "SB 1947",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/11TSJTvDdDfMjnXIItkM1dgGFU5KMDbmW/view?usp=drive_link",
+    "drive_id": "11TSJTvDdDfMjnXIItkM1dgGFU5KMDbmW"
+   },
+   {
+    "bill": "SB 1952",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1Zu0E_uQ5wSVUXcBaBprnKJc6xjYxSj_R/view?usp=drive_link",
+    "drive_id": "1Zu0E_uQ5wSVUXcBaBprnKJc6xjYxSj_R"
+   },
+   {
+    "bill": "SB 2043",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Students of Diverse Backgrounds, Students with Dyslexia, Family Engagement, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1aKkIrqYsnHjlk_DJ-WbtQxGXlpKHAysU/view?usp=drive_link",
+    "drive_id": "1aKkIrqYsnHjlk_DJ-WbtQxGXlpKHAysU"
+   },
+   {
+    "bill": "SB 2243",
+    "enacted_year": "2023",
+    "flagship": true,
+    "priority_areas": "Multilingual Students, Students of Diverse Backgrounds, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1guPA515-ejSPV20pmWapKp4V5x2dImzH/view?usp=drive_link",
+    "drive_id": "1guPA515-ejSPV20pmWapKp4V5x2dImzH"
+   }
+  ],
+  "Indiana": [
+   {
+    "bill": "HB 1001 (2023)",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1ENNDVEPgAda6Zv8EnVnfXtIGDXSUzmrx/view?usp=drive_link",
+    "drive_id": "1ENNDVEPgAda6Zv8EnVnfXtIGDXSUzmrx"
+   },
+   {
+    "bill": "HB 1001 (2025)",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1kc4x6xVWX10faa_tV9tbvFt_f-LSjBik/view?usp=drive_link",
+    "drive_id": "1kc4x6xVWX10faa_tV9tbvFt_f-LSjBik"
+   },
+   {
+    "bill": "HB 1002 (2019)",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1q4W150OC9K8Y62aO-Eg9QBbfDJDWANeF/view?usp=drive_link",
+    "drive_id": "1q4W150OC9K8Y62aO-Eg9QBbfDJDWANeF"
+   },
+   {
+    "bill": "HB 1002 (2025)",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1viXe8gtMAofP-EA8islbKj7NpjuKXqH7/view?usp=drive_link",
+    "drive_id": "1viXe8gtMAofP-EA8islbKj7NpjuKXqH7"
+   },
+   {
+    "bill": "HB 1050",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/13THVrvVn5JRlXmZk4MKtTzsd7vyhzvk1/view?usp=drive_link",
+    "drive_id": "13THVrvVn5JRlXmZk4MKtTzsd7vyhzvk1"
+   },
+   {
+    "bill": "HB 1243",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Coaching, Professional Development, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/17TAc3qGUcYkex02v0EVJs3Q_5GQV0T60/view?usp=drive_link",
+    "drive_id": "17TAc3qGUcYkex02v0EVJs3Q_5GQV0T60"
+   },
+   {
+    "bill": "HB 1499",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/19IJWEutTvOrs05-BKcoxH5yCXjn0DgQ2/view?usp=drive_link",
+    "drive_id": "19IJWEutTvOrs05-BKcoxH5yCXjn0DgQ2"
+   },
+   {
+    "bill": "HB 1558",
+    "enacted_year": "2023",
+    "flagship": true,
+    "priority_areas": "Curriculum, Professional Development, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1opGcwDvzIiOfk6pXQCRQMAtbgmDNCCaO/view?usp=drive_link",
+    "drive_id": "1opGcwDvzIiOfk6pXQCRQMAtbgmDNCCaO"
+   },
+   {
+    "bill": "HB 1590",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1MqaKvbeoaRqjBz9RxDY6IwRVxQ2-6hw6/view?usp=drive_link",
+    "drive_id": "1MqaKvbeoaRqjBz9RxDY6IwRVxQ2-6hw6"
+   },
+   {
+    "bill": "HB 1638",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "School Leadership",
+    "text_url": "https://drive.google.com/file/d/1_S57k8Q6AyNhSmmi6gKs2O5GlpmRIgYA/view?usp=drive_link",
+    "drive_id": "1_S57k8Q6AyNhSmmi6gKs2O5GlpmRIgYA"
+   },
+   {
+    "bill": "SB 205",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1z8_CfP5vYRA8YM78vkCh5IVmtr1jG-z0/view?usp=drive_link",
+    "drive_id": "1z8_CfP5vYRA8YM78vkCh5IVmtr1jG-z0"
+   },
+   {
+    "bill": "SB 346",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1ZlmCLdMoVptCgaCyVmAwKB_Xctk0JMmL/view?usp=drive_link",
+    "drive_id": "1ZlmCLdMoVptCgaCyVmAwKB_Xctk0JMmL"
+   },
+   {
+    "bill": "SB 0001",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Professional Development, Reading Plan, Summer Program",
+    "text_url": "https://drive.google.com/file/d/1BrHfAen9tay-IX-QbS7Diyx8F3uqRWzW/view?usp=drive_link",
+    "drive_id": "1BrHfAen9tay-IX-QbS7Diyx8F3uqRWzW"
+   },
+   {
+    "bill": "SB 0006",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1i4Xg5V52yuFokIObXu5AqtRamsM1aod4/view?usp=drive_link",
+    "drive_id": "1i4Xg5V52yuFokIObXu5AqtRamsM1aod4"
+   },
+   {
+    "bill": "SB 0080",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1tG5AQrd4HOwqO2Z0mk49Q5gTMCdi8dEA/view?usp=drive_link",
+    "drive_id": "1tG5AQrd4HOwqO2Z0mk49Q5gTMCdi8dEA"
+   },
+   {
+    "bill": "SB 0212",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1ccyUDuGWOfdPj-xGZbd6LW8WUTsaL-qe/view?usp=drive_link",
+    "drive_id": "1ccyUDuGWOfdPj-xGZbd6LW8WUTsaL-qe"
+   },
+   {
+    "bill": "SB 0358",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment, Curriculum",
+    "text_url": "https://drive.google.com/file/d/13EbZuohXhCdD6SmnDYQByfVD1FhyP-oC/view?usp=drive_link",
+    "drive_id": "13EbZuohXhCdD6SmnDYQByfVD1FhyP-oC"
+   },
+   {
+    "bill": "SB 0373",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/11zak2B6gIFgvYBs_UfrWjp0H_Hq2ZovI/view?usp=drive_link",
+    "drive_id": "11zak2B6gIFgvYBs_UfrWjp0H_Hq2ZovI"
+   },
+   {
+    "bill": "SB 0438",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1fj2IlzaBExhM58BsG5_-b3LOMybZOTMB/view?usp=drive_link",
+    "drive_id": "1fj2IlzaBExhM58BsG5_-b3LOMybZOTMB"
+   }
+  ],
+  "Iowa": [
+   {
+    "bill": "HF 758",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1t7LJk6a0FiDBCuWIkq_JDdsZo3mns1f7/view?usp=drive_link",
+    "drive_id": "1t7LJk6a0FiDBCuWIkq_JDdsZo3mns1f7"
+   },
+   {
+    "bill": "HF 2545",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1wTk2XP18ZcwrB05GY4YnQr22LJz0xxU5/view?usp=drive_link",
+    "drive_id": "1wTk2XP18ZcwrB05GY4YnQr22LJz0xxU5"
+   },
+   {
+    "bill": "HF 2575",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1twlwIk16A5s8dyzhe3JW6z3CzqPGBxUH/view?usp=drive_link",
+    "drive_id": "1twlwIk16A5s8dyzhe3JW6z3CzqPGBxUH"
+   },
+   {
+    "bill": "HF 2612",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/1xrZmm3xx-IfzEfss2p6rqCiJLXf_NzBt/view?usp=drive_link",
+    "drive_id": "1xrZmm3xx-IfzEfss2p6rqCiJLXf_NzBt"
+   },
+   {
+    "bill": "HF 2618",
+    "enacted_year": "2024",
+    "flagship": true,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1h6Gf1tZ2XKdoKoWX3PaRGJGurLtxEHw2/view?usp=drive_link",
+    "drive_id": "1h6Gf1tZ2XKdoKoWX3PaRGJGurLtxEHw2"
+   },
+   {
+    "bill": "SF 560",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/15bKRgHy-tpIqW1YL4JQmFxCEBAnj65da/view?usp=drive_link",
+    "drive_id": "15bKRgHy-tpIqW1YL4JQmFxCEBAnj65da"
+   },
+   {
+    "bill": "SF 2128",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Students of Diverse Backgrounds, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1rx2Sy-dIAjle10w5YlvZmH2OpO7aFdqB/view?usp=drive_link",
+    "drive_id": "1rx2Sy-dIAjle10w5YlvZmH2OpO7aFdqB"
+   },
+   {
+    "bill": "SF 2356",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Professional Development, Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1sTQMP8GwxE49Iv7dpYLvW1AuIF8jH-8_/view?usp=drive_link",
+    "drive_id": "1sTQMP8GwxE49Iv7dpYLvW1AuIF8jH-8_"
+   },
+   {
+    "bill": "SF 2435",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1jDdnCKQPF87idytHLYMFPB3RmDFWSgT5/view?usp=drive_link",
+    "drive_id": "1jDdnCKQPF87idytHLYMFPB3RmDFWSgT5"
+   }
+  ],
+  "Kansas": [
+   {
+    "bill": "HB 438",
+    "enacted_year": "2024",
+    "flagship": true,
+    "priority_areas": "Assessment, Multilingual Students, Professional Development, School Leadership, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/17xANQr4XCmpVa-4fejQbgL36N3NLBgE2/view?usp=drive_link",
+    "drive_id": "17xANQr4XCmpVa-4fejQbgL36N3NLBgE2"
+   },
+   {
+    "bill": "HB 2134",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Students of Diverse Backgrounds, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1Db-oebjy7tVc9Qp1KecGFouO8tvwzB7A/view?usp=drive_link",
+    "drive_id": "1Db-oebjy7tVc9Qp1KecGFouO8tvwzB7A"
+   },
+   {
+    "bill": "HB 2567",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Family Engagement",
+    "text_url": "https://drive.google.com/file/d/15UWweSTUWgQEFFQ1dsK5CYvWuBBuHabU/view?usp=drive_link",
+    "drive_id": "15UWweSTUWgQEFFQ1dsK5CYvWuBBuHabU"
+   },
+   {
+    "bill": "SB 16",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/13f7Vm9HI0GhTdmamQ-9kSQaAG0iWnk0d/view?usp=drive_link",
+    "drive_id": "13f7Vm9HI0GhTdmamQ-9kSQaAG0iWnk0d"
+   },
+   {
+    "bill": "SB 113",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1lEp7S_lyMHXfBe8X4t-trBX5o-uGerbu/view?usp=drive_link",
+    "drive_id": "1lEp7S_lyMHXfBe8X4t-trBX5o-uGerbu"
+   },
+   {
+    "bill": "SB 195",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Community Engagement",
+    "text_url": "https://drive.google.com/file/d/1RWnsSOzC8S0inys_Hes2Zo6fwSmIbGKs/view?usp=drive_link",
+    "drive_id": "1RWnsSOzC8S0inys_Hes2Zo6fwSmIbGKs"
+   },
+   {
+    "bill": "SB 387",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1DVIK9NAPX2YdguVuV-Xf5ioWD6FLlY2B/view?usp=drive_link",
+    "drive_id": "1DVIK9NAPX2YdguVuV-Xf5ioWD6FLlY2B"
+   }
+  ],
+  "Kentucky": [
+   {
+    "bill": "HB 48",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1DKVABqv98BQszwvtTwYmgNQ8ESpeyT_P/view?usp=drive_link",
+    "drive_id": "1DKVABqv98BQszwvtTwYmgNQ8ESpeyT_P"
+   },
+   {
+    "bill": "HB 162",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "School Leadership",
+    "text_url": "https://drive.google.com/file/d/1uIU-MJYXBB_oM-cuU0OeglThIZ3y__vb/view?usp=drive_link",
+    "drive_id": "1uIU-MJYXBB_oM-cuU0OeglThIZ3y__vb"
+   },
+   {
+    "bill": "HB 190",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1L4-gEo3LwYvwpVZdZmtO9ZT-1OF2BKb9/view?usp=drive_link",
+    "drive_id": "1L4-gEo3LwYvwpVZdZmtO9ZT-1OF2BKb9"
+   },
+   {
+    "bill": "HB 240",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment, Professional Development, Reading Plan, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/11o5KFhVZUa6yBSkf3G2ENXjbh2I2GQPL/view?usp=drive_link",
+    "drive_id": "11o5KFhVZUa6yBSkf3G2ENXjbh2I2GQPL"
+   },
+   {
+    "bill": "HB 251",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment, School Leadership, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1i3_hWiEisS8xfUXzHTXIIocnm5jLjm3O/view?usp=drive_link",
+    "drive_id": "1i3_hWiEisS8xfUXzHTXIIocnm5jLjm3O"
+   },
+   {
+    "bill": "HB 392",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Community Engagement, Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1yRrhMnj5edFs6wIP_G_uCjD3-NdLe7qI/view?usp=drive_link",
+    "drive_id": "1yRrhMnj5edFs6wIP_G_uCjD3-NdLe7qI"
+   },
+   {
+    "bill": "HB 695",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1JIVczhzZvete_Pst-1jUhz_cgVaT9iWU/view?usp=drive_link",
+    "drive_id": "1JIVczhzZvete_Pst-1jUhz_cgVaT9iWU"
+   },
+   {
+    "bill": "SB 8",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1cbtjRkiofnENEqc0jSrwFaqD-VgbUFRP/view?usp=drive_link",
+    "drive_id": "1cbtjRkiofnENEqc0jSrwFaqD-VgbUFRP"
+   },
+   {
+    "bill": "SB 9",
+    "enacted_year": "2022",
+    "flagship": true,
+    "priority_areas": "Assessment, Coaching, Curriculum, Family Engagement, Professional Development, Reading Plan, School Leadership, Reading Specialist, Teacher Preparation, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1o9983-O4eCnJkPTki6gHRbodIgZweLnb/view?usp=drive_link",
+    "drive_id": "1o9983-O4eCnJkPTki6gHRbodIgZweLnb"
+   },
+   {
+    "bill": "SB 129",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1VksUOtv2G4D1tDRCN3Bvqtn7Pgs_bwoL/view?usp=drive_link",
+    "drive_id": "1VksUOtv2G4D1tDRCN3Bvqtn7Pgs_bwoL"
+   },
+   {
+    "bill": "SB 156",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Family Engagement, Reading Plan, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1CAvPC5npWFm8pAtcbvra_BY9dYsGtCiE/view?usp=drive_link",
+    "drive_id": "1CAvPC5npWFm8pAtcbvra_BY9dYsGtCiE"
+   },
+   {
+    "bill": "SB 158",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment, Community Engagement, Students of Diverse Backgrounds, Professional Development",
+    "text_url": "https://drive.google.com/file/d/14IbxST2IbOUvEaYVP1O-IzBRiCg-1EkK/view?usp=drive_link",
+    "drive_id": "14IbxST2IbOUvEaYVP1O-IzBRiCg-1EkK"
+   },
+   {
+    "bill": "SB 167",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1uTQsqZjia0UGcbU8zbO7ucwhaKuJNTAs/view?usp=drive_link",
+    "drive_id": "1uTQsqZjia0UGcbU8zbO7ucwhaKuJNTAs"
+   },
+   {
+    "bill": "SB 175",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1_MUc0_jejwBzDfmzToJzyyTiTkskeGZZ/view?usp=drive_link",
+    "drive_id": "1_MUc0_jejwBzDfmzToJzyyTiTkskeGZZ"
+   },
+   {
+    "bill": "SB 207",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1IvNaEaal6EDi3V3iFQBekRF1_U6fpsmt/view?usp=drive_link",
+    "drive_id": "1IvNaEaal6EDi3V3iFQBekRF1_U6fpsmt"
+   }
+  ],
+  "Louisiana": [
+   {
+    "bill": "HB 12",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Family Engagement, Reading Plan",
+    "text_url": "https://drive.google.com/file/d/1VcfP19UvHEROIO-oHiKHEhzp-ujjujqx/view?usp=drive_link",
+    "drive_id": "1VcfP19UvHEROIO-oHiKHEhzp-ujjujqx"
+   },
+   {
+    "bill": "HB 69",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Professional Development, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1L7tf564xJzT9bOmRR1wK9Zc5PkMKuwIo/view?usp=drive_link",
+    "drive_id": "1L7tf564xJzT9bOmRR1wK9Zc5PkMKuwIo"
+   },
+   {
+    "bill": "HB 136",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/11UcnAXiRFtsNO7din9AuVQ8izpQQSm9l/view?usp=drive_link",
+    "drive_id": "11UcnAXiRFtsNO7din9AuVQ8izpQQSm9l"
+   },
+   {
+    "bill": "HB 214",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1HHb_ajYw_p5Rrc2AOIpcWbfIZF6NWgmB/view?usp=drive_link",
+    "drive_id": "1HHb_ajYw_p5Rrc2AOIpcWbfIZF6NWgmB"
+   },
+   {
+    "bill": "HB 267",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1wcP6r75IiGnyxFn4W7u_SFW4d5EOoGbE/view?usp=drive_link",
+    "drive_id": "1wcP6r75IiGnyxFn4W7u_SFW4d5EOoGbE"
+   },
+   {
+    "bill": "HB 412",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Community Engagement",
+    "text_url": "https://drive.google.com/file/d/1aEQEjOWmPQasps7y3DK1bSHejN3bHedG/view?usp=drive_link",
+    "drive_id": "1aEQEjOWmPQasps7y3DK1bSHejN3bHedG"
+   },
+   {
+    "bill": "HB 416",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1r3wCtktLhVsjefrTsiRbFU0IozGZa4vg/view?usp=drive_link",
+    "drive_id": "1r3wCtktLhVsjefrTsiRbFU0IozGZa4vg"
+   },
+   {
+    "bill": "HB 852",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1hCnhw2BNkp_6qtKq_9GIA-TRdcykqxSi/view?usp=drive_link",
+    "drive_id": "1hCnhw2BNkp_6qtKq_9GIA-TRdcykqxSi"
+   },
+   {
+    "bill": "HB 865",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1FZNFMrpJdclqTc13oZl7RzSf37qpxPDs/view?usp=drive_link",
+    "drive_id": "1FZNFMrpJdclqTc13oZl7RzSf37qpxPDs"
+   },
+   {
+    "bill": "HB 871",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/13JkfI4BClWANwIEcd-wyZZgOk8BLHpsm/view?usp=drive_link",
+    "drive_id": "13JkfI4BClWANwIEcd-wyZZgOk8BLHpsm"
+   },
+   {
+    "bill": "HB 911",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "After School Program, Assessment, Family Engagement, Reading Plan, Summer Program",
+    "text_url": "https://drive.google.com/file/d/1D_nCw2N-1A1PAOHIc4KXy-bPsh714hwN/view?usp=drive_link",
+    "drive_id": "1D_nCw2N-1A1PAOHIc4KXy-bPsh714hwN"
+   },
+   {
+    "bill": "HCR 11",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Coaching, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1vq1e8HRgrkcQSEhcujEJH6uSx0l0SBf3/view?usp=drive_link",
+    "drive_id": "1vq1e8HRgrkcQSEhcujEJH6uSx0l0SBf3"
+   },
+   {
+    "bill": "HR 119",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/11F5hLz_mfaYVrzsTOZ-U1-4hgUgUo6p8/view?usp=drive_link",
+    "drive_id": "11F5hLz_mfaYVrzsTOZ-U1-4hgUgUo6p8"
+   },
+   {
+    "bill": "HR 190",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/19CibRbzw6g9bgU2Spiw8dP3cAoVxOi5t/view?usp=drive_link",
+    "drive_id": "19CibRbzw6g9bgU2Spiw8dP3cAoVxOi5t"
+   },
+   {
+    "bill": "HR 261",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1lw2Pa4o_OP9eYKEKrKonbcy_YgvE-86T/view?usp=drive_link",
+    "drive_id": "1lw2Pa4o_OP9eYKEKrKonbcy_YgvE-86T"
+   },
+   {
+    "bill": "SB 72",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1Sevn-M4RSfJW9och3PSYjjSrwjOlh-2T/view?usp=drive_link",
+    "drive_id": "1Sevn-M4RSfJW9och3PSYjjSrwjOlh-2T"
+   },
+   {
+    "bill": "SB 150",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1ZwdDaopJBy_mAUfcSdTpe2mK2-bEFPiV/view?usp=drive_link",
+    "drive_id": "1ZwdDaopJBy_mAUfcSdTpe2mK2-bEFPiV"
+   },
+   {
+    "bill": "SB 197",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1gLfevF9DZeEX_GJwEUcNAKhI4pqnG4nE/view?usp=drive_link",
+    "drive_id": "1gLfevF9DZeEX_GJwEUcNAKhI4pqnG4nE"
+   },
+   {
+    "bill": "SB 216",
+    "enacted_year": "2021",
+    "flagship": true,
+    "priority_areas": "Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1nrWmJpQW2Rd6gnhAZUsF34bMN3XBpFk4/view?usp=drive_link",
+    "drive_id": "1nrWmJpQW2Rd6gnhAZUsF34bMN3XBpFk4"
+   },
+   {
+    "bill": "SB 222",
+    "enacted_year": "2021",
+    "flagship": true,
+    "priority_areas": "Assessment, Family Engagement, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1TYg8pyb5u-xGhsUwmrzOGl7IsbrCj4Ak/view?usp=drive_link",
+    "drive_id": "1TYg8pyb5u-xGhsUwmrzOGl7IsbrCj4Ak"
+   },
+   {
+    "bill": "SB 336",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1fJ6_FLDwnNQqERLJKHlae3qc2U21AsXM/view?usp=drive_link",
+    "drive_id": "1fJ6_FLDwnNQqERLJKHlae3qc2U21AsXM"
+   },
+   {
+    "bill": "SB 508",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Curriculum, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1XisCFAOEwxfVBaVEYTrwk_GCJIgKgiEB/view?usp=drive_link",
+    "drive_id": "1XisCFAOEwxfVBaVEYTrwk_GCJIgKgiEB"
+   }
+  ],
+  "Maine": [
+   {
+    "bill": "HP 981",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1kYcnNExk6PdbMdPHU9izt-iAw5HzZfsQ/view?usp=drive_link",
+    "drive_id": "1kYcnNExk6PdbMdPHU9izt-iAw5HzZfsQ"
+   },
+   {
+    "bill": "HP 1080",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/191g0nPY2yfS8UEC6ZT5ltWTRomVvQG87/view?usp=drive_link",
+    "drive_id": "191g0nPY2yfS8UEC6ZT5ltWTRomVvQG87"
+   }
+  ],
+  "Maryland": [
+   {
+    "bill": "HB 383",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Community Engagement",
+    "text_url": "https://drive.google.com/file/d/1f4pxp9OpkH4_oVxCZphteTyA0CTz5Ew3/view?usp=drive_link",
+    "drive_id": "1f4pxp9OpkH4_oVxCZphteTyA0CTz5Ew3"
+   },
+   {
+    "bill": "HB 0243",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Community Engagement",
+    "text_url": "https://drive.google.com/file/d/1IRo5ymDrKqR-YCZZgevH2uw6bWs5A_Mp/view?usp=drive_link",
+    "drive_id": "1IRo5ymDrKqR-YCZZgevH2uw6bWs5A_Mp"
+   },
+   {
+    "bill": "HB 0475",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Curriculum",
+    "text_url": "https://drive.google.com/file/d/11Nx-EtPHqJfYs_FAif4oFWjrncV3Am3a/view?usp=drive_link",
+    "drive_id": "11Nx-EtPHqJfYs_FAif4oFWjrncV3Am3a"
+   },
+   {
+    "bill": "HB 1300",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1Qa54DykPhZ_KYDldQgqE0X1_Cpjw1Ufb/view?usp=drive_link",
+    "drive_id": "1Qa54DykPhZ_KYDldQgqE0X1_Cpjw1Ufb"
+   },
+   {
+    "bill": "SB 290",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1SxXjcmxYt0tSz_y-JO1teNGQdG5B9eEQ/view?usp=drive_link",
+    "drive_id": "1SxXjcmxYt0tSz_y-JO1teNGQdG5B9eEQ"
+   },
+   {
+    "bill": "SB 0734",
+    "enacted_year": "2019",
+    "flagship": true,
+    "priority_areas": "Assessment, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1iDk3OguFbNJ8FWsRXILMUwVv6UJR0Ck_/view?usp=drive_link",
+    "drive_id": "1iDk3OguFbNJ8FWsRXILMUwVv6UJR0Ck_"
+   },
+   {
+    "bill": "SB 0771",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1Hy0stZt4nYDRRekpBzCUZsWoqgVoSsL1/view?usp=drive_link",
+    "drive_id": "1Hy0stZt4nYDRRekpBzCUZsWoqgVoSsL1"
+   }
+  ],
+  "Massachusetts": [
+   {
+    "bill": "H 4227",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Students of Diverse Backgrounds, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1Ux_JlzZ5tjPyXCB3l7Ax3UzHehqZhsHs/view?usp=drive_link",
+    "drive_id": "1Ux_JlzZ5tjPyXCB3l7Ax3UzHehqZhsHs"
+   },
+   {
+    "bill": "HB 5050",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Community Engagement, Students of Diverse Backgrounds, Family Engagement",
+    "text_url": "https://drive.google.com/file/d/1-g2xq2keQbVNXDB7SToDkrFyY7E1dwPN/view?usp=drive_link",
+    "drive_id": "1-g2xq2keQbVNXDB7SToDkrFyY7E1dwPN"
+   }
+  ],
+  "Michigan": [
+   {
+    "bill": "HB 4411",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "After School Program, Assessment, Coaching, Community Engagement, Students of Diverse Backgrounds, Curriculum, Students with Dyslexia, Family Engagement, Professional Development, Reading Plan, School Leadership, Summer Program, Multi-tiered Systems of Support, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1po6koZBerH0f8UlNTbAgiHnyt6wF8sHL/view?usp=drive_link",
+    "drive_id": "1po6koZBerH0f8UlNTbAgiHnyt6wF8sHL"
+   },
+   {
+    "bill": "HB 4437",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Reading Plan, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1Pbhj0ChVLpdgZ89vC9RTEM32PPXyY04-/view?usp=drive_link",
+    "drive_id": "1Pbhj0ChVLpdgZ89vC9RTEM32PPXyY04-"
+   },
+   {
+    "bill": "HB 4822",
+    "enacted_year": "2016",
+    "flagship": true,
+    "priority_areas": "Assessment, Multilingual Students, Coaching, Family Engagement, Reading Plan",
+    "text_url": "https://drive.google.com/file/d/1rgdqBd7A8o2KHx9gdWEuKbv4OoY11lf7/view?usp=drive_link",
+    "drive_id": "1rgdqBd7A8o2KHx9gdWEuKbv4OoY11lf7"
+   },
+   {
+    "bill": "HB 5507",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Coaching, Community Engagement, Students with Dyslexia, Professional Development, School Leadership, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1w-GKERUly8xxDp-AETsaNH4KfHqhTq9M/view?usp=drive_link",
+    "drive_id": "1w-GKERUly8xxDp-AETsaNH4KfHqhTq9M"
+   },
+   {
+    "bill": "SB 82",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "After School Program, Community Engagement, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/14XEhwM4zLVo2mQLbdUd4mrTuOz3VbfnG/view?usp=drive_link",
+    "drive_id": "14XEhwM4zLVo2mQLbdUd4mrTuOz3VbfnG"
+   },
+   {
+    "bill": "SB 395",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Assessment, Multilingual Students, Coaching, Students of Diverse Backgrounds, Family Engagement, Professional Development, Reading Plan",
+    "text_url": "https://drive.google.com/file/d/1WZgabptax8mM2CRlC2ZXDmf1RKaqF4P-/view?usp=drive_link",
+    "drive_id": "1WZgabptax8mM2CRlC2ZXDmf1RKaqF4P-"
+   },
+   {
+    "bill": "SB 845",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Coaching, Community Engagement, Students with Dyslexia, Family Engagement, Professional Development, Reading Plan, School Leadership, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/17Ynb9sjcL2tsp15qb0qLcTSSfDzuW_yK/view?usp=drive_link",
+    "drive_id": "17Ynb9sjcL2tsp15qb0qLcTSSfDzuW_yK"
+   },
+   {
+    "bill": "SB 0012",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "After School Program, Assessment, Multilingual Students, Coaching, Family Engagement, Professional Development, Reading Plan, School Leadership, Summer Program, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1AUJ6cd-5vATwe7oUsUBI_a-tWmVVXotp/view?usp=drive_link",
+    "drive_id": "1AUJ6cd-5vATwe7oUsUBI_a-tWmVVXotp"
+   },
+   {
+    "bill": "SB 0154",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Coaching, Professional Development, School Leadership, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1hLn8UFzt-6fyWf2vWlCFvWhGF2EjhVs8/view?usp=drive_link",
+    "drive_id": "1hLn8UFzt-6fyWf2vWlCFvWhGF2EjhVs8"
+   },
+   {
+    "bill": "SB 0161",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1k_t0wEJR3wQVYxavn1eWTh6EJAWRSZEK/view?usp=drive_link",
+    "drive_id": "1k_t0wEJR3wQVYxavn1eWTh6EJAWRSZEK"
+   },
+   {
+    "bill": "SB 0173",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Assessment, Coaching, Community Engagement, Professional Development, School Leadership, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1baIuJuI1goCmg1Gxp_iHao5T3ab4ZdVh/view?usp=drive_link",
+    "drive_id": "1baIuJuI1goCmg1Gxp_iHao5T3ab4ZdVh"
+   },
+   {
+    "bill": "SB 0567",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Multilingual Students, Coaching, Curriculum, Students with Dyslexia, Family Engagement, Reading Plan, School Leadership, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1Y9D-Ps3J3jQbrUw_I3Fmmt2J58RUOQ-M/view?usp=drive_link",
+    "drive_id": "1Y9D-Ps3J3jQbrUw_I3Fmmt2J58RUOQ-M"
+   },
+   {
+    "bill": "SB 0568",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1Y0ZdHxHmBItt1q33x9YGsFlAfAQCWSzo/view?usp=drive_link",
+    "drive_id": "1Y0ZdHxHmBItt1q33x9YGsFlAfAQCWSzo"
+   },
+   {
+    "bill": "SB 0747",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1n2_cNZlGmGqn8m77P2eD_nrjgqYt5xwd/view?usp=drive_link",
+    "drive_id": "1n2_cNZlGmGqn8m77P2eD_nrjgqYt5xwd"
+   },
+   {
+    "bill": "SB 0927",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment, Coaching, Community Engagement, Family Engagement, Professional Development, School Leadership, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1RJRTsmD2FA5JU44FMWWkSriLJM2n6FZm/view?usp=drive_link",
+    "drive_id": "1RJRTsmD2FA5JU44FMWWkSriLJM2n6FZm"
+   }
+  ],
+  "Minnesota": [
+   {
+    "bill": "HF 1",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Community Engagement, Students of Diverse Backgrounds, Students with Dyslexia, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/19r9rxzy_kmjFC6r1XW8pUMXzNc-LQtnb/view?usp=drive_link",
+    "drive_id": "19r9rxzy_kmjFC6r1XW8pUMXzNc-LQtnb"
+   },
+   {
+    "bill": "HF 5",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment, Multilingual Students, Coaching, Community Engagement, Students of Diverse Backgrounds, Curriculum, Students with Dyslexia, Family Engagement, Professional Development, Reading Plan, Reading Specialist, Teacher Preparation, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1bXvoUazYt4_gq758tJ461U1Ps2xQWaR9/view?usp=drive_link",
+    "drive_id": "1bXvoUazYt4_gq758tJ461U1Ps2xQWaR9"
+   },
+   {
+    "bill": "HF 33",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment, Students of Diverse Backgrounds, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1jaxt8ZoTTDBBcSDb7GFhkt-7yH1vYQEj/view?usp=drive_link",
+    "drive_id": "1jaxt8ZoTTDBBcSDb7GFhkt-7yH1vYQEj"
+   },
+   {
+    "bill": "HF 2292",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Community Engagement",
+    "text_url": "https://drive.google.com/file/d/1muheAylnHt5Y2YnsoAWSz5CzYqx8aRAT/view?usp=drive_link",
+    "drive_id": "1muheAylnHt5Y2YnsoAWSz5CzYqx8aRAT"
+   },
+   {
+    "bill": "HF 2497",
+    "enacted_year": "2023",
+    "flagship": true,
+    "priority_areas": "Multilingual Students, Community Engagement, Students of Diverse Backgrounds, Curriculum, Students with Dyslexia, Professional Development, Reading Plan, Reading Specialist, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1zv3SL2j64ty01wH8TXT85WCGDT9MLo_w/view?usp=drive_link",
+    "drive_id": "1zv3SL2j64ty01wH8TXT85WCGDT9MLo_w"
+   },
+   {
+    "bill": "HF 4483",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1pRoopGEP2VXgEpsdPvbtz14DYypxx2dM/view?usp=drive_link",
+    "drive_id": "1pRoopGEP2VXgEpsdPvbtz14DYypxx2dM"
+   },
+   {
+    "bill": "HF 5237",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students of Diverse Backgrounds, Curriculum, Professional Development, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1pxmzQWMClfYx0D2suGjAhZ2sfY_dgAw8/view?usp=drive_link",
+    "drive_id": "1pxmzQWMClfYx0D2suGjAhZ2sfY_dgAw8"
+   },
+   {
+    "bill": "SF 3567",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Multilingual Students, Community Engagement, Students of Diverse Backgrounds, Students with Dyslexia, Family Engagement, Professional Development, Reading Plan, Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/19sIZmRTz3bWYlyR0C7QeZwUmGci_qjmF/view?usp=drive_link",
+    "drive_id": "19sIZmRTz3bWYlyR0C7QeZwUmGci_qjmF"
+   }
+  ],
+  "Mississippi": [
+   {
+    "bill": "HB 578",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1LUU38qiuoF-Gthz4UiyJEeEl2i_qnW9f/view?usp=drive_link",
+    "drive_id": "1LUU38qiuoF-Gthz4UiyJEeEl2i_qnW9f"
+   },
+   {
+    "bill": "HB 754",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1hUN2vAe99saPPbnHauUMvLaXfm3IfaTh/view?usp=drive_link",
+    "drive_id": "1hUN2vAe99saPPbnHauUMvLaXfm3IfaTh"
+   },
+   {
+    "bill": "HB 817",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/1jGaKpM7XCW_un3sYzkUXc_YZoXNIuuRb/view?usp=drive_link",
+    "drive_id": "1jGaKpM7XCW_un3sYzkUXc_YZoXNIuuRb"
+   },
+   {
+    "bill": "HB 1263",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1PiGfFJnw02K8-lsd7PZ6Aeg4AqeKy7ku/view?usp=drive_link",
+    "drive_id": "1PiGfFJnw02K8-lsd7PZ6Aeg4AqeKy7ku"
+   },
+   {
+    "bill": "HB 1600",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/134K2CAS8LZGIyhuB9jUtIbfoOTb2UfRo/view?usp=drive_link",
+    "drive_id": "134K2CAS8LZGIyhuB9jUtIbfoOTb2UfRo"
+   },
+   {
+    "bill": "HB 4130",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Family Engagement",
+    "text_url": "https://drive.google.com/file/d/12Z03iEYemzqqmhi-AgqHpk1moeUogVtO/view?usp=drive_link",
+    "drive_id": "12Z03iEYemzqqmhi-AgqHpk1moeUogVtO"
+   },
+   {
+    "bill": "SB 2267",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/10BGXyLU0aNoqaQk0KY46_bYaK9WmC_xF/view?usp=drive_link",
+    "drive_id": "10BGXyLU0aNoqaQk0KY46_bYaK9WmC_xF"
+   },
+   {
+    "bill": "SB 2347",
+    "enacted_year": "2013",
+    "flagship": true,
+    "priority_areas": "Assessment, Family Engagement",
+    "text_url": "https://drive.google.com/file/d/1EYgIDWsS6eYp_E6SYG6spDFQL1zpk_pl/view?usp=drive_link",
+    "drive_id": "1EYgIDWsS6eYp_E6SYG6spDFQL1zpk_pl"
+   },
+   {
+    "bill": "SB 2511",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1Fif7aIIf3x5QMuv1HRa4zxSdT2s8BOM7/view?usp=drive_link",
+    "drive_id": "1Fif7aIIf3x5QMuv1HRa4zxSdT2s8BOM7"
+   },
+   {
+    "bill": "SB 2681",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1oZGTy1H6Ojw-Yr3oqp08vTzK42B-4oQf/view?usp=drive_link",
+    "drive_id": "1oZGTy1H6Ojw-Yr3oqp08vTzK42B-4oQf"
+   }
+  ],
+  "Missouri": [
+   {
+    "bill": "HB 2",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1AC4JuwxilPTE6bWC5wiA5afaRAKKoi30/view?usp=drive_link",
+    "drive_id": "1AC4JuwxilPTE6bWC5wiA5afaRAKKoi30"
+   },
+   {
+    "bill": "HB 2 (2019)",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1muLQM6kOuEGWXX-ZcLMjzeAXaCC9OwS9/view?usp=drive_link",
+    "drive_id": "1muLQM6kOuEGWXX-ZcLMjzeAXaCC9OwS9"
+   },
+   {
+    "bill": "HB 2 (2023)",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Assessment, Community Engagement, Reading Plan, Summer Program, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1OWl7Xd-08aQ_5QOGlNeCZC6BDB5xXbT-/view?usp=drive_link",
+    "drive_id": "1OWl7Xd-08aQ_5QOGlNeCZC6BDB5xXbT-"
+   },
+   {
+    "bill": "HB 447",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Assessment, Family Engagement",
+    "text_url": "https://drive.google.com/file/d/1bSeOOF7_EGfQ8HaRHZCIJtgMzaow0Vvu/view?usp=drive_link",
+    "drive_id": "1bSeOOF7_EGfQ8HaRHZCIJtgMzaow0Vvu"
+   },
+   {
+    "bill": "HB 2002 (2020)",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/11NDJqxMYwlTClAictRSlKmzKnQhLntii/view?usp=drive_link",
+    "drive_id": "11NDJqxMYwlTClAictRSlKmzKnQhLntii"
+   },
+   {
+    "bill": "HB 3002",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Coaching",
+    "text_url": "https://drive.google.com/file/d/1VasvAPaHAAxCh8H6mmfMrJnSVEpwKl5v/view?usp=drive_link",
+    "drive_id": "1VasvAPaHAAxCh8H6mmfMrJnSVEpwKl5v"
+   },
+   {
+    "bill": "MO SB 68",
+    "enacted_year": "2025",
+    "flagship": true,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1hNjlHeh39KHtNQQuSWLuPqxEknQgCapw/view?usp=drive_link",
+    "drive_id": "1hNjlHeh39KHtNQQuSWLuPqxEknQgCapw"
+   },
+   {
+    "bill": "SB 681",
+    "enacted_year": "2022",
+    "flagship": true,
+    "priority_areas": "Assessment, Curriculum, Students with Dyslexia, Family Engagement, Professional Development, Reading Plan, Summer Program, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1LgB5fyNauyNeEBelnN8Jr76aaN-07vkW/view?usp=drive_link",
+    "drive_id": "1LgB5fyNauyNeEBelnN8Jr76aaN-07vkW"
+   },
+   {
+    "bill": "SB 727",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Community Engagement, Family Engagement",
+    "text_url": "https://drive.google.com/file/d/1R6o1xshUG3rmeYSV0bycHBUT3bqzJHZr/view?usp=drive_link",
+    "drive_id": "1R6o1xshUG3rmeYSV0bycHBUT3bqzJHZr"
+   }
+  ],
+  "Montana": [
+   {
+    "bill": "HB 338",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/14QvlFEvyUX_qki4WybV9EUgW9hIWYEbU/view?usp=drive_link",
+    "drive_id": "14QvlFEvyUX_qki4WybV9EUgW9hIWYEbU"
+   },
+   {
+    "bill": "HB 352",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Family Engagement",
+    "text_url": "https://drive.google.com/file/d/1DrBXRoYYd-YjiwnqzA_hC4xMSF0u3yoD/view?usp=drive_link",
+    "drive_id": "1DrBXRoYYd-YjiwnqzA_hC4xMSF0u3yoD"
+   },
+   {
+    "bill": "SB 140",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/12a0ILFMOmrEXmqPMxi2pA0SEp4YwUZVR/view?usp=drive_link",
+    "drive_id": "12a0ILFMOmrEXmqPMxi2pA0SEp4YwUZVR"
+   }
+  ],
+  "Nebraska": [
+   {
+    "bill": "LB 71",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Family Engagement",
+    "text_url": "https://drive.google.com/file/d/1zGj0cVxFCGHQTGIkDYVUHA1Yl-NGUiM2/view?usp=drive_link",
+    "drive_id": "1zGj0cVxFCGHQTGIkDYVUHA1Yl-NGUiM2"
+   },
+   {
+    "bill": "LB 298",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1h8a6oHVll6CfFeJAU1eO2g8bs6HLjOwp/view?usp=drive_link",
+    "drive_id": "1h8a6oHVll6CfFeJAU1eO2g8bs6HLjOwp"
+   },
+   {
+    "bill": "LB 528",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Students of Diverse Backgrounds, Family Engagement, Reading Plan, Summer Program",
+    "text_url": "https://drive.google.com/file/d/17qhgawSbl-N5d_3B_VfcZS0GOjja5s4_/view?usp=drive_link",
+    "drive_id": "17qhgawSbl-N5d_3B_VfcZS0GOjja5s4_"
+   },
+   {
+    "bill": "LB 1081",
+    "enacted_year": "2018",
+    "flagship": true,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1Mr_SxjO_zxVzxeuT0zUJCTjciLWNFv1U/view?usp=drive_link",
+    "drive_id": "1Mr_SxjO_zxVzxeuT0zUJCTjciLWNFv1U"
+   },
+   {
+    "bill": "LB 1284",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Professional Development",
+    "text_url": "https://drive.google.com/file/d/193dHoMjM_ku3odvAucXfxP7pgt2Edu54/view?usp=drive_link",
+    "drive_id": "193dHoMjM_ku3odvAucXfxP7pgt2Edu54"
+   }
+  ],
+  "Nevada": [
+   {
+    "bill": "AB 289",
+    "enacted_year": "2019",
+    "flagship": true,
+    "priority_areas": "Assessment, Family Engagement, Reading Plan, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1fFfN2wDucObQTVcUWQyAR-whu5CVx7hF/view?usp=drive_link",
+    "drive_id": "1fFfN2wDucObQTVcUWQyAR-whu5CVx7hF"
+   },
+   {
+    "bill": "AB 335",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Multilingual Students",
+    "text_url": "https://drive.google.com/file/d/1ZUK8QRQ8ynqCVyPR0ACWX7OfhLENWPLi/view?usp=drive_link",
+    "drive_id": "1ZUK8QRQ8ynqCVyPR0ACWX7OfhLENWPLi"
+   },
+   {
+    "bill": "AB 400",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Family Engagement, Reading Plan, School Leadership, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1ngFrXd0Vt5MT8Kwvd2blb5A_0rEXW3TP/view?usp=drive_link",
+    "drive_id": "1ngFrXd0Vt5MT8Kwvd2blb5A_0rEXW3TP"
+   },
+   {
+    "bill": "SB 2",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1eM2IbPAlsWr6r9EHLX0vJfk-csncjbhm/view?usp=drive_link",
+    "drive_id": "1eM2IbPAlsWr6r9EHLX0vJfk-csncjbhm"
+   },
+   {
+    "bill": "SB 52",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1yBDyhSGcxlDB6ikjQLAk5QgK1glikZlf/view?usp=drive_link",
+    "drive_id": "1yBDyhSGcxlDB6ikjQLAk5QgK1glikZlf"
+   },
+   {
+    "bill": "SB 98",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1cJ_Fr_LTWcdL1PlD8QztYpIep93ng32y/view?usp=drive_link",
+    "drive_id": "1cJ_Fr_LTWcdL1PlD8QztYpIep93ng32y"
+   },
+   {
+    "bill": "SB 202",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1D9sAAF5s64vkZHftgPRekS56AF-X_cOg/view?usp=drive_link",
+    "drive_id": "1D9sAAF5s64vkZHftgPRekS56AF-X_cOg"
+   },
+   {
+    "bill": "SB 278",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment, Family Engagement, Reading Plan",
+    "text_url": "https://drive.google.com/file/d/15mfnAbwmsw6uViGIgf2M4nOIVnC3SwhU/view?usp=drive_link",
+    "drive_id": "15mfnAbwmsw6uViGIgf2M4nOIVnC3SwhU"
+   },
+   {
+    "bill": "SB 343",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1RGJMYl2afNK5SFNi_5anONjARSwnOEuQ/view?usp=drive_link",
+    "drive_id": "1RGJMYl2afNK5SFNi_5anONjARSwnOEuQ"
+   },
+   {
+    "bill": "SB 391",
+    "enacted_year": "2015",
+    "flagship": true,
+    "priority_areas": "Multilingual Students, Family Engagement, Reading Plan, School Leadership, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1OHCboS4U-qX_IHTxDXkZ7x9WmEU_-AU2/view?usp=drive_link",
+    "drive_id": "1OHCboS4U-qX_IHTxDXkZ7x9WmEU_-AU2"
+   },
+   {
+    "bill": "SB 460",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1GYyBy3EVkAbKNFrkhLKC_Cdnn4cQ9hoZ/view?usp=drive_link",
+    "drive_id": "1GYyBy3EVkAbKNFrkhLKC_Cdnn4cQ9hoZ"
+   },
+   {
+    "bill": "SB 467",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Multilingual Students",
+    "text_url": "https://drive.google.com/file/d/19BNPIAgaWhu8W-YBWPwk8nN9gff0nqiT/view?usp=drive_link",
+    "drive_id": "19BNPIAgaWhu8W-YBWPwk8nN9gff0nqiT"
+   }
+  ],
+  "New Hampshire": [
+   {
+    "bill": "HB 377",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1OnF6cHAAv1XvV6Il7YRol9j-dTrfCZHC/view?usp=drive_link",
+    "drive_id": "1OnF6cHAAv1XvV6Il7YRol9j-dTrfCZHC"
+   },
+   {
+    "bill": "HB 1015",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1EGtT4VIt0-0zaSp6rn09y0jvMO3lIEpS/view?usp=drive_link",
+    "drive_id": "1EGtT4VIt0-0zaSp6rn09y0jvMO3lIEpS"
+   }
+  ],
+  "New Jersey": [
+   {
+    "bill": "A 2288",
+    "enacted_year": "2024",
+    "flagship": true,
+    "priority_areas": "Students of Diverse Backgrounds",
+    "text_url": "https://drive.google.com/file/d/1bZojXfwYVSFIYl1ZcrEWsfWyTs_4foS8/view?usp=drive_link",
+    "drive_id": "1bZojXfwYVSFIYl1ZcrEWsfWyTs_4foS8"
+   }
+  ],
+  "New Mexico": [
+   {
+    "bill": "HB 2",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/15fCGMt53H2c_W8sXHcy9N_LlaGEopK5f/view?usp=drive_link",
+    "drive_id": "15fCGMt53H2c_W8sXHcy9N_LlaGEopK5f"
+   },
+   {
+    "bill": "HB 2 (2023)",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1WJ1nqqVgjncwPZEwH7GWfhVBPXexvcaw/view?usp=drive_link",
+    "drive_id": "1WJ1nqqVgjncwPZEwH7GWfhVBPXexvcaw"
+   },
+   {
+    "bill": "HB 2 (2024)",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1v6VWKZ0HgaPrgpfcEZiVNTwOgFo5j-Is/view?usp=drive_link",
+    "drive_id": "1v6VWKZ0HgaPrgpfcEZiVNTwOgFo5j-Is"
+   },
+   {
+    "bill": "HB 5",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1ZQwt9dZeWz35o4YdjVC66zLb-MgC999s/view?usp=drive_link",
+    "drive_id": "1ZQwt9dZeWz35o4YdjVC66zLb-MgC999s"
+   },
+   {
+    "bill": "HB 156",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1I8AzRU4Ns7eFAaq3IJEunqZUsSiCsMTU/view?usp=drive_link",
+    "drive_id": "1I8AzRU4Ns7eFAaq3IJEunqZUsSiCsMTU"
+   },
+   {
+    "bill": "HB 481",
+    "enacted_year": "2023",
+    "flagship": true,
+    "priority_areas": "Curriculum",
+    "text_url": "https://drive.google.com/file/d/1-X4XLxTgBi1g8E7XaVNOGmOl4bYH_4V4/view?usp=drive_link",
+    "drive_id": "1-X4XLxTgBi1g8E7XaVNOGmOl4bYH_4V4"
+   },
+   {
+    "bill": "SB 22",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Students of Diverse Backgrounds, Family Engagement",
+    "text_url": "https://drive.google.com/file/d/1RuM43OcMCRhzvBo3gjRSu1tLCyK6z_J0/view?usp=drive_link",
+    "drive_id": "1RuM43OcMCRhzvBo3gjRSu1tLCyK6z_J0"
+   },
+   {
+    "bill": "SB 398",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Professional Development, School Leadership, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1enJUbthHusKUih2eqWGJVVpJbOoKNg3W/view?usp=drive_link",
+    "drive_id": "1enJUbthHusKUih2eqWGJVVpJbOoKNg3W"
+   }
+  ],
+  "New York": [
+   {
+    "bill": "A 2898A",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1XjBLqtkzEqQ4rB8Vut3AZBpOqipcG41d/view?usp=drive_link",
+    "drive_id": "1XjBLqtkzEqQ4rB8Vut3AZBpOqipcG41d"
+   },
+   {
+    "bill": "A.2687",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/15Z35aMcOWp5OXH6hdf3KaftVtf3L9UtT/view?usp=drive_link",
+    "drive_id": "15Z35aMcOWp5OXH6hdf3KaftVtf3L9UtT"
+   },
+   {
+    "bill": "S 8089",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1MpsSsBH53rpCM4kyhA22mhu82pX28xhA/view?usp=drive_link",
+    "drive_id": "1MpsSsBH53rpCM4kyhA22mhu82pX28xhA"
+   },
+   {
+    "bill": "S 8306C",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1WFiqO_Q2cEMw1JG83DvEXvpjNubx0S_b/view?usp=drive_link",
+    "drive_id": "1WFiqO_Q2cEMw1JG83DvEXvpjNubx0S_b"
+   }
+  ],
+  "North Carolina": [
+   {
+    "bill": "HB 82",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1qpXSEN40stBnw5e_DKsmg2yh5avAlMCV/view?usp=drive_link",
+    "drive_id": "1qpXSEN40stBnw5e_DKsmg2yh5avAlMCV"
+   },
+   {
+    "bill": "HB 196",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1gAALnS1-Ddcms9ISs08BvcIVon_VfjpC/view?usp=drive_link",
+    "drive_id": "1gAALnS1-Ddcms9ISs08BvcIVon_VfjpC"
+   },
+   {
+    "bill": "HB 1043",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Summer Program",
+    "text_url": "https://drive.google.com/file/d/1_z0JpfwOI0_nmDV-7TTUm453y4ZTe7zb/view?usp=drive_link",
+    "drive_id": "1_z0JpfwOI0_nmDV-7TTUm453y4ZTe7zb"
+   },
+   {
+    "bill": "SB 105",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "School Leadership, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1AlnauDQZaKNowczhTTWEFYHr0MUzBR9F/view?usp=drive_link",
+    "drive_id": "1AlnauDQZaKNowczhTTWEFYHr0MUzBR9F"
+   },
+   {
+    "bill": "SB 343",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/17pqLzsdsA9iyrlwCDQ_9WEHUkN3k35PK/view?usp=drive_link",
+    "drive_id": "17pqLzsdsA9iyrlwCDQ_9WEHUkN3k35PK"
+   },
+   {
+    "bill": "SB 387",
+    "enacted_year": "2021",
+    "flagship": true,
+    "priority_areas": "Assessment, Curriculum, Professional Development, Reading Plan, School Leadership, Summer Program, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1ZIdrQFcDcVyW48uQ2jxPHhVB4bXsDPtp/view?usp=drive_link",
+    "drive_id": "1ZIdrQFcDcVyW48uQ2jxPHhVB4bXsDPtp"
+   }
+  ],
+  "North Dakota": [
+   {
+    "bill": "HB 1231",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1NjtyJUPYsvg0nEohlHqPug3Nj6ihEsFD/view?usp=drive_link",
+    "drive_id": "1NjtyJUPYsvg0nEohlHqPug3Nj6ihEsFD"
+   },
+   {
+    "bill": "HB 1388",
+    "enacted_year": "2021",
+    "flagship": true,
+    "priority_areas": "Curriculum, Professional Development, School Leadership, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1AB1qQWY1UirCKSrZrP5UOEVYq8kfwgLz/view?usp=drive_link",
+    "drive_id": "1AB1qQWY1UirCKSrZrP5UOEVYq8kfwgLz"
+   },
+   {
+    "bill": "HB 1461",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1Xq2z3KojYJrqw4zBCcXR22eiIoSl7TGN/view?usp=drive_link",
+    "drive_id": "1Xq2z3KojYJrqw4zBCcXR22eiIoSl7TGN"
+   },
+   {
+    "bill": "SB 2284",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1Jp60rcIbnSPQyjsRk0iR3YiGjnBlHb7T/view?usp=drive_link",
+    "drive_id": "1Jp60rcIbnSPQyjsRk0iR3YiGjnBlHb7T"
+   }
+  ],
+  "Ohio": [
+   {
+    "bill": "HB 33",
+    "enacted_year": "2023",
+    "flagship": true,
+    "priority_areas": "Curriculum, Students with Dyslexia, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1geoydmQyfmgG3Z37bgADAojQlbgtwN_Y/view?usp=drive_link",
+    "drive_id": "1geoydmQyfmgG3Z37bgADAojQlbgtwN_Y"
+   },
+   {
+    "bill": "HB 82",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1rs69ftgfsHefzEdSOtlOaylmmySeBTBV/view?usp=drive_link",
+    "drive_id": "1rs69ftgfsHefzEdSOtlOaylmmySeBTBV"
+   },
+   {
+    "bill": "HB 96",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment, Professional Development, Reading Plan, School Leadership",
+    "text_url": "https://drive.google.com/file/d/16kHvKrfqUAkStdbwhrwdcg5lbzUfFx_o/view?usp=drive_link",
+    "drive_id": "16kHvKrfqUAkStdbwhrwdcg5lbzUfFx_o"
+   },
+   {
+    "bill": "HB 101",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Family Engagement, Reading Plan, Teacher Preparation, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1MYszK_iKqe8xDl1InEXOSMCZ8bQ8UaQj/view?usp=drive_link",
+    "drive_id": "1MYszK_iKqe8xDl1InEXOSMCZ8bQ8UaQj"
+   },
+   {
+    "bill": "HB 147",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/1QrYdPPgfBOWYyOx_ii58W2PDeL6jtoFb/view?usp=drive_link",
+    "drive_id": "1QrYdPPgfBOWYyOx_ii58W2PDeL6jtoFb"
+   },
+   {
+    "bill": "HB 166",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Multilingual Students, Community Engagement, Professional Development, Reading Plan",
+    "text_url": "https://drive.google.com/file/d/17zXROk6KrSVOiIzFotR8_03f_eU2wV7T/view?usp=drive_link",
+    "drive_id": "17zXROk6KrSVOiIzFotR8_03f_eU2wV7T"
+   },
+   {
+    "bill": "HB 436",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Family Engagement, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1yoTlB8qj5qoQXky_dto993J1vhj1XyKc/view?usp=drive_link",
+    "drive_id": "1yoTlB8qj5qoQXky_dto993J1vhj1XyKc"
+   },
+   {
+    "bill": "HB 583",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Professional Development, Multi-tiered Systems of Support, Tutoring",
+    "text_url": "https://drive.google.com/file/d/18Iztsldt5V7sHGfrC8dey7kVhZaUG7WF/view?usp=drive_link",
+    "drive_id": "18Iztsldt5V7sHGfrC8dey7kVhZaUG7WF"
+   },
+   {
+    "bill": "SB 168",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1DmBZbRWctetAXi67fiDuo63ErlpNdrgt/view?usp=drive_link",
+    "drive_id": "1DmBZbRWctetAXi67fiDuo63ErlpNdrgt"
+   },
+   {
+    "bill": "SB 229",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1Ok3CSC6D5xI0nN6wiY_R0yzlImMGXoTH/view?usp=drive_link",
+    "drive_id": "1Ok3CSC6D5xI0nN6wiY_R0yzlImMGXoTH"
+   }
+  ],
+  "Oklahoma": [
+   {
+    "bill": "HB 1096",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1VTtIkT529QVCly-mw1qpC6pVt4jhYgbd/view?usp=drive_link",
+    "drive_id": "1VTtIkT529QVCly-mw1qpC6pVt4jhYgbd"
+   },
+   {
+    "bill": "HB 1228",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1KXRICwGHIPjTfn0odoBmAzlM6KmL0PwU/view?usp=drive_link",
+    "drive_id": "1KXRICwGHIPjTfn0odoBmAzlM6KmL0PwU"
+   },
+   {
+    "bill": "HB 1441",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/13h32WMjaEYeI3u4GAp_0v74pVNp5OHAi/view?usp=drive_link",
+    "drive_id": "13h32WMjaEYeI3u4GAp_0v74pVNp5OHAi"
+   },
+   {
+    "bill": "HB 2223",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1S8NVpi7uRg_Nakdaz2wC753KaH5ID3J3/view?usp=drive_link",
+    "drive_id": "1S8NVpi7uRg_Nakdaz2wC753KaH5ID3J3"
+   },
+   {
+    "bill": "HB 2749",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/1poMT5oj3qQyb5yfmnx-N9Lb4uwIeW84t/view?usp=drive_link",
+    "drive_id": "1poMT5oj3qQyb5yfmnx-N9Lb4uwIeW84t"
+   },
+   {
+    "bill": "HB 2768",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1nZ6a-0TsSwLn0OpoGFi-15lW5htq5S7e/view?usp=drive_link",
+    "drive_id": "1nZ6a-0TsSwLn0OpoGFi-15lW5htq5S7e"
+   },
+   {
+    "bill": "HB 2804",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1QhNQtglLDdekyi0ay3lSy8jh4aos9aUN/view?usp=drive_link",
+    "drive_id": "1QhNQtglLDdekyi0ay3lSy8jh4aos9aUN"
+   },
+   {
+    "bill": "SB 140",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1O1c5qlRUOc0G3DE_oiBCEXJCgAFzGw_m/view?usp=drive_link",
+    "drive_id": "1O1c5qlRUOc0G3DE_oiBCEXJCgAFzGw_m"
+   },
+   {
+    "bill": "SB 194",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1CpsvODeJMcKHL6YYOMhtJ4-fC8BfOaVm/view?usp=drive_link",
+    "drive_id": "1CpsvODeJMcKHL6YYOMhtJ4-fC8BfOaVm"
+   },
+   {
+    "bill": "SB 362",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Family Engagement, Professional Development, Reading Plan, School Leadership, Summer Program, Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1_a0HYCh9UOx2xelM31hFyPE-_XkRgBJQ/view?usp=drive_link",
+    "drive_id": "1_a0HYCh9UOx2xelM31hFyPE-_XkRgBJQ"
+   },
+   {
+    "bill": "SB 601",
+    "enacted_year": "2019",
+    "flagship": true,
+    "priority_areas": "Assessment, Family Engagement, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1DoO_iIIVfQAg8H_3jxDqGfIFFgfBiFpJ/view?usp=drive_link",
+    "drive_id": "1DoO_iIIVfQAg8H_3jxDqGfIFFgfBiFpJ"
+   },
+   {
+    "bill": "SB 841",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Professional Development, Reading Plan, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1OXcOWy43G9up8AeALEskHvUarj-BzaQo/view?usp=drive_link",
+    "drive_id": "1OXcOWy43G9up8AeALEskHvUarj-BzaQo"
+   },
+   {
+    "bill": "SB 1118",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1T8eNLl4GGMhqdpnWhH2YvDkJgwpsJg50/view?usp=drive_link",
+    "drive_id": "1T8eNLl4GGMhqdpnWhH2YvDkJgwpsJg50"
+   }
+  ],
+  "Oregon": [
+   {
+    "bill": "HB 2007",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Summer Program",
+    "text_url": "https://drive.google.com/file/d/1smfFA9YEBSNbZ0sp5_G4E-mt8VAvpbxe/view?usp=drive_link",
+    "drive_id": "1smfFA9YEBSNbZ0sp5_G4E-mt8VAvpbxe"
+   },
+   {
+    "bill": "HB 3040",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment, Coaching, Students of Diverse Backgrounds, Curriculum, Professional Development, School Leadership, Summer Program, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1eGdHcnxeFufR6zvjEV-WIzyfV4ZTGbNi/view?usp=drive_link",
+    "drive_id": "1eGdHcnxeFufR6zvjEV-WIzyfV4ZTGbNi"
+   },
+   {
+    "bill": "HB 3198",
+    "enacted_year": "2023",
+    "flagship": true,
+    "priority_areas": "Assessment, Coaching, Curriculum, Family Engagement, Professional Development, School Leadership, Summer Program, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1O6CkLzrL2BKEfcaouVluw6v_SstJp6Vz/view?usp=drive_link",
+    "drive_id": "1O6CkLzrL2BKEfcaouVluw6v_SstJp6Vz"
+   },
+   {
+    "bill": "SB 141",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Students of Diverse Backgrounds",
+    "text_url": "https://drive.google.com/file/d/1sfEt9LCeKok43Sbhf731z1sbMOpA9kiK/view?usp=drive_link",
+    "drive_id": "1sfEt9LCeKok43Sbhf731z1sbMOpA9kiK"
+   }
+  ],
+  "Pennsylvania": [
+   {
+    "bill": "HB 1210",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/19ip8RTwfqQyrzq7VVv1p3bI08oheOF_y/view?usp=drive_link",
+    "drive_id": "19ip8RTwfqQyrzq7VVv1p3bI08oheOF_y"
+   },
+   {
+    "bill": "HB 1642",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Coaching, Students with Dyslexia, Professional Development, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1_H8WnQHbS11AzhiJLLy3_2e0VUqYwT66/view?usp=drive_link",
+    "drive_id": "1_H8WnQHbS11AzhiJLLy3_2e0VUqYwT66"
+   },
+   {
+    "bill": "SB 700",
+    "enacted_year": "2024",
+    "flagship": true,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/10mUjpil-xXzRmO7I9m8asmz_J_K5O1KO/view?usp=drive_link",
+    "drive_id": "10mUjpil-xXzRmO7I9m8asmz_J_K5O1KO"
+   },
+   {
+    "bill": "SB 801",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Coaching, Curriculum, Professional Development, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1EHebVQZ-z3OlJsfoEnHz5xEuP45uP3ME/view?usp=drive_link",
+    "drive_id": "1EHebVQZ-z3OlJsfoEnHz5xEuP45uP3ME"
+   }
+  ],
+  "Rhode Island": [
+   {
+    "bill": "HB 5887",
+    "enacted_year": "2019",
+    "flagship": true,
+    "priority_areas": "Students with Dyslexia, Family Engagement, Professional Development, School Leadership, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1yUSBHu_bSqLIcLZlBbMO-LsMXxi-ux5a/view?usp=drive_link",
+    "drive_id": "1yUSBHu_bSqLIcLZlBbMO-LsMXxi-ux5a"
+   },
+   {
+    "bill": "HB 7164",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Professional Development, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1qyvUI-zJvjTRDajnZvo91GnQIujmkW4y/view?usp=drive_link",
+    "drive_id": "1qyvUI-zJvjTRDajnZvo91GnQIujmkW4y"
+   },
+   {
+    "bill": "SB 2169",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Professional Development, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/105FMePeyS4GCC3acS9dqKsad1oTEyhCD/view?usp=drive_link",
+    "drive_id": "105FMePeyS4GCC3acS9dqKsad1oTEyhCD"
+   }
+  ],
+  "South Carolina": [
+   {
+    "bill": "H 3994",
+    "enacted_year": "2014",
+    "flagship": true,
+    "priority_areas": "Assessment, Coaching, Community Engagement, Family Engagement, Professional Development, School Leadership, Summer Program, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1u4KnPWQl2nKGzm4nZhZtSOT0UCFNsSUJ/view?usp=drive_link",
+    "drive_id": "1u4KnPWQl2nKGzm4nZhZtSOT0UCFNsSUJ"
+   },
+   {
+    "bill": "HB 4100",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Coaching, Community Engagement, Summer Program",
+    "text_url": "https://drive.google.com/file/d/1DxY9eCh02xtNRfU2kE4XfPwtFSFz1a8n/view?usp=drive_link",
+    "drive_id": "1DxY9eCh02xtNRfU2kE4XfPwtFSFz1a8n"
+   },
+   {
+    "bill": "SB 0418",
+    "enacted_year": "2024",
+    "flagship": true,
+    "priority_areas": "Assessment, Coaching, Community Engagement, Family Engagement, Professional Development, School Leadership, Summer Program, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1392g-LCatlkhRNv1pE0zo5t_cHKkfUIY/view?usp=drive_link",
+    "drive_id": "1392g-LCatlkhRNv1pE0zo5t_cHKkfUIY"
+   }
+  ],
+  "South Dakota": [
+   {
+    "bill": "HB 1175",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/11gl_0lpsf-0GTW7Rqt8cifvBEycXIU8e/view?usp=drive_link",
+    "drive_id": "11gl_0lpsf-0GTW7Rqt8cifvBEycXIU8e"
+   }
+  ],
+  "Tennessee": [
+   {
+    "bill": "HB 7004",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "After School Program, Assessment, Community Engagement, Summer Program, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1TCNIZPf-u2BOP6m4fkUpmAfEUjRR6UGC/view?usp=drive_link",
+    "drive_id": "1TCNIZPf-u2BOP6m4fkUpmAfEUjRR6UGC"
+   },
+   {
+    "bill": "SB 249",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/11lsuSnT3m-ZGXgdXptgzts2iQrJY8KJs/view?usp=drive_link",
+    "drive_id": "11lsuSnT3m-ZGXgdXptgzts2iQrJY8KJs"
+   },
+   {
+    "bill": "SB 1003",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1IZaENHrrmLGwPJkhqVXovOxNjtm6o1dd/view?usp=drive_link",
+    "drive_id": "1IZaENHrrmLGwPJkhqVXovOxNjtm6o1dd"
+   },
+   {
+    "bill": "SB 2163",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1l6ZEOUUDCjhIoSOcFxh_N86_uWFCLgw8/view?usp=drive_link",
+    "drive_id": "1l6ZEOUUDCjhIoSOcFxh_N86_uWFCLgw8"
+   },
+   {
+    "bill": "SB 7003",
+    "enacted_year": "2021",
+    "flagship": true,
+    "priority_areas": "Assessment, Curriculum, Students with Dyslexia, Family Engagement, Professional Development, School Leadership, Teacher Preparation, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/14UjxdcElDq3JiDEl6nYQMuHKgcGiVk42/view?usp=drive_link",
+    "drive_id": "14UjxdcElDq3JiDEl6nYQMuHKgcGiVk42"
+   }
+  ],
+  "Texas": [
+   {
+    "bill": "HB 1 (2019)",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1c4TEGb2bwVrHnPqcYtkxnP1RxW0vHnou/view?usp=drive_link",
+    "drive_id": "1c4TEGb2bwVrHnPqcYtkxnP1RxW0vHnou"
+   },
+   {
+    "bill": "HB 1 (2023)",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1LvAUUbqVqPCTizk5ux00v3Ms2DXD37eM/view?usp=drive_link",
+    "drive_id": "1LvAUUbqVqPCTizk5ux00v3Ms2DXD37eM"
+   },
+   {
+    "bill": "HB 2",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Professional Development, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1EQv2QyQOkJ-TBIScuFRQDv18eMYGy4Hj/view?usp=drive_link",
+    "drive_id": "1EQv2QyQOkJ-TBIScuFRQDv18eMYGy4Hj"
+   },
+   {
+    "bill": "HB 3",
+    "enacted_year": "2019",
+    "flagship": true,
+    "priority_areas": "Assessment, Students with Dyslexia, Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1ar08otKxSpA_yVTDbTitE6F7ktRn3U23/view?usp=drive_link",
+    "drive_id": "1ar08otKxSpA_yVTDbTitE6F7ktRn3U23"
+   },
+   {
+    "bill": "HB 1605",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1kTf4H1grS3mnV0IjgQ6jNfCGX2B7b83P/view?usp=drive_link",
+    "drive_id": "1kTf4H1grS3mnV0IjgQ6jNfCGX2B7b83P"
+   },
+   {
+    "bill": "HB 3906",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1GN8u5jJ2I1Rs0JEnaP1P9SIVEgQJbcO5/view?usp=drive_link",
+    "drive_id": "1GN8u5jJ2I1Rs0JEnaP1P9SIVEgQJbcO5"
+   },
+   {
+    "bill": "HB 3928",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Family Engagement",
+    "text_url": "https://drive.google.com/file/d/1YVkXTaZYe22RTxtfIlv_X7MxEKxTuryz/view?usp=drive_link",
+    "drive_id": "1YVkXTaZYe22RTxtfIlv_X7MxEKxTuryz"
+   },
+   {
+    "bill": "HB 4545",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1EOY9WsL8uijcfdS24RwfIXDxLdIMkroz/view?usp=drive_link",
+    "drive_id": "1EOY9WsL8uijcfdS24RwfIXDxLdIMkroz"
+   },
+   {
+    "bill": "SB 1",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Community Engagement",
+    "text_url": "https://drive.google.com/file/d/1KbvesrOjce8vLyHtCq12tZ-7-hSRULEi/view?usp=drive_link",
+    "drive_id": "1KbvesrOjce8vLyHtCq12tZ-7-hSRULEi"
+   },
+   {
+    "bill": "SB 1267",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1rbOM3bEbfPZjZWdHwany8JIgSgvemEVY/view?usp=drive_link",
+    "drive_id": "1rbOM3bEbfPZjZWdHwany8JIgSgvemEVY"
+   },
+   {
+    "bill": "SB 2066",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Assessment, Multilingual Students, Professional Development",
+    "text_url": "https://drive.google.com/file/d/1LiLrme6opmdmRqeNb7j5Ryp6noG3YE6c/view?usp=drive_link",
+    "drive_id": "1LiLrme6opmdmRqeNb7j5Ryp6noG3YE6c"
+   },
+   {
+    "bill": "SB 2075",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1LI79VEPaFuVqN2TvIz5Zsja-MorIHZIC/view?usp=drive_link",
+    "drive_id": "1LI79VEPaFuVqN2TvIz5Zsja-MorIHZIC"
+   }
+  ],
+  "Utah": [
+   {
+    "bill": "HB 27",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Professional Development, School Leadership, Multi-tiered Systems of Support, Tutoring",
+    "text_url": "https://drive.google.com/file/d/175LOnpdLkC5eChWw0pE9ZzB9IO4s9ef3/view?usp=drive_link",
+    "drive_id": "175LOnpdLkC5eChWw0pE9ZzB9IO4s9ef3"
+   },
+   {
+    "bill": "HB 28",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1B7sFUPQBbrBGIkSG0MfViD3UyMDjqPZL/view?usp=drive_link",
+    "drive_id": "1B7sFUPQBbrBGIkSG0MfViD3UyMDjqPZL"
+   },
+   {
+    "bill": "HB 76",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1XGbSiRLM3jqAtvBuEVuC98JzO0WG5hZQ/view?usp=drive_link",
+    "drive_id": "1XGbSiRLM3jqAtvBuEVuC98JzO0WG5hZQ"
+   },
+   {
+    "bill": "HB 99",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1oq0BdhnbGhBSB6l_G3GQ43aVbmkEDeSF/view?usp=drive_link",
+    "drive_id": "1oq0BdhnbGhBSB6l_G3GQ43aVbmkEDeSF"
+   },
+   {
+    "bill": "HB 114",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/1ICwMo_EAIcDM3Z3Xwf4teqaA5kJoR2Ld/view?usp=drive_link",
+    "drive_id": "1ICwMo_EAIcDM3Z3Xwf4teqaA5kJoR2Ld"
+   },
+   {
+    "bill": "HB 182",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1bh6_3IBCkarcit76zEBkgU29Ybogk2kb/view?usp=drive_link",
+    "drive_id": "1bh6_3IBCkarcit76zEBkgU29Ybogk2kb"
+   },
+   {
+    "bill": "HB 208",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1scFHTmK8iaopXjvuYjyFhpAv9QORYeQM/view?usp=drive_link",
+    "drive_id": "1scFHTmK8iaopXjvuYjyFhpAv9QORYeQM"
+   },
+   {
+    "bill": "HB 360",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1wAvVMN_3G7G0OTr803w3g45e0qhRtpoU/view?usp=drive_link",
+    "drive_id": "1wAvVMN_3G7G0OTr803w3g45e0qhRtpoU"
+   },
+   {
+    "bill": "HB 463",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1KxkygMENxe4SYHO9LSCudiQmBRr3nXgP/view?usp=drive_link",
+    "drive_id": "1KxkygMENxe4SYHO9LSCudiQmBRr3nXgP"
+   },
+   {
+    "bill": "HB 481",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1GN3FaBUF4mjoDNq25KsCKn8vEswAyqDC/view?usp=drive_link",
+    "drive_id": "1GN3FaBUF4mjoDNq25KsCKn8vEswAyqDC"
+   },
+   {
+    "bill": "HB 5012",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1x-rvPbwitH8vWXxBkfxm5K_EjESkch-f/view?usp=drive_link",
+    "drive_id": "1x-rvPbwitH8vWXxBkfxm5K_EjESkch-f"
+   },
+   {
+    "bill": "SB 14",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1Jlhs0KrDxvtjvsiqf9m5GrC0GnnW5U5i/view?usp=drive_link",
+    "drive_id": "1Jlhs0KrDxvtjvsiqf9m5GrC0GnnW5U5i"
+   },
+   {
+    "bill": "SB 37",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1KajjKPoVvGQWLjz_KZijsM27cKGmnJr-/view?usp=drive_link",
+    "drive_id": "1KajjKPoVvGQWLjz_KZijsM27cKGmnJr-"
+   },
+   {
+    "bill": "SB 43",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1UjV4JJ6Zgh7XqVmhz1zXW77lRUNOwCts/view?usp=drive_link",
+    "drive_id": "1UjV4JJ6Zgh7XqVmhz1zXW77lRUNOwCts"
+   },
+   {
+    "bill": "SB 44",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Assessment, Family Engagement, Reading Plan",
+    "text_url": "https://drive.google.com/file/d/1bi1PuPMFxU6LfvmpjM7WHwLB_JmfM_Yd/view?usp=drive_link",
+    "drive_id": "1bi1PuPMFxU6LfvmpjM7WHwLB_JmfM_Yd"
+   },
+   {
+    "bill": "SB 73",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment, Family Engagement",
+    "text_url": "https://drive.google.com/file/d/1ZP5V1RwlYAeBNRdLna6fKLrzRGvnAGH2/view?usp=drive_link",
+    "drive_id": "1ZP5V1RwlYAeBNRdLna6fKLrzRGvnAGH2"
+   },
+   {
+    "bill": "SB 127",
+    "enacted_year": "2022",
+    "flagship": true,
+    "priority_areas": "Assessment, Coaching, Community Engagement, Curriculum, Professional Development, School Leadership, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1tAqzfrGl8DkrBitg852JWC6u7gdxHThP/view?usp=drive_link",
+    "drive_id": "1tAqzfrGl8DkrBitg852JWC6u7gdxHThP"
+   },
+   {
+    "bill": "SB 149",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1ycMeGjU-WYEwVCP2oFJiGP_lJ80IIZ_A/view?usp=drive_link",
+    "drive_id": "1ycMeGjU-WYEwVCP2oFJiGP_lJ80IIZ_A"
+   },
+   {
+    "bill": "SB 166",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/19t00-7h0KSISbwJorQChMQLEh3GGhpOw/view?usp=drive_link",
+    "drive_id": "19t00-7h0KSISbwJorQChMQLEh3GGhpOw"
+   },
+   {
+    "bill": "SB 229",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1SPWpFrxFYm0lDYi2AZSYiVjqyvjbljXf/view?usp=drive_link",
+    "drive_id": "1SPWpFrxFYm0lDYi2AZSYiVjqyvjbljXf"
+   },
+   {
+    "bill": "SB 258",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Family Engagement",
+    "text_url": "https://drive.google.com/file/d/1al40xTXaTfXU9iT6_a3j28CxdO9AxbxN/view?usp=drive_link",
+    "drive_id": "1al40xTXaTfXU9iT6_a3j28CxdO9AxbxN"
+   }
+  ],
+  "Vermont": [
+   {
+    "bill": "HB 480",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1xJx3VCGo2k_uCnWw4RB6VUmPg1oCdOAP/view?usp=drive_link",
+    "drive_id": "1xJx3VCGo2k_uCnWw4RB6VUmPg1oCdOAP"
+   },
+   {
+    "bill": "S 114",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1M6PRRx9DO5hNJ-Y1yYQS4dRBeIhbGSst/view?usp=drive_link",
+    "drive_id": "1M6PRRx9DO5hNJ-Y1yYQS4dRBeIhbGSst"
+   },
+   {
+    "bill": "S 204",
+    "enacted_year": "2024",
+    "flagship": true,
+    "priority_areas": "Assessment, Community Engagement, Students of Diverse Backgrounds, Professional Development, School Leadership, Teacher Preparation, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1paCdh_mqrJfHMnhPD2oIglqckIPgCkrC/view?usp=drive_link",
+    "drive_id": "1paCdh_mqrJfHMnhPD2oIglqckIPgCkrC"
+   }
+  ],
+  "Virginia": [
+   {
+    "bill": "HB 319",
+    "enacted_year": "2022",
+    "flagship": true,
+    "priority_areas": "Assessment, Students with Dyslexia, Professional Development, Reading Plan, School Leadership, Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1wP83nblxErcPP8lGWcwsJTpaJsoIfRR6/view?usp=drive_link",
+    "drive_id": "1wP83nblxErcPP8lGWcwsJTpaJsoIfRR6"
+   },
+   {
+    "bill": "HB 410",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1Z7WHh52mKHP01YUVbh6baPRTJUZVXib3/view?usp=drive_link",
+    "drive_id": "1Z7WHh52mKHP01YUVbh6baPRTJUZVXib3"
+   },
+   {
+    "bill": "HB 419",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1ah1quM1dO6nplZAaeZMoFQoRdbLS8wt6/view?usp=drive_link",
+    "drive_id": "1ah1quM1dO6nplZAaeZMoFQoRdbLS8wt6"
+   },
+   {
+    "bill": "HB 632",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1vjg0wIkYuNY3z-2DILmT5eI00QTkSfmB/view?usp=drive_link",
+    "drive_id": "1vjg0wIkYuNY3z-2DILmT5eI00QTkSfmB"
+   },
+   {
+    "bill": "HB 647",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Family Engagement, Reading Plan",
+    "text_url": "https://drive.google.com/file/d/1CjVuBaSC0vgye40AA67d6k_HQqcb5vVf/view?usp=drive_link",
+    "drive_id": "1CjVuBaSC0vgye40AA67d6k_HQqcb5vVf"
+   },
+   {
+    "bill": "HB 731",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1YjAVJMyyviDli8_5b_eywnJExAirVHpT/view?usp=drive_link",
+    "drive_id": "1YjAVJMyyviDli8_5b_eywnJExAirVHpT"
+   },
+   {
+    "bill": "HB 894",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1Xne05RzD4Hp07ATO3NajA7ipnwjRG0fh/view?usp=drive_link",
+    "drive_id": "1Xne05RzD4Hp07ATO3NajA7ipnwjRG0fh"
+   },
+   {
+    "bill": "HB 975",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1IC6oEDYvnNrsTqHq9RgiuN6i5hFueeS4/view?usp=drive_link",
+    "drive_id": "1IC6oEDYvnNrsTqHq9RgiuN6i5hFueeS4"
+   },
+   {
+    "bill": "HB 1012",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/15_AK4RHFsMELlBvgXvhWWyOqaTijxDoD/view?usp=drive_link",
+    "drive_id": "15_AK4RHFsMELlBvgXvhWWyOqaTijxDoD"
+   },
+   {
+    "bill": "HB 1075",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Community Engagement",
+    "text_url": "https://drive.google.com/file/d/1aO80-WmkFcL31pUjCz1NV5BGk8hZIls8/view?usp=drive_link",
+    "drive_id": "1aO80-WmkFcL31pUjCz1NV5BGk8hZIls8"
+   },
+   {
+    "bill": "HB 1089",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Professional Development, School Leadership, Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1uw3GO95wJQ5wmlG2k5MZBhuf3zYDZsAm/view?usp=drive_link",
+    "drive_id": "1uw3GO95wJQ5wmlG2k5MZBhuf3zYDZsAm"
+   },
+   {
+    "bill": "HB 1276",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Assessment, Summer Program",
+    "text_url": "https://drive.google.com/file/d/1WZ8cjUstIFPUyjQoq9vUkdsyQLqKNt_I/view?usp=drive_link",
+    "drive_id": "1WZ8cjUstIFPUyjQoq9vUkdsyQLqKNt_I"
+   },
+   {
+    "bill": "HB 1508",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/13I4ZjPusPIBjeOBx9_pww0l6ZrnwIzxt/view?usp=drive_link",
+    "drive_id": "13I4ZjPusPIBjeOBx9_pww0l6ZrnwIzxt"
+   },
+   {
+    "bill": "HB 1526",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Family Engagement, Professional Development, Reading Plan, School Leadership, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1t2aL3ABKGTSjccKGzFA9so90GNgjXQtC/view?usp=drive_link",
+    "drive_id": "1t2aL3ABKGTSjccKGzFA9so90GNgjXQtC"
+   },
+   {
+    "bill": "HB 1550",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1Y1vQT5MPy6zuy82EFHzpumphkQgHrqaP/view?usp=drive_link",
+    "drive_id": "1Y1vQT5MPy6zuy82EFHzpumphkQgHrqaP"
+   },
+   {
+    "bill": "HB 1629",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "School Leadership",
+    "text_url": "https://drive.google.com/file/d/1tM_B-bX2bWo-JPVPkLVUipzJCsdOUX7O/view?usp=drive_link",
+    "drive_id": "1tM_B-bX2bWo-JPVPkLVUipzJCsdOUX7O"
+   },
+   {
+    "bill": "HB 1865",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1-y6znK9Gb7nMcHeAih3N6-_jBZgcp2nD/view?usp=drive_link",
+    "drive_id": "1-y6znK9Gb7nMcHeAih3N6-_jBZgcp2nD"
+   },
+   {
+    "bill": "HB 1957",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/1Duf0knbawHewyk6-u5zD-iZpXZgIypZW/view?usp=drive_link",
+    "drive_id": "1Duf0knbawHewyk6-u5zD-iZpXZgIypZW"
+   },
+   {
+    "bill": "HB 2018",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1mx6sVz-MrKlkzNYfRU-u8J9Qsi-lOE7l/view?usp=drive_link",
+    "drive_id": "1mx6sVz-MrKlkzNYfRU-u8J9Qsi-lOE7l"
+   },
+   {
+    "bill": "HB 2037",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1NpwMcE4ifdgWryiYT_RL_7TnyTUfGsu7/view?usp=drive_link",
+    "drive_id": "1NpwMcE4ifdgWryiYT_RL_7TnyTUfGsu7"
+   },
+   {
+    "bill": "HB 2124",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/18AzlhovV2Rqp6XZV-ES8LnYLRWV6xFDD/view?usp=drive_link",
+    "drive_id": "18AzlhovV2Rqp6XZV-ES8LnYLRWV6xFDD"
+   },
+   {
+    "bill": "HB 2137",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1dgDPLqSpYJwSfBNL-TES-kHH-DUJS7Ct/view?usp=drive_link",
+    "drive_id": "1dgDPLqSpYJwSfBNL-TES-kHH-DUJS7Ct"
+   },
+   {
+    "bill": "HB 2225",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1wtm4dtS2FcD8n8HOhiKeDWaPKiyGdLgm/view?usp=drive_link",
+    "drive_id": "1wtm4dtS2FcD8n8HOhiKeDWaPKiyGdLgm"
+   },
+   {
+    "bill": "HB 2360",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Reading Plan",
+    "text_url": "https://drive.google.com/file/d/197PQH4eUkSS8Ds6D0L9ganqqW0LegsNz/view?usp=drive_link",
+    "drive_id": "197PQH4eUkSS8Ds6D0L9ganqqW0LegsNz"
+   },
+   {
+    "bill": "HB 6001",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Assessment, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1HgGN33t53N8lJdm7ractXLBBC4HUT6QK/view?usp=drive_link",
+    "drive_id": "1HgGN33t53N8lJdm7ractXLBBC4HUT6QK"
+   },
+   {
+    "bill": "SB 154",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1ss3G6F5Ap6WEIv7eYTylazfi1RcCwv-g/view?usp=drive_link",
+    "drive_id": "1ss3G6F5Ap6WEIv7eYTylazfi1RcCwv-g"
+   },
+   {
+    "bill": "SB 238",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/19zINxc1sn6ZMVifAz1VQfrqIqnJYTGE2/view?usp=drive_link",
+    "drive_id": "19zINxc1sn6ZMVifAz1VQfrqIqnJYTGE2"
+   },
+   {
+    "bill": "SB 904",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/17zpyMdIcDN7lQ2REpenSv82bG475lbGA/view?usp=drive_link",
+    "drive_id": "17zpyMdIcDN7lQ2REpenSv82bG475lbGA"
+   },
+   {
+    "bill": "SB 955",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Professional Development, Reading Plan, School Leadership, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/17TfpC_lU18aXoAhsiDllLd-WiqPCNAJN/view?usp=drive_link",
+    "drive_id": "17TfpC_lU18aXoAhsiDllLd-WiqPCNAJN"
+   },
+   {
+    "bill": "SB 1043",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1CsMaLmNBI2EG-vL2ug_GrOMQOwgjeucg/view?usp=drive_link",
+    "drive_id": "1CsMaLmNBI2EG-vL2ug_GrOMQOwgjeucg"
+   },
+   {
+    "bill": "SB 1175",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Professional Development, Reading Plan, School Leadership, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1evIRCuAF3YO0Z1dvdLR0l-0ApzI6pcdQ/view?usp=drive_link",
+    "drive_id": "1evIRCuAF3YO0Z1dvdLR0l-0ApzI6pcdQ"
+   },
+   {
+    "bill": "SB 1257",
+    "enacted_year": "2021",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1ALeIyQceOX41mfTIp5vqehyFq68FLjya/view?usp=drive_link",
+    "drive_id": "1ALeIyQceOX41mfTIp5vqehyFq68FLjya"
+   },
+   {
+    "bill": "SB 1293",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Professional Development",
+    "text_url": "https://drive.google.com/file/d/1bbf_DYgAMs4T8uwJAYPlK3jE4c-pHylF/view?usp=drive_link",
+    "drive_id": "1bbf_DYgAMs4T8uwJAYPlK3jE4c-pHylF"
+   },
+   {
+    "bill": "SB 1406",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/19JxcjBn3T2dKkUZObkDx_709Nvmfs8c5/view?usp=drive_link",
+    "drive_id": "19JxcjBn3T2dKkUZObkDx_709Nvmfs8c5"
+   },
+   {
+    "bill": "SB 1718",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1R34JCn7rgacbqxPT0Q5lmAg38n4Vq1GT/view?usp=drive_link",
+    "drive_id": "1R34JCn7rgacbqxPT0Q5lmAg38n4Vq1GT"
+   }
+  ],
+  "Washington": [
+   {
+    "bill": "SB 5167",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Community Engagement",
+    "text_url": "https://drive.google.com/file/d/1J5cU7drHBzGFm6cmHq2KEyWbP17jCx4B/view?usp=drive_link",
+    "drive_id": "1J5cU7drHBzGFm6cmHq2KEyWbP17jCx4B"
+   },
+   {
+    "bill": "SB 5187",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Community Engagement, Students of Diverse Backgrounds",
+    "text_url": "https://drive.google.com/file/d/1ndI4r0ru6HcpyIVK3C_gzzFaBEOomtmW/view?usp=drive_link",
+    "drive_id": "1ndI4r0ru6HcpyIVK3C_gzzFaBEOomtmW"
+   },
+   {
+    "bill": "SB 5462",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1BdoW4XIgZeKX64RIrrfaPceKwWuIAtNj/view?usp=drive_link",
+    "drive_id": "1BdoW4XIgZeKX64RIrrfaPceKwWuIAtNj"
+   },
+   {
+    "bill": "SB 5693",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Community Engagement, Students of Diverse Backgrounds, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1R_dWHGEYlayJTtt7mQJuVahm3EzdYZfN/view?usp=drive_link",
+    "drive_id": "1R_dWHGEYlayJTtt7mQJuVahm3EzdYZfN"
+   },
+   {
+    "bill": "SB 5950",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Community Engagement, Students of Diverse Backgrounds",
+    "text_url": "https://drive.google.com/file/d/1L9A78iHyC1NNBOG0nXg8lhsQGt-t0Zq_/view?usp=drive_link",
+    "drive_id": "1L9A78iHyC1NNBOG0nXg8lhsQGt-t0Zq_"
+   },
+   {
+    "bill": "SB 6168",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1uhSoNkDiIF2PYRS99LvI71VmY3uEZtky/view?usp=drive_link",
+    "drive_id": "1uhSoNkDiIF2PYRS99LvI71VmY3uEZtky"
+   }
+  ],
+  "West Virginia": [
+   {
+    "bill": "HB 3035",
+    "enacted_year": "2023",
+    "flagship": true,
+    "priority_areas": "Assessment, Students with Dyslexia, Family Engagement, Professional Development, School Leadership, Reading Specialist, Teacher Preparation, Multi-tiered Systems of Support",
+    "text_url": "https://drive.google.com/file/d/1VpdfsM_oadX4e4Zd48CDKtAWwO69w62f/view?usp=drive_link",
+    "drive_id": "1VpdfsM_oadX4e4Zd48CDKtAWwO69w62f"
+   },
+   {
+    "bill": "HB 5158",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Reading Specialist",
+    "text_url": "https://drive.google.com/file/d/1rH_WxJfiOpw6rs6C4ntdNK3nuCKQ775S/view?usp=drive_link",
+    "drive_id": "1rH_WxJfiOpw6rs6C4ntdNK3nuCKQ775S"
+   },
+   {
+    "bill": "SB 688",
+    "enacted_year": "2023",
+    "flagship": false,
+    "priority_areas": "Tutoring",
+    "text_url": "https://drive.google.com/file/d/1z6URh8SbAnMyQM0siHGjr7LDKh6ZaCLy/view?usp=drive_link",
+    "drive_id": "1z6URh8SbAnMyQM0siHGjr7LDKh6ZaCLy"
+   }
+  ],
+  "Wisconsin": [
+   {
+    "bill": "AB 110",
+    "enacted_year": "2020",
+    "flagship": false,
+    "priority_areas": "Students with Dyslexia",
+    "text_url": "https://drive.google.com/file/d/1VNprVlf6v2EMMMyh9QQiUoR1-bwEzg_3/view?usp=drive_link",
+    "drive_id": "1VNprVlf6v2EMMMyh9QQiUoR1-bwEzg_3"
+   },
+   {
+    "bill": "AB 321",
+    "enacted_year": "2023",
+    "flagship": true,
+    "priority_areas": "Assessment, Coaching, Curriculum, Students with Dyslexia, Professional Development, Reading Plan, School Leadership, Reading Specialist, Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1QlMi0UFpvYfhQv66LHFpYQD6jDJCzvf1/view?usp=drive_link",
+    "drive_id": "1QlMi0UFpvYfhQv66LHFpYQD6jDJCzvf1"
+   },
+   {
+    "bill": "SB 45",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "Coaching, Summer Program, Teacher Preparation, Tutoring",
+    "text_url": "https://drive.google.com/file/d/1XpCwnTydnfSOefVXbK9rrXVD1UfWXrp1/view?usp=drive_link",
+    "drive_id": "1XpCwnTydnfSOefVXbK9rrXVD1UfWXrp1"
+   },
+   {
+    "bill": "SB 589",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Teacher Preparation",
+    "text_url": "https://drive.google.com/file/d/1Xzc-8g_VqcQIq6p4smOS-12puqAft0lB/view?usp=drive_link",
+    "drive_id": "1Xzc-8g_VqcQIq6p4smOS-12puqAft0lB"
+   },
+   {
+    "bill": "SB 990",
+    "enacted_year": "2024",
+    "flagship": false,
+    "priority_areas": "Professional Development, School Leadership",
+    "text_url": "https://drive.google.com/file/d/1pN8txUt0gn6jIQp-_KfmwSp8WvbktMXi/view?usp=drive_link",
+    "drive_id": "1pN8txUt0gn6jIQp-_KfmwSp8WvbktMXi"
+   }
+  ],
+  "Wyoming": [
+   {
+    "bill": "HB 0297",
+    "enacted_year": "2019",
+    "flagship": false,
+    "priority_areas": "Assessment",
+    "text_url": "https://drive.google.com/file/d/13Wp42AsIxLpFM1C5-2nfmafXEQbWrw6_/view?usp=drive_link",
+    "drive_id": "13Wp42AsIxLpFM1C5-2nfmafXEQbWrw6_"
+   },
+   {
+    "bill": "SF 0013",
+    "enacted_year": "2025",
+    "flagship": false,
+    "priority_areas": "",
+    "text_url": "https://drive.google.com/file/d/1CkIHDKWAB8u_FkZs8A7eH5JS_WUCq0da/view?usp=drive_link",
+    "drive_id": "1CkIHDKWAB8u_FkZs8A7eH5JS_WUCq0da"
+   },
+   {
+    "bill": "SF 0032",
+    "enacted_year": "2022",
+    "flagship": false,
+    "priority_areas": "Assessment, Students with Dyslexia, Professional Development, Reading Plan",
+    "text_url": "https://drive.google.com/file/d/1MSbUebd7QG3sjNHgoArjVZKU010FQteM/view?usp=drive_link",
+    "drive_id": "1MSbUebd7QG3sjNHgoArjVZKU010FQteM"
+   }
+  ]
+ }
+}

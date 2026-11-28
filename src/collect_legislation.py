@@ -78,6 +78,34 @@ def build_inventory() -> None:
 
 
 MIN_TEXT_CHARS = 1000
+HEAD_CHARS = 4000
+EXCERPT_CHARS = 40000
+CONTEXT_LINES = 6
+READING = re.compile(r"read|literac|dyslexi|phonic|phonem|decod|vocabular|comprehension|fluen", re.I)
+
+
+def screening_text(text: str) -> str:
+    """Long bills: the opening of the bill plus every passage that mentions reading
+    (matching lines with surrounding context), so reading sections deep inside large
+    bills reach the screener. Capped at EXCERPT_CHARS."""
+    if len(text) <= EXCERPT_CHARS:
+        return text
+    head = text[:HEAD_CHARS]
+    lines = text[HEAD_CHARS:].splitlines()
+    keep = set()
+    for i, line in enumerate(lines):
+        if READING.search(line):
+            keep.update(range(max(0, i - CONTEXT_LINES), min(len(lines), i + CONTEXT_LINES + 1)))
+    parts, prev = [], -2
+    for i in sorted(keep):
+        if i != prev + 1:
+            parts.append("\n[...]\n")
+        parts.append(lines[i])
+        prev = i
+    body = "\n".join(parts)
+    note = ("[Excerpt: the bill opening, then every passage mentioning reading or literacy, "
+            "from a bill of {:,} characters.]\n\n".format(len(text)))
+    return (note + head + body)[:EXCERPT_CHARS]
 
 
 def ordered(bills: list[dict]) -> list[dict]:
@@ -146,7 +174,8 @@ def select() -> None:
                 continue
             text, content = fetched
             result = screen(CORPUS, title, f"State: {state}\nBill: {bill['bill']}\n"
-                                           f"Enacted: {bill['enacted_year']}\n\n{text}")
+                                           f"Enacted: {bill['enacted_year']}\n\n{screening_text(text)}",
+                            max_chars=EXCERPT_CHARS + 500)
             decision = "include" if result["eligible"] else "exclude"
             log_decision({**base, "decision": decision, "criterion": result["criterion"],
                           "reason": result["reason"], "model": result["model"]})
