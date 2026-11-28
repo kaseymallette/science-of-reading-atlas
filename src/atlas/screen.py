@@ -54,7 +54,8 @@ CORPUS_RULES = {
         "readers, including the preparation or professional development of the teachers who "
         "teach them; it need not name specific grades. Articles mainly about middle or high "
         "school, adult literacy, or education politics without a focus on reading development "
-        "or instruction are NOT eligible."
+        "or instruction are NOT eligible. Articles mainly about a product, app, media program, "
+        "company, or fundraising campaign, even one for children's reading, are NOT eligible."
     ),
     "legislation": (
         "It is an enacted bill that concerns reading or literacy. Enactment has already been "
