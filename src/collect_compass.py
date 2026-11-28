@@ -2,6 +2,7 @@
 
 Usage:
     uv run src/collect_compass.py inventory   # read each state's Compass page (~9 min)
+    uv run src/collect_compass.py ingest-saved   # add pages saved from a browser to data/manual/agencies/
 
 The Compass robots.txt sets Crawl-delay: 10, so every request waits 10 s.
 Each state's inventory is every link on its Compass state page, with the link text
@@ -85,9 +86,37 @@ def build_inventory() -> None:
     print(f"\n{len(states)} states, {total} links -> {INVENTORY}")
 
 
+MANUAL_DIR = INVENTORY_DIR.parent / "manual" / "agencies"
+
+
+def ingest_saved() -> None:
+    """Add state pages saved from a browser (any .html in data/manual/agencies/).
+    The state is read from the page's canonical URL, so file names do not matter."""
+    data = json.loads(INVENTORY.read_text())
+    for path in sorted(MANUAL_DIR.glob("*.htm*")):
+        html = path.read_text(encoding="utf-8", errors="replace")
+        m = re.search(r'policymakers-and-state-education-agencies/([a-z-]+)/', html)
+        if not m or m.group(1) in EXCLUDED:
+            print(f"{path.name}: not a Compass state page, skipped")
+            continue
+        slug = m.group(1)
+        updated, links = state_links(html)
+        data["states"][slug] = {"page": f"https://compass.thereadingleague.org/paths/"
+                                f"policymakers-and-state-education-agencies/{slug}/",
+                                "status": 200, "updated": updated, "links": links,
+                                "saved_manually": path.name}
+        print(f"{slug:16s} {len(links):3d} links  {sum(l['pdf'] for l in links):3d} PDF  "
+              f"{updated}  (from {path.name})")
+    INVENTORY.write_text(json.dumps(data, indent=1))
+    empty = [s for s, v in data["states"].items() if not v["links"]]
+    print(f"\nStates still without links: {', '.join(empty) or 'none'}")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "inventory":
         build_inventory()
+    elif cmd == "ingest-saved":
+        ingest_saved()
     else:
         print(__doc__)
