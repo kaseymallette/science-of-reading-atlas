@@ -13,7 +13,7 @@ order,status,seed_rank,year,title,link,save_as
 12,added as SCC-027,35,2021,Examining Teacher Preparation for Code‐Related Reading Instruction: An Integrated Literature Review,https://doi.org/10.1002/rrq.396,10_1002_rrq_396.pdf
 13,STILL NEEDED,37,2020,Failing Balanced Literacy Is Failing Readers,https://openalex.org/W3017820334,https_openalex_org_W3017820334.pdf
 14,added as SCC-028,39,2020,Bringing the Science of Reading to Preservice Elementary Teachers: Tools That Bridge Research and Practice,https://doi.org/10.1002/rrq.345,10_1002_rrq_345.pdf
-15,excluded: under 8 pages,40,2022,"Big Waves on the Rocky Shore: A Discussion of Reading Policy, Infrastructure, and Implementation in the Era of Science of Reading",https://doi.org/10.1002/trtr.2153,10_1002_trtr_2153.pdf
+15,added as SCC-046,40,2022,"Big Waves on the Rocky Shore: A Discussion of Reading Policy, Infrastructure, and Implementation in the Era of Science of Reading",https://doi.org/10.1002/trtr.2153,10_1002_trtr_2153.pdf
 16,added as SCC-029,54,2023,Understanding African American vernacular English and reading achievement: Implications for the science of reading.,https://doi.org/10.1037/spq0000516,10_1037_spq0000516.pdf
 17,added as SCC-030,60,2021,What Matters Most? Toward a Robust and Socially Just Science of Reading,https://doi.org/10.1002/rrq.406,10_1002_rrq_406.pdf
 18,added as SCC-031,71,2024,The role of asset-based pedagogy in an interactive view of reading,https://doi.org/10.1080/00461520.2024.2394031,10_1080_00461520_2024_2394031.pdf
@@ -33,7 +33,7 @@ order,status,seed_rank,year,title,link,save_as
 32,added as SCC-043,128,2021,"Understanding Within‐ and Cross‐Language Relations Among Language, Preliteracy Skills, and Word Reading in Bilingual Learners: Evidence From the Science of Reading",https://doi.org/10.1002/rrq.410,10_1002_rrq_410.pdf
 33,added as SCC-044,129,2023,A special educator’s guide to the Science of Reading,https://doi.org/10.1080/1045988x.2023.2243847,10_1080_1045988x_2023_2243847.pdf
 34,STILL NEEDED,130,2025,A Framework for a Culturally Sustaining “Science of Reading”,https://doi.org/10.1111/edth.70069,10_1111_edth_70069.pdf
-35,STILL NEEDED,135,2024,Developing young learners’ reading competence in Ethiopia: A critical review of the Ministry of Education’s guidelines for developing supplementary reading materials,https://doi.org/10.4314/bdje.v24i2.4,10_4314_bdje_v24i2_4.pdf
+35,spare,135,2024,Developing young learners’ reading competence in Ethiopia: A critical review of the Ministry of Education’s guidelines for developing supplementary reading materials,https://doi.org/10.4314/bdje.v24i2.4,10_4314_bdje_v24i2_4.pdf
 36,spare,137,2021,Delivering on the Promise of the Science of Reading for All Children,https://doi.org/10.1002/trtr.2031,10_1002_trtr_2031.pdf
 37,spare,139,2020,"Contesting Science That Silences: Amplifying Equity, Agency, and Design Research in Literacy Teacher Preparation",https://doi.org/10.1002/rrq.353,10_1002_rrq_353.pdf
 38,spare,157,2022,"Phonics Instruction in Early Literacy: Examining Professional Learning, Instructional Resources, and Intervention Intensity",https://doi.org/10.1080/02702711.2022.2126045,10_1080_02702711_2022_2126045.pdf
