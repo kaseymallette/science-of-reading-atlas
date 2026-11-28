@@ -118,7 +118,7 @@ Before sorting, source URLs are normalized: scholarly articles use their DOI URL
 Each search group (scholarly research) and each popular press period is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Each state's inventory (state legislation and state educational agencies) is sorted from most recent to oldest by enactment or publication date. Documents with the same year are ordered by sorting on normalized source URL and shuffling with `random.Random(42)`. Candidates are screened against the inclusion criteria in that order, without replacement, until the quota is filled:
 
 - Scholarly research: 5 eligible articles from each search group, for a total of 50. Search groups are processed in the order listed in Section 2.4. An article already screened in an earlier search group is not screened again; its earlier decision applies. Articles found by the bilingual and English language learners search are assigned only to that search group.
-- Popular press: 10 eligible articles from each of five publication periods (2000–2004, 2005–2009, 2010–2014, 2015–2019, and 2020–2026), for a total of 50. Each period's inventory is sorted and shuffled separately.
+- Popular press: 10 eligible articles from each of five publication periods (2000–2009, 2010–2014, 2015–2018, 2019–2023, and 2024–2026), for a total of 50. Period boundaries are whole years chosen so that each period contains roughly one fifth of the inventory. Each period's inventory is sorted and shuffled separately.
 - State legislation: the most recent eligible enacted legislative document per state.
 - State educational agencies: the most recent eligible official educational agency document per state.
 

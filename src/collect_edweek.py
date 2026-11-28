@@ -27,13 +27,14 @@ from atlas.common import (
 )
 
 CORPUS = "press"
-# Sampled evenly across time: 10 articles from each period (README 2.5).
+# Sampled evenly across time: 10 articles from each period (README 2.5). Period
+# boundaries are whole years chosen so each period holds roughly a fifth of the inventory.
 PERIODS = [
-    ("2000-2004", "2000-01", "2004-12"),
-    ("2005-2009", "2005-01", "2009-12"),
+    ("2000-2009", "2000-01", "2009-12"),
     ("2010-2014", "2010-01", "2014-12"),
-    ("2015-2019", "2015-01", "2019-12"),
-    ("2020-2026", "2020-01", "2026-12"),
+    ("2015-2018", "2015-01", "2018-12"),
+    ("2019-2023", "2019-01", "2023-12"),
+    ("2024-2026", "2024-01", "2026-12"),
 ]
 PER_PERIOD = 10
 MIN_TEXT_CHARS = 2000
