@@ -132,6 +132,61 @@ Popular press periods and the number of Education Week candidates in each:
 | 2019–2023 | 215 | 10 |
 | 2024–2026 | 175 | 10 |
 
+State legislation selected for each state (47 of 50 states; no eligible law for Hawaii, Massachusetts, or Washington):
+
+| State | Laws in inventory | Selected law | Enacted | Document |
+|---|---|---|---|---|
+| Alabama | 13 | HB 430 | 2023 | LEG-001 |
+| Alaska | 1 | HB 114 | 2022 | LEG-002 |
+| Arizona | 13 | SB 1502 | 2025 | LEG-003 |
+| Arkansas | 17 | SB 206 | 2025 | LEG-004 |
+| California | 19 | SB 101 | 2025 | LEG-005 |
+| Colorado | 16 | SB 25-200 | 2025 | LEG-006 |
+| Connecticut | 14 | SB 14 | 2024 | LEG-007 |
+| Delaware | 9 | HB 304 | 2022 | LEG-008 |
+| Florida | 30 | CS/CS/HB 1255 | 2025 | LEG-009 |
+| Georgia | 9 | HB 307 | 2025 | LEG-010 |
+| Hawaii | 0 | None eligible: no enacted laws in the Shanker database | — | — |
+| Idaho | 10 | S 1069 | 2025 | LEG-011 |
+| Illinois | 11 | SB 1672 | 2025 | LEG-012 |
+| Indiana | 19 | SB 0358 | 2025 | LEG-013 |
+| Iowa | 9 | HF 2545 | 2024 | LEG-014 |
+| Kansas | 7 | HB 438 | 2024 | LEG-015 |
+| Kentucky | 15 | HB 240 | 2025 | LEG-016 |
+| Louisiana | 22 | SB 336 | 2024 | LEG-017 |
+| Maine | 2 | HP 981 | 2023 | LEG-018 |
+| Maryland | 7 | HB 0475 | 2024 | LEG-019 |
+| Massachusetts | 2 | None eligible: both laws are appropriations bills | — | — |
+| Michigan | 15 | SB 0567 | 2024 | LEG-020 |
+| Minnesota | 8 | HF 5 | 2025 | LEG-021 |
+| Mississippi | 10 | SB 2681 | 2024 | LEG-022 |
+| Missouri | 9 | MO SB 68 | 2025 | LEG-023 |
+| Montana | 3 | HB 338 | 2025 | LEG-024 |
+| Nebraska | 5 | LB 1284 | 2024 | LEG-025 |
+| Nevada | 12 | SB 460 | 2025 | LEG-026 |
+| New Hampshire | 2 | HB 1015 | 2024 | LEG-027 |
+| New Jersey | 1 | A 2288 | 2024 | LEG-028 |
+| New Mexico | 8 | HB 156 | 2025 | LEG-029 |
+| New York | 4 | A.2687 | 2025 | LEG-030 |
+| North Carolina | 6 | SB 387 | 2021 | LEG-031 |
+| North Dakota | 4 | HB 1231 | 2023 | LEG-032 |
+| Ohio | 10 | HB 101 | 2024 | LEG-033 |
+| Oklahoma | 13 | SB 841 | 2025 | LEG-034 |
+| Oregon | 4 | SB 141 | 2025 | LEG-035 |
+| Pennsylvania | 4 | SB 801 | 2024 | LEG-036 |
+| Rhode Island | 3 | HB 7164 | 2022 | LEG-037 |
+| South Carolina | 3 | SB 0418 | 2024 | LEG-038 |
+| South Dakota | 1 | HB 1175 | 2020 | LEG-039 |
+| Tennessee | 5 | SB 2163 | 2022 | LEG-040 |
+| Texas | 12 | HB 3928 | 2023 | LEG-041 |
+| Utah | 21 | HB 76 | 2025 | LEG-042 |
+| Vermont | 3 | HB 480 | 2025 | LEG-043 |
+| Virginia | 35 | SB 955 | 2025 | LEG-044 |
+| Washington | 6 | None eligible: five operating budgets and one bill not focused on reading | — | — |
+| West Virginia | 3 | HB 5158 | 2024 | LEG-045 |
+| Wisconsin | 5 | SB 45 | 2025 | LEG-046 |
+| Wyoming | 3 | SF 0013 | 2025 | LEG-047 |
+
 Any state for which an eligible document cannot be obtained will be recorded. Documents from another state will not be substituted.
 
 ### 2.6 Screening
