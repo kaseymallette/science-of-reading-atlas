@@ -16,19 +16,23 @@
  "tiers": {
   "reading": [
    "reading",
-   "science of reading",
+   "science of reading"
+  ],
+  "subjects": [
    "phonemic awareness",
    "phonics",
-   "fluency",
-   "vocabulary",
-   "comprehension"
-  ],
-  "extended": [
+   "reading fluency",
+   "vocabulary instruction",
+   "reading comprehension",
    "oral language",
+   "reading motivation",
+   "reading engagement",
    "english learners",
    "english language learners",
    "dual language learners",
    "bilingual",
+   "reading assessment",
+   "reading screening",
    "progress monitoring",
    "writing instruction",
    "spelling instruction",
@@ -37,7 +41,7 @@
  },
  "match": "phrase as whole words in the headline slug; first matching tier",
  "search_date": "2026-11-28T09:14:47+00:00",
- "count": 830,
+ "count": 810,
  "records": [
   {
    "source_url": "https://www.edweek.org/teaching-learning/what-happened-with-levar-burtons-reading-rainbow-kickstarter/2016/01",
@@ -64,7 +68,7 @@
    "slug": "need-for-bilingual-educators-moves-school-recruitment-abroad",
    "month": "2016-01",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -84,7 +88,7 @@
    "slug": "opinion-response-teaching-science-to-english-language-learners",
    "month": "2016-01",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -94,7 +98,7 @@
    "slug": "opinion-5-takeaways-on-educating-californias-english-learners",
    "month": "2016-01",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -124,7 +128,7 @@
    "slug": "video-meeting-the-needs-of-english-language-learners-2016-leader-to-learn-from",
    "month": "2016-02",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -164,7 +168,7 @@
    "slug": "english-language-learners",
    "month": "2016-02",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -194,7 +198,7 @@
    "slug": "english-learners-are-assets-john-b-king-jr-tells-educators-in-bilingual-address",
    "month": "2016-03",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners",
     "bilingual"
@@ -225,7 +229,7 @@
    "slug": "english-language-learners-steal-essa-negotiated-rulemaking-spotlight",
    "month": "2016-03",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -235,7 +239,7 @@
    "slug": "tests-for-english-learners-dominate-essa-regulations-discussion",
    "month": "2016-03",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -275,19 +279,9 @@
    "slug": "opinion-response-teaching-english-language-learners-with-special-needs",
    "month": "2016-03",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/education/opinion-12-words-that-should-be-in-our-educational-vocabulary/2016/03",
-   "slug": "opinion-12-words-that-should-be-in-our-educational-vocabulary",
-   "month": "2016-03",
-   "year": "2016",
-   "tier": "reading",
-   "matched": [
-    "vocabulary"
    ]
   },
   {
@@ -335,7 +329,7 @@
    "slug": "new-york-city-schools-continue-bilingual-program-expansion",
    "month": "2016-04",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -355,7 +349,7 @@
    "slug": "science-curriculum-for-english-language-learners-shows-promise-study-finds",
    "month": "2016-04",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -368,26 +362,6 @@
    "tier": "reading",
    "matched": [
     "reading"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/can-latin-help-younger-students-build-vocabulary/2016/04",
-   "slug": "can-latin-help-younger-students-build-vocabulary",
-   "month": "2016-04",
-   "year": "2016",
-   "tier": "reading",
-   "matched": [
-    "vocabulary"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/opinion-a-collaborative-strategy-building-fluency-with-numbers-video/2016/04",
-   "slug": "opinion-a-collaborative-strategy-building-fluency-with-numbers-video",
-   "month": "2016-04",
-   "year": "2016",
-   "tier": "reading",
-   "matched": [
-    "fluency"
    ]
   },
   {
@@ -425,7 +399,7 @@
    "slug": "opinion-helping-english-learners-meet-the-common-cores-speaking-and-listening-standards",
    "month": "2016-04",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -435,7 +409,7 @@
    "slug": "video-webinar-english-learners-and-the-common-core-new-instructional-strategies",
    "month": "2016-05",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -455,7 +429,7 @@
    "slug": "arizona-federal-government-settle-dispute-over-english-language-learners",
    "month": "2016-05",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -505,7 +479,7 @@
    "slug": "quality-learning-materials-are-scarce-for-english-language-learners",
    "month": "2016-05",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -515,7 +489,7 @@
    "slug": "teaching-english-language-learners-what-does-the-research-tell-us",
    "month": "2016-05",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -525,7 +499,7 @@
    "slug": "changes-coming-to-national-spelling-bee",
    "month": "2016-05",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "spelling"
    ]
@@ -551,16 +525,6 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/leadership/opinion-six-ways-to-fluency-for-world-language-learners/2016/05",
-   "slug": "opinion-six-ways-to-fluency-for-world-language-learners",
-   "month": "2016-05",
-   "year": "2016",
-   "tier": "reading",
-   "matched": [
-    "fluency"
-   ]
-  },
-  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-which-is-better-for-students-reading-paper-or-reading-digitally/2016/05",
    "slug": "opinion-which-is-better-for-students-reading-paper-or-reading-digitally",
    "month": "2016-05",
@@ -575,7 +539,7 @@
    "slug": "opinion-supporting-english-language-learners-with-next-gen-tools",
    "month": "2016-05",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -605,7 +569,7 @@
    "slug": "opinion-essa-ignores-the-research-on-testing-english-learners",
    "month": "2016-05",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -615,7 +579,7 @@
    "slug": "policy-changes-could-solve-the-nations-bilingual-teacher-shortage-group-argues",
    "month": "2016-06",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -625,7 +589,7 @@
    "slug": "feds-urge-broad-support-for-nations-youngest-bilingual-learners",
    "month": "2016-06",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -635,7 +599,7 @@
    "slug": "rural-indiana-districts-struggle-to-teach-english-language-learners",
    "month": "2016-06",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -655,7 +619,7 @@
    "slug": "writing-instruction-strategies-a-video-collection",
    "month": "2016-06",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -665,7 +629,7 @@
    "slug": "teachers-struggle-with-changing-place-of-personal-narratives-in-writing-instruction",
    "month": "2016-06",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -675,7 +639,7 @@
    "slug": "remodeling-the-workshop-lucy-calkins-on-writing-instruction-today",
    "month": "2016-06",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -685,7 +649,7 @@
    "slug": "opinion-bilingual-education-programs-gaining-speed",
    "month": "2016-06",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -695,7 +659,7 @@
    "slug": "opinion-watching-4th-grade-english-learners-go-deep-part-1",
    "month": "2016-06",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -705,7 +669,7 @@
    "slug": "opinion-watching-4th-grade-english-learners-go-deep-part-2",
    "month": "2016-06",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -715,7 +679,7 @@
    "slug": "opinion-what-english-language-learners-wish-teachers-knew",
    "month": "2016-06",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -755,7 +719,7 @@
    "slug": "opinion-creating-a-new-broader-picture-for-writing-instruction",
    "month": "2016-07",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -765,7 +729,7 @@
    "slug": "opinion-q-a-collections-teaching-english-language-learners",
    "month": "2016-07",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -797,8 +761,7 @@
    "year": "2016",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -816,7 +779,7 @@
    "slug": "how-will-essa-rules-change-education-for-english-language-learners",
    "month": "2016-08",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -836,7 +799,7 @@
    "slug": "los-angeles-unified-expands-dual-language-bilingual-programs",
    "month": "2016-08",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -866,7 +829,7 @@
    "slug": "dual-language-bilingual-ed-expanding-in-los-angeles",
    "month": "2016-08",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -886,7 +849,7 @@
    "slug": "opinion-q-a-collections-writing-instruction",
    "month": "2016-08",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -896,7 +859,7 @@
    "slug": "native-american-english-learners-target-of-3-million-in-federal-grants",
    "month": "2016-09",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -906,7 +869,7 @@
    "slug": "ed-dept-releases-essa-guidance-for-english-language-learners",
    "month": "2016-09",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -916,7 +879,7 @@
    "slug": "nearly-half-of-u-s-states-offer-special-recognition-for-bilingual-graduates",
    "month": "2016-09",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -926,7 +889,7 @@
    "slug": "bureau-of-indian-education-joins-wida-consortium-on-english-learners",
    "month": "2016-09",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -966,7 +929,7 @@
    "slug": "what-high-school-education-looks-like-for-the-nations-english-learners",
    "month": "2016-10",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -976,7 +939,7 @@
    "slug": "bilingual-vs-english-only-arguments-for-and-against-californias-prop-58",
    "month": "2016-10",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -996,7 +959,7 @@
    "slug": "english-language-learners",
    "month": "2016-10",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1006,7 +969,7 @@
    "slug": "bilingual-education-poised-for-a-comeback-in-california-schools",
    "month": "2016-10",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -1016,7 +979,7 @@
    "slug": "opinion-using-teacher-inquiry-to-support-english-language-learners-video",
    "month": "2016-10",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1046,7 +1009,7 @@
    "slug": "opinion-latino-vote-implications-for-trump-the-gop-and-bilingual-education",
    "month": "2016-10",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -1056,7 +1019,7 @@
    "slug": "video-california-voters-to-decide-how-schools-teach-english-learners",
    "month": "2016-11",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1066,7 +1029,7 @@
    "slug": "video-a-lot-of-inadequate-teaching-of-english-learners",
    "month": "2016-11",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1076,7 +1039,7 @@
    "slug": "video-older-english-learners-face-restricted-opportunities-to-learn",
    "month": "2016-11",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1086,7 +1049,7 @@
    "slug": "bilingual-education-in-california-state-voters-to-decide-video",
    "month": "2016-11",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -1096,7 +1059,7 @@
    "slug": "california-voters-repeal-ban-on-bilingual-education",
    "month": "2016-11",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -1116,7 +1079,7 @@
    "slug": "act-offers-first-accommodations-for-english-language-learners",
    "month": "2016-11",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1126,7 +1089,7 @@
    "slug": "act-wants-scores-to-accurately-reflect-what-english-learners-learn-in-school",
    "month": "2016-11",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1146,7 +1109,7 @@
    "slug": "bilingual-education-set-to-return-to-california-schools",
    "month": "2016-11",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -1156,7 +1119,7 @@
    "slug": "act-to-offer-test-supports-for-english-learners",
    "month": "2016-11",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1206,7 +1169,7 @@
    "slug": "opinion-10-assumptions-to-rethink-about-english-language-learners",
    "month": "2016-11",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1226,7 +1189,7 @@
    "slug": "a-year-end-look-at-our-most-read-blog-posts-on-english-language-learners",
    "month": "2016-12",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1236,7 +1199,7 @@
    "slug": "majority-of-english-learners-born-in-u-s-study-finds",
    "month": "2016-12",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1246,7 +1209,7 @@
    "slug": "english-language-learners",
    "month": "2016-12",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1256,19 +1219,9 @@
    "slug": "essas-impact-for-english-learners-unclear",
    "month": "2016-12",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/opinion-oral-competency-for-world-language-fluency/2016/12",
-   "slug": "opinion-oral-competency-for-world-language-fluency",
-   "month": "2016-12",
-   "year": "2016",
-   "tier": "reading",
-   "matched": [
-    "fluency"
    ]
   },
   {
@@ -1286,7 +1239,7 @@
    "slug": "opinion-helping-english-learners-break-through-language-plateaus",
    "month": "2016-12",
    "year": "2016",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1326,7 +1279,7 @@
    "slug": "with-more-exposure-to-science-english-learners-achievement-soared",
    "month": "2017-01",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1336,7 +1289,7 @@
    "slug": "bilingual-school-staff-who-want-to-teach-face-bureaucratic-financial-barriers",
    "month": "2017-01",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -1396,7 +1349,7 @@
    "slug": "schools-often-fail-to-educate-support-english-language-learners",
    "month": "2017-02",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1406,7 +1359,7 @@
    "slug": "english-learners-study-language-of-math",
    "month": "2017-02",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1416,7 +1369,7 @@
    "slug": "bilingual-education",
    "month": "2017-02",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -1426,7 +1379,7 @@
    "slug": "opinion-supporting-english-language-learners-in-science-video",
    "month": "2017-02",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1456,7 +1409,7 @@
    "slug": "tool-aims-to-help-schools-better-identify-english-language-learners",
    "month": "2017-03",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1466,7 +1419,7 @@
    "slug": "english-language-learners-how-schools-can-drive-or-derail-their-success",
    "month": "2017-03",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1496,7 +1449,7 @@
    "slug": "helping-english-learners-graduate-from-high-school-lessons-from-new-york",
    "month": "2017-03",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1516,7 +1469,7 @@
    "slug": "can-you-spell-speekuzslm-teacher-pranks-kids-with-april-fools-spelling-test",
    "month": "2017-03",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "spelling"
    ]
@@ -1526,7 +1479,7 @@
    "slug": "schools-are-falling-short-for-many-english-learners",
    "month": "2017-03",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1586,19 +1539,9 @@
    "slug": "opinion-what-works-for-english-language-learners",
    "month": "2017-04",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/opinion-author-interview-101-strategies-to-make-academic-vocabulary-stick/2017/04",
-   "slug": "opinion-author-interview-101-strategies-to-make-academic-vocabulary-stick",
-   "month": "2017-04",
-   "year": "2017",
-   "tier": "reading",
-   "matched": [
-    "vocabulary"
    ]
   },
   {
@@ -1606,7 +1549,7 @@
    "slug": "opinion-can-data-improve-student-achievement-for-english-language-learners",
    "month": "2017-04",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1656,7 +1599,7 @@
    "slug": "what-can-educators-do-to-increase-graduation-rates-for-english-learners",
    "month": "2017-05",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1666,7 +1609,7 @@
    "slug": "teaching-and-welcoming-english-learners-new-guide-offers-advice",
    "month": "2017-05",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1716,7 +1659,7 @@
    "slug": "english-language-learners-1",
    "month": "2017-05",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1736,7 +1679,7 @@
    "slug": "english-language-learners",
    "month": "2017-05",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1746,7 +1689,7 @@
    "slug": "opinion-author-interview-digital-writing-for-english-language-learners",
    "month": "2017-05",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1756,7 +1699,7 @@
    "slug": "opinion-supporting-english-language-learners-a-turn-and-talk-strategy-video",
    "month": "2017-05",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1766,7 +1709,7 @@
    "slug": "opinion-supporting-english-language-learners-small-group-instruction-video",
    "month": "2017-05",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -1786,7 +1729,7 @@
    "slug": "google-maps-a-spelling-bee-for-states",
    "month": "2017-06",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "spelling"
    ]
@@ -1826,7 +1769,7 @@
    "slug": "gifted-english-learners-often-ignored-overlooked",
    "month": "2017-07",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1856,7 +1799,7 @@
    "slug": "for-english-learners-seeing-peers-struggle-and-persist-is-beneficial",
    "month": "2017-07",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1866,7 +1809,7 @@
    "slug": "bilingual-children-can-distinguish-voices-in-languages-they-dont-know",
    "month": "2017-07",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -1886,7 +1829,7 @@
    "slug": "thousands-of-english-learners-fall-short-on-test-of-language-skills",
    "month": "2017-07",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1916,9 +1859,10 @@
    "slug": "opinion-teaching-phonics-to-english-language-learners-in-high-school-video",
    "month": "2017-07",
    "year": "2017",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
-    "phonics"
+    "phonics",
+    "english language learners"
    ]
   },
   {
@@ -1946,7 +1890,7 @@
    "slug": "teaching-materials-for-english-learners-are-in-short-supply-that-could-soon-change",
    "month": "2017-08",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1986,7 +1930,7 @@
    "slug": "opinion-a-classroom-strategy-preparing-english-learners-for-literature-circles-video",
    "month": "2017-08",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -1996,7 +1940,7 @@
    "slug": "opinion-q-a-collections-teaching-english-language-learners",
    "month": "2017-08",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2016,7 +1960,7 @@
    "slug": "opinion-teaching-literacy-skills-to-english-language-learners-video",
    "month": "2017-08",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2026,7 +1970,7 @@
    "slug": "opinion-q-a-collections-writing-instruction",
    "month": "2017-08",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -2046,7 +1990,7 @@
    "slug": "opinion-supporting-english-language-learners-with-literature-circles-video",
    "month": "2017-08",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2056,7 +2000,7 @@
    "slug": "video-who-are-the-nations-english-learners",
    "month": "2017-09",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2066,7 +2010,7 @@
    "slug": "will-your-states-essa-plan-work-for-english-language-learners",
    "month": "2017-09",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2116,7 +2060,7 @@
    "slug": "opinion-a-quick-start-guide-for-teaching-english-language-learners",
    "month": "2017-09",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2126,7 +2070,7 @@
    "slug": "early-education-for-young-dual-language-learners-weak-in-many-states-report-finds",
    "month": "2017-10",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "dual language learners"
    ]
@@ -2156,7 +2100,7 @@
    "slug": "quiz-yourself-how-much-do-you-know-about-english-language-learners",
    "month": "2017-10",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2176,7 +2120,7 @@
    "slug": "for-english-learners-a-positive-side-to-peer-pressure",
    "month": "2017-10",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2186,7 +2130,7 @@
    "slug": "bilingual-education",
    "month": "2017-10",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -2226,7 +2170,7 @@
    "slug": "opinion-how-will-essa-affect-english-language-learners",
    "month": "2017-10",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2236,7 +2180,7 @@
    "slug": "opinion-response-essa-english-language-learners",
    "month": "2017-10",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2246,7 +2190,7 @@
    "slug": "helping-newcomer-english-language-learners-earn-high-school-diplomas",
    "month": "2017-11",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2256,7 +2200,7 @@
    "slug": "massachusetts-law-paves-the-way-for-more-bilingual-education",
    "month": "2017-11",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -2266,7 +2210,7 @@
    "slug": "english-language-learners",
    "month": "2017-11",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2286,7 +2230,7 @@
    "slug": "whats-behind-rising-graduation-rates-for-english-learners-and-native-american-students",
    "month": "2017-12",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2306,7 +2250,7 @@
    "slug": "scripps-national-spelling-bee-to-offer-wild-card-slots",
    "month": "2017-12",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "spelling"
    ]
@@ -2322,21 +2266,11 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/teaching-learning/opinion-understanding-vocabulary-through-hand-movements-video/2017/12",
-   "slug": "opinion-understanding-vocabulary-through-hand-movements-video",
-   "month": "2017-12",
-   "year": "2017",
-   "tier": "reading",
-   "matched": [
-    "vocabulary"
-   ]
-  },
-  {
    "source_url": "https://www.edweek.org/education/opinion-what-mistakes-are-made-in-writing-instruction/2017/12",
    "slug": "opinion-what-mistakes-are-made-in-writing-instruction",
    "month": "2017-12",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -2346,7 +2280,7 @@
    "slug": "opinion-response-mistakes-made-in-writing-instruction-what-to-do-instead",
    "month": "2017-12",
    "year": "2017",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -2356,7 +2290,7 @@
    "slug": "opinion-response-avoiding-missed-opportunities-in-writing-instruction",
    "month": "2018-01",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -2376,7 +2310,7 @@
    "slug": "schools-are-ill-prepared-to-educate-superdiverse-english-learners",
    "month": "2018-02",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2386,7 +2320,7 @@
    "slug": "english-language-learners",
    "month": "2018-02",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2406,7 +2340,7 @@
    "slug": "opinion-exercising-choice-english-language-learners-and-school-choice",
    "month": "2018-02",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2456,7 +2390,7 @@
    "slug": "video-english-learners-are-thriving-in-canadian-schools",
    "month": "2018-04",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2476,7 +2410,7 @@
    "slug": "how-canada-found-success-with-english-learners-video",
    "month": "2018-04",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2496,7 +2430,7 @@
    "slug": "english-language-learners",
    "month": "2018-04",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2516,9 +2450,9 @@
    "slug": "opinion-helping-english-learners-understand-vocabulary-with-7-steps-video",
    "month": "2018-04",
    "year": "2018",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
-    "vocabulary"
+    "english learners"
    ]
   },
   {
@@ -2526,7 +2460,7 @@
    "slug": "opinion-helping-english-learners-end-the-school-year-strong",
    "month": "2018-04",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2536,7 +2470,7 @@
    "slug": "video-nine-ways-canadian-teachers-support-english-learners",
    "month": "2018-05",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2556,7 +2490,7 @@
    "slug": "canadian-teachers-share-9-ways-they-support-english-learners",
    "month": "2018-05",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2566,7 +2500,7 @@
    "slug": "is-betsy-devos-about-to-scrap-the-federal-office-for-english-language-learners",
    "month": "2018-05",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2576,7 +2510,7 @@
    "slug": "english-learners-and-essa-many-states-are-lowering-academic-goals-advocates-charge",
    "month": "2018-05",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2596,7 +2530,7 @@
    "slug": "video-minorities-english-learners-and-special-education-whos-keeping-watch-under-essa",
    "month": "2018-06",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2606,7 +2540,7 @@
    "slug": "texas-teenager-wins-national-spelling-bee",
    "month": "2018-06",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "spelling"
    ]
@@ -2616,7 +2550,7 @@
    "slug": "english-learners-arent-perpetually-struggling-we-just-arent-gauging-their-progress-study-finds",
    "month": "2018-06",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2646,7 +2580,7 @@
    "slug": "29-of-children-in-public-pre-k-are-english-learners-are-schools-meeting-their-needs",
    "month": "2018-06",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2656,7 +2590,7 @@
    "slug": "many-states-are-lowering-goals-for-english-learners-analysis-finds",
    "month": "2018-06",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2666,7 +2600,7 @@
    "slug": "english-language-learners",
    "month": "2018-06",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2676,7 +2610,7 @@
    "slug": "english-language-learners",
    "month": "2018-06",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2696,7 +2630,7 @@
    "slug": "opinion-response-unlocking-the-common-core-with-english-language-learners",
    "month": "2018-06",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2726,7 +2660,7 @@
    "slug": "will-every-state-offer-special-recognition-for-its-bilingual-graduates",
    "month": "2018-07",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -2736,7 +2670,7 @@
    "slug": "opinion-how-a-bilingual-educator-pipeline-gets-built",
    "month": "2018-07",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -2746,7 +2680,7 @@
    "slug": "opinion-solving-the-bilingual-teacher-shortage",
    "month": "2018-07",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -2766,7 +2700,7 @@
    "slug": "opinion-q-a-collections-teaching-english-language-learners",
    "month": "2018-07",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2786,7 +2720,7 @@
    "slug": "devos-may-bypass-congress-to-get-rid-of-the-office-for-english-learners-can-she",
    "month": "2018-08",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2796,7 +2730,7 @@
    "slug": "english-learners-are-a-diverse-group-how-can-schools-meet-their-needs",
    "month": "2018-08",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2816,7 +2750,7 @@
    "slug": "few-aspiring-teachers-aim-to-work-with-english-learners-report-finds",
    "month": "2018-08",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2846,7 +2780,7 @@
    "slug": "english-language-learners",
    "month": "2018-08",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2876,7 +2810,7 @@
    "slug": "opinion-q-a-collections-writing-instruction",
    "month": "2018-08",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -2896,7 +2830,7 @@
    "slug": "opinion-what-does-postsecondary-success-look-like-for-english-learners",
    "month": "2018-08",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2906,7 +2840,7 @@
    "slug": "opinion-helping-principals-support-english-learners",
    "month": "2018-08",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2916,7 +2850,7 @@
    "slug": "opinion-valuing-our-english-language-learners-by-learning-to-listen",
    "month": "2018-08",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2926,7 +2860,7 @@
    "slug": "opinion-700-000-english-language-learners-have-a-disability-we-have-to-do-better-by-them",
    "month": "2018-08",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -2946,7 +2880,7 @@
    "slug": "devos-approval-of-floridas-essa-plan-is-bad-for-english-learners-advocates-say",
    "month": "2018-09",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -2966,7 +2900,7 @@
    "slug": "opinion-how-graphic-organizers-can-support-new-english-learners-video",
    "month": "2018-09",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3006,7 +2940,7 @@
    "slug": "four-steps-schools-should-take-to-identify-gifted-english-learners",
    "month": "2018-10",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3016,7 +2950,7 @@
    "slug": "the-five-most-common-native-languages-of-english-learners",
    "month": "2018-10",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3036,7 +2970,7 @@
    "slug": "english-learners-often-denied-full-access-to-stem-education-report-finds",
    "month": "2018-10",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3046,7 +2980,7 @@
    "slug": "english-learners-and-ed-tech-a-tool-kit-from-the-education-department",
    "month": "2018-10",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3056,7 +2990,7 @@
    "slug": "english-learners",
    "month": "2018-10",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3066,7 +3000,7 @@
    "slug": "english-learners",
    "month": "2018-10",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3096,7 +3030,7 @@
    "slug": "english-learners-and-social-media-can-facebook-boost-literacy-in-two-languages",
    "month": "2018-11",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3106,7 +3040,7 @@
    "slug": "do-sheltered-english-programs-nurture-or-hinder-english-language-learners",
    "month": "2018-11",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -3116,7 +3050,7 @@
    "slug": "english-learners",
    "month": "2018-11",
    "year": "2018",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3146,7 +3080,7 @@
    "slug": "do-schools-value-the-bilingualism-of-english-learners",
    "month": "2019-01",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3162,21 +3096,11 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/teaching-learning/can-text-messages-home-help-build-vocabulary-q-a-with-temple-university-researchers/2019/01",
-   "slug": "can-text-messages-home-help-build-vocabulary-q-a-with-temple-university-researchers",
-   "month": "2019-01",
-   "year": "2019",
-   "tier": "reading",
-   "matched": [
-    "vocabulary"
-   ]
-  },
-  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-response-cooperative-learning-can-promote-ells-academic-oral-language/2019/01",
    "slug": "opinion-response-cooperative-learning-can-promote-ells-academic-oral-language",
    "month": "2019-01",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "oral language"
    ]
@@ -3186,7 +3110,7 @@
    "slug": "video-differentiating-instruction-a-guide-for-teaching-english-language-learners",
    "month": "2019-02",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -3196,7 +3120,7 @@
    "slug": "study-repeating-3rd-grade-could-help-struggling-english-learners",
    "month": "2019-02",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3206,7 +3130,7 @@
    "slug": "english-learners-and-reclassification-principals-play-pivotal-role-study-finds",
    "month": "2019-02",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3216,7 +3140,7 @@
    "slug": "differentiated-instruction-for-english-learners-a-visual-guide",
    "month": "2019-02",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3236,7 +3160,7 @@
    "slug": "leading-scholars-criticize-study-on-3rd-grade-retention-of-english-learners",
    "month": "2019-02",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3266,7 +3190,7 @@
    "slug": "opinion-dont-be-too-quick-to-retain-english-language-learners",
    "month": "2019-02",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -3318,7 +3242,7 @@
    "slug": "bilingual-teachers-are-in-short-supply-how-can-schools-cultivate-their-own",
    "month": "2019-03",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -3348,7 +3272,7 @@
    "slug": "opinion-explicit-phonics-instruction-its-not-just-for-students-with-dyslexia",
    "month": "2019-03",
    "year": "2019",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -3381,8 +3305,7 @@
    "year": "2019",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -3390,7 +3313,7 @@
    "slug": "english-learners-and-graduation-how-essa-could-penalize-ells-and-their-schools",
    "month": "2019-04",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3410,7 +3333,7 @@
    "slug": "english-language-learners",
    "month": "2019-04",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -3500,7 +3423,7 @@
    "slug": "itinerant-english-learners-pose-challenges-for-school-systems",
    "month": "2019-05",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3510,7 +3433,7 @@
    "slug": "overlooked-how-teacher-training-falls-short-for-english-learners-and-students-with-ieps",
    "month": "2019-05",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3560,7 +3483,7 @@
    "slug": "evaluating-english-learners-for-special-education-is-a-challenge-heres-help",
    "month": "2019-06",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3580,7 +3503,7 @@
    "slug": "english-language-learners",
    "month": "2019-06",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -3590,7 +3513,7 @@
    "slug": "opinion-author-interview-co-teaching-for-english-learners",
    "month": "2019-06",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3600,7 +3523,7 @@
    "slug": "opinion-author-interview-teaching-science-to-english-learners",
    "month": "2019-06",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3610,7 +3533,7 @@
    "slug": "opinion-what-is-the-appropriate-role-of-phonics-instruction",
    "month": "2019-06",
    "year": "2019",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -3630,7 +3553,7 @@
    "slug": "opinion-response-phonics-instruction-doesnt-have-to-be-boring-dull",
    "month": "2019-06",
    "year": "2019",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -3640,7 +3563,7 @@
    "slug": "preschoolers-who-practice-phonics-show-stronger-math-skills-study-finds",
    "month": "2019-07",
    "year": "2019",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -3650,7 +3573,7 @@
    "slug": "whos-earning-the-seal-of-biliteracy-in-one-state-its-mostly-english-learners",
    "month": "2019-07",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3670,7 +3593,7 @@
    "slug": "do-english-language-learners-get-stigmatized-by-teachers-a-study-says-yes",
    "month": "2019-07",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -3682,8 +3605,7 @@
    "year": "2019",
    "tier": "reading",
    "matched": [
-    "reading",
-    "phonics"
+    "reading"
    ]
   },
   {
@@ -3691,7 +3613,7 @@
    "slug": "ways-to-better-serve-often-misunderstood-english-learners-with-disabilities",
    "month": "2019-07",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3751,19 +3673,9 @@
    "slug": "opinion-q-a-collections-teaching-english-language-learners",
    "month": "2019-07",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/opinion-teaching-vocabulary-takes-more-than-just-talking-about-words-during-read-aloud/2019/07",
-   "slug": "opinion-teaching-vocabulary-takes-more-than-just-talking-about-words-during-read-aloud",
-   "month": "2019-07",
-   "year": "2019",
-   "tier": "reading",
-   "matched": [
-    "vocabulary"
    ]
   },
   {
@@ -3771,7 +3683,7 @@
    "slug": "quiz-yourself-how-much-do-you-know-about-english-language-learners",
    "month": "2019-08",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -3781,7 +3693,7 @@
    "slug": "early-access-to-advanced-courses-needed-for-english-learners",
    "month": "2019-08",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3801,7 +3713,7 @@
    "slug": "opinion-q-a-collections-writing-instruction",
    "month": "2019-08",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -3811,19 +3723,9 @@
    "slug": "opinion-study-leaves-unanswered-phonics-questions",
    "month": "2019-08",
    "year": "2019",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/leadership/concept-words-key-to-comprehension/2019/09",
-   "slug": "concept-words-key-to-comprehension",
-   "month": "2019-09",
-   "year": "2019",
-   "tier": "reading",
-   "matched": [
-    "comprehension"
    ]
   },
   {
@@ -3841,7 +3743,7 @@
    "slug": "phonics-vs-balanced-literacy-a-classroom-comparison",
    "month": "2019-10",
    "year": "2019",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -3861,7 +3763,7 @@
    "slug": "for-english-learners-to-excel-more-collaboration-needed-researcher-argues",
    "month": "2019-10",
    "year": "2019",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -3891,7 +3793,7 @@
    "slug": "curriculum-reviewer-edreports-will-start-evaluating-phonics-programs",
    "month": "2019-10",
    "year": "2019",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -3944,8 +3846,7 @@
    "year": "2019",
    "tier": "reading",
    "matched": [
-    "reading",
-    "phonics"
+    "reading"
    ]
   },
   {
@@ -4024,10 +3925,9 @@
    "slug": "more-than-phonics-how-to-boost-comprehension-for-early-readers",
    "month": "2019-12",
    "year": "2019",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
-    "phonics",
-    "comprehension"
+    "phonics"
    ]
   },
   {
@@ -4035,7 +3935,7 @@
    "slug": "is-phonics-boring-these-teachers-say-it-doesnt-have-to-be",
    "month": "2019-12",
    "year": "2019",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -4066,7 +3966,7 @@
    "slug": "u-s-schools-see-surge-in-number-of-arabic-and-chinese-speaking-english-learners",
    "month": "2020-01",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4076,7 +3976,7 @@
    "slug": "how-many-english-learners-do-districts-serve-data-are-inconsistent",
    "month": "2020-01",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4107,7 +4007,7 @@
    "slug": "teaching-technology-and-english-learners-5-things-to-know",
    "month": "2020-01",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4128,7 +4028,7 @@
    "slug": "teachers-are-divided-on-whether-phonics-is-getting-too-much-attention-survey-says",
    "month": "2020-01",
    "year": "2020",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -4142,16 +4042,6 @@
    "matched": [
     "reading",
     "science of reading"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/leadership/english-fluency-among-parents-why-it-matters-for-student-success/2020/01",
-   "slug": "english-fluency-among-parents-why-it-matters-for-student-success",
-   "month": "2020-01",
-   "year": "2020",
-   "tier": "reading",
-   "matched": [
-    "fluency"
    ]
   },
   {
@@ -4200,7 +4090,7 @@
    "slug": "opinion-ways-to-support-long-term-english-language-learners",
    "month": "2020-01",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4210,7 +4100,7 @@
    "slug": "opinion-make-it-clear-to-long-term-english-learners-that-their-voices-matter",
    "month": "2020-01",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4230,7 +4120,7 @@
    "slug": "opinion-dispelling-phonics-myths",
    "month": "2020-01",
    "year": "2020",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -4242,8 +4132,7 @@
    "year": "2020",
    "tier": "reading",
    "matched": [
-    "reading",
-    "phonics"
+    "reading"
    ]
   },
   {
@@ -4262,7 +4151,7 @@
    "slug": "identifying-gifted-and-talented-english-learners-six-steps-for-district-leaders",
    "month": "2020-02",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4272,7 +4161,7 @@
    "slug": "the-invisible-burden-some-bilingual-teachers-face",
    "month": "2020-02",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -4282,7 +4171,7 @@
    "slug": "in-some-states-essa-goals-for-english-learners-are-purely-symbolic-report-finds",
    "month": "2020-02",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4332,7 +4221,7 @@
    "slug": "some-states-goals-for-english-learners-purely-symbolic",
    "month": "2020-02",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4372,7 +4261,7 @@
    "slug": "opinion-a-debate-over-phonics-instruction",
    "month": "2020-02",
    "year": "2020",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -4403,7 +4292,7 @@
    "slug": "english-learners-may-be-left-behind-as-remote-learning-becomes-new-normal",
    "month": "2020-03",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4433,7 +4322,7 @@
    "slug": "new-breed-of-after-school-programs-embrace-english-learners",
    "month": "2020-03",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4453,7 +4342,7 @@
    "slug": "opinion-ten-strategies-for-teaching-english-language-learners-online",
    "month": "2020-03",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4463,7 +4352,7 @@
    "slug": "where-they-are-the-nations-small-but-growing-population-of-black-english-learners",
    "month": "2020-04",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4473,7 +4362,7 @@
    "slug": "more-funds-needed-for-english-learners-during-coronavirus-crisis-advocates-tell-congress",
    "month": "2020-04",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4483,7 +4372,7 @@
    "slug": "schools-lean-on-staff-who-speak-students-language-to-keep-english-learners-connected",
    "month": "2020-04",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4503,7 +4392,7 @@
    "slug": "english-learners-and-virtual-learning-during-covid-19-will-federal-guidance-help",
    "month": "2020-05",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4513,7 +4402,7 @@
    "slug": "how-to-assess-english-learners-needs-from-a-distance-heres-some-help",
    "month": "2020-05",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4523,7 +4412,7 @@
    "slug": "how-to-teach-math-to-students-with-disabilities-english-language-learners",
    "month": "2020-05",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4533,7 +4422,7 @@
    "slug": "how-will-schools-measure-english-learners-covid-slide-learning-loss",
    "month": "2020-06",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4563,7 +4452,7 @@
    "slug": "opinion-english-language-learners-need-more-support-during-remote-learning",
    "month": "2020-06",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4573,7 +4462,7 @@
    "slug": "opinion-q-a-collections-teaching-english-language-learners",
    "month": "2020-07",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4593,7 +4482,7 @@
    "slug": "opinion-q-a-collections-writing-instruction",
    "month": "2020-07",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -4603,7 +4492,7 @@
    "slug": "schools-failed-english-learners-during-the-shutdown-how-can-they-do-better",
    "month": "2020-08",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4613,7 +4502,7 @@
    "slug": "students-in-special-education-english-learners-may-go-back-to-class-first-heres-why",
    "month": "2020-08",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4623,7 +4512,7 @@
    "slug": "how-will-schools-teach-english-language-learners-this-fall",
    "month": "2020-09",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4683,7 +4572,7 @@
    "slug": "opinion-nine-mistakes-educators-make-when-teaching-english-language-learners",
    "month": "2020-10",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4693,7 +4582,7 @@
    "slug": "opinion-teachers-with-deficit-perspectives-do-not-help-english-language-learners",
    "month": "2020-10",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4703,7 +4592,7 @@
    "slug": "schools-struggled-to-serve-students-with-disabilities-english-learners-during-shutdowns",
    "month": "2020-11",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4713,7 +4602,7 @@
    "slug": "opinion-12-common-mistakes-made-by-teachers-of-english-language-learners",
    "month": "2020-11",
    "year": "2020",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4763,7 +4652,7 @@
    "slug": "opinion-more-books-not-more-phonics",
    "month": "2021-01",
    "year": "2021",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -4784,7 +4673,7 @@
    "slug": "opinion-assessment-strategies-for-english-language-learners",
    "month": "2021-04",
    "year": "2021",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4815,7 +4704,7 @@
    "slug": "english-learners-may-need-more-support-this-fall-but-that-doesnt-mean-theyre-behind",
    "month": "2021-06",
    "year": "2021",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -4825,7 +4714,7 @@
    "slug": "opinion-four-strategies-for-effective-writing-instruction",
    "month": "2021-06",
    "year": "2021",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -4835,7 +4724,7 @@
    "slug": "opinion-four-educator-recommended-approaches-for-teaching-english-language-learners",
    "month": "2021-06",
    "year": "2021",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4857,18 +4746,7 @@
    "year": "2021",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/opinion-beware-of-teaching-math-vocabulary-out-of-context/2021/07",
-   "slug": "opinion-beware-of-teaching-math-vocabulary-out-of-context",
-   "month": "2021-07",
-   "year": "2021",
-   "tier": "reading",
-   "matched": [
-    "vocabulary"
+    "reading"
    ]
   },
   {
@@ -4886,7 +4764,7 @@
    "slug": "opinion-q-a-collections-teaching-english-language-learners",
    "month": "2021-07",
    "year": "2021",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -4906,7 +4784,7 @@
    "slug": "opinion-q-a-collections-writing-instruction",
    "month": "2021-07",
    "year": "2021",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -4979,7 +4857,7 @@
    "slug": "the-complicated-picture-of-english-language-learners-progress-during-the-pandemic",
    "month": "2021-11",
    "year": "2021",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -5019,7 +4897,7 @@
    "slug": "essential-practices-for-building-literacy-in-older-english-learners",
    "month": "2022-01",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5049,7 +4927,7 @@
    "slug": "phonics-wordle-how-two-teachers-are-using-the-viral-word-game",
    "month": "2022-02",
    "year": "2022",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -5069,7 +4947,7 @@
    "slug": "opinion-14-strategies-for-teaching-intermediate-english-language-learners",
    "month": "2022-02",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -5131,7 +5009,7 @@
    "slug": "opinion-what-i-learned-from-teaching-english-language-learners-for-30-years",
    "month": "2022-04",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -5151,7 +5029,7 @@
    "slug": "virtual-learning-made-persistent-problems-worse-for-english-learners",
    "month": "2022-06",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5161,7 +5039,7 @@
    "slug": "tech-can-open-doors-for-english-language-learners-to-express-themselves",
    "month": "2022-06",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -5234,7 +5112,7 @@
    "slug": "want-to-support-english-learners-prioritize-sel-new-study-finds",
    "month": "2022-07",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5255,7 +5133,7 @@
    "slug": "opinion-10-strategies-for-reaching-english-learners",
    "month": "2022-07",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5337,7 +5215,7 @@
    "slug": "opinion-use-letters-to-the-editor-during-writing-instruction",
    "month": "2022-09",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -5368,7 +5246,7 @@
    "slug": "5-ways-teachers-can-collaborate-to-support-english-learners",
    "month": "2022-10",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5388,7 +5266,7 @@
    "slug": "answering-a-districts-call-for-bilingual-teachers-a-mother-and-daughter-leave-puerto-rico-for-virginia",
    "month": "2022-10",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -5428,7 +5306,7 @@
    "slug": "immigrant-teachers-memoir-sheds-light-on-what-english-learners-need",
    "month": "2022-10",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5485,21 +5363,11 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/teaching-learning/how-one-high-school-teacher-builds-vocabulary-and-rapport-with-her-students/2022/12",
-   "slug": "how-one-high-school-teacher-builds-vocabulary-and-rapport-with-her-students",
-   "month": "2022-12",
-   "year": "2022",
-   "tier": "reading",
-   "matched": [
-    "vocabulary"
-   ]
-  },
-  {
    "source_url": "https://www.edweek.org/teaching-learning/4-ways-to-build-social-emotional-skills-for-english-learners/2022/12",
    "slug": "4-ways-to-build-social-emotional-skills-for-english-learners",
    "month": "2022-12",
    "year": "2022",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5549,7 +5417,7 @@
    "slug": "opinion-dear-lucy-phonics-only-is-a-worn-out-straw-man",
    "month": "2022-12",
    "year": "2022",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -5570,7 +5438,7 @@
    "slug": "video-witnessing-change-in-a-little-town-for-latinos-an-english-learners-journey",
    "month": "2023-01",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5591,7 +5459,7 @@
    "slug": "how-one-district-found-success-by-overhauling-writing-instruction",
    "month": "2023-01",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -5611,7 +5479,7 @@
    "slug": "whats-the-right-mindset-for-teaching-english-learners-a-teacher-explains",
    "month": "2023-01",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5621,7 +5489,7 @@
    "slug": "a-bilingual-aide-explains-the-value-of-representation-for-english-learners",
    "month": "2023-01",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners",
     "bilingual"
@@ -5642,7 +5510,7 @@
    "slug": "after-early-success-with-english-learners-can-a-district-keep-its-momentum",
    "month": "2023-01",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5652,7 +5520,7 @@
    "slug": "once-resistant-an-alabama-town-now-sees-its-english-learners-as-its-future",
    "month": "2023-01",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5662,7 +5530,7 @@
    "slug": "the-growth-of-hispanic-students-and-english-learners-nationwide-in-charts",
    "month": "2023-01",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5703,7 +5571,7 @@
    "slug": "professional-development-tips-for-supporting-english-learners",
    "month": "2023-02",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5726,8 +5594,7 @@
    "year": "2023",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -5745,7 +5612,7 @@
    "slug": "education-secretary-wants-to-change-the-way-funding-for-english-learners-is-managed",
    "month": "2023-03",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5755,7 +5622,7 @@
    "slug": "why-one-education-policy-wonk-started-a-phonics-program-for-parents",
    "month": "2023-03",
    "year": "2023",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -5765,7 +5632,7 @@
    "slug": "english-learners-could-gain-support-and-clout-under-ed-secretarys-plan-expert-says",
    "month": "2023-03",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5796,7 +5663,7 @@
    "slug": "the-evolution-of-terms-describing-english-learners-an-ell-glossary",
    "month": "2023-03",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5806,7 +5673,7 @@
    "slug": "map-how-states-describe-their-english-learners",
    "month": "2023-03",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5847,7 +5714,7 @@
    "slug": "english-learners-students-with-disabilities-blocked-from-gifted-programs-data-finds",
    "month": "2023-04",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5877,7 +5744,7 @@
    "slug": "u-s-english-learners-language-proficiency-scores-still-below-pre-pandemic-years",
    "month": "2023-04",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5887,7 +5754,7 @@
    "slug": "how-cross-departmental-collaboration-helps-english-learners",
    "month": "2023-04",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5899,8 +5766,7 @@
    "year": "2023",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -5908,7 +5774,7 @@
    "slug": "how-districts-can-ensure-english-learners-have-cte-access",
    "month": "2023-04",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5938,7 +5804,7 @@
    "slug": "opinion-tips-for-encouraging-english-learners-to-practice-speaking",
    "month": "2023-04",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -5948,19 +5814,9 @@
    "slug": "opinion-listening-is-the-key-to-teaching-english-learners-how-to-speak",
    "month": "2023-04",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/what-is-math-fact-fluency-and-how-does-it-develop/2023/05",
-   "slug": "what-is-math-fact-fluency-and-how-does-it-develop",
-   "month": "2023-05",
-   "year": "2023",
-   "tier": "reading",
-   "matched": [
-    "fluency"
    ]
   },
   {
@@ -5989,19 +5845,9 @@
    "slug": "researchers-offer-advice-on-improving-education-for-high-school-english-learners",
    "month": "2023-05",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/how-addition-fluency-develops-a-visual-explainer/2023/05",
-   "slug": "how-addition-fluency-develops-a-visual-explainer",
-   "month": "2023-05",
-   "year": "2023",
-   "tier": "reading",
-   "matched": [
-    "fluency"
    ]
   },
   {
@@ -6009,19 +5855,9 @@
    "slug": "how-to-recruit-and-retain-bilingual-teachers-and-men-of-color",
    "month": "2023-05",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/3-takeaways-about-math-fact-fluency/2023/05",
-   "slug": "3-takeaways-about-math-fact-fluency",
-   "month": "2023-05",
-   "year": "2023",
-   "tier": "reading",
-   "matched": [
-    "fluency"
    ]
   },
   {
@@ -6029,7 +5865,7 @@
    "slug": "opinion-use-practical-strategies-to-improve-english-learners-speaking-skills",
    "month": "2023-05",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6039,7 +5875,7 @@
    "slug": "opinion-celebrating-mistakes-and-other-ways-to-help-english-learners",
    "month": "2023-05",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6049,7 +5885,7 @@
    "slug": "opinion-how-to-help-long-term-english-learners-progress",
    "month": "2023-05",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6099,7 +5935,7 @@
    "slug": "improving-assessments-for-english-learners-advice-from-experts",
    "month": "2023-06",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6119,7 +5955,7 @@
    "slug": "opinion-how-to-create-college-and-career-pathways-for-english-learners",
    "month": "2023-06",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6139,7 +5975,7 @@
    "slug": "what-graduation-rates-for-english-learners-look-like",
    "month": "2023-07",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6231,7 +6067,7 @@
    "slug": "opinion-math-is-also-a-foreign-language-to-english-learners-how-to-reach-them",
    "month": "2023-08",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6243,9 +6079,7 @@
    "year": "2023",
    "tier": "reading",
    "matched": [
-    "reading",
-    "phonics",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -6283,7 +6117,7 @@
    "slug": "how-to-identify-and-serve-english-learners-with-disabilities",
    "month": "2023-09",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6303,7 +6137,7 @@
    "slug": "recruiting-more-bilingual-teachers-the-challenges-and-solutions",
    "month": "2023-09",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -6313,7 +6147,7 @@
    "slug": "building-pathways-for-bilingual-teachers-ideas-from-3-states",
    "month": "2023-09",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -6323,7 +6157,7 @@
    "slug": "opinion-11-ways-to-make-math-instruction-more-accessible-to-english-learners",
    "month": "2023-09",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6363,7 +6197,7 @@
    "slug": "what-teachers-should-know-before-using-ai-with-english-learners",
    "month": "2023-10",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6425,7 +6259,7 @@
    "slug": "is-grouping-english-learners-the-right-approach-what-new-research-says",
    "month": "2023-10",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6435,7 +6269,7 @@
    "slug": "opinion-the-best-ways-to-make-content-more-accessible-to-english-learners",
    "month": "2023-10",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6465,7 +6299,7 @@
    "slug": "opinion-we-need-a-new-way-to-teach-phonics",
    "month": "2023-10",
    "year": "2023",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -6517,7 +6351,7 @@
    "slug": "khan-academy-plans-to-shake-up-writing-instruction-with-ai-tool",
    "month": "2023-11",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "writing instruction"
    ]
@@ -6537,7 +6371,7 @@
    "slug": "to-effectively-support-english-learners-build-teachers-skills-experts-say",
    "month": "2023-11",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6574,21 +6408,11 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/teaching-learning/why-does-fact-fluency-matter-in-math-4-educators-offer-answers/2023/12",
-   "slug": "why-does-fact-fluency-matter-in-math-4-educators-offer-answers",
-   "month": "2023-12",
-   "year": "2023",
-   "tier": "reading",
-   "matched": [
-    "fluency"
-   ]
-  },
-  {
    "source_url": "https://www.edweek.org/teaching-learning/ed-dept-releases-new-toolkit-to-engage-english-learners-families/2023/12",
    "slug": "ed-dept-releases-new-toolkit-to-engage-english-learners-families",
    "month": "2023-12",
    "year": "2023",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6684,8 +6508,7 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -6695,8 +6518,7 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -6704,7 +6526,7 @@
    "slug": "english-learners-need-equal-access-to-rich-texts-how-one-school-makes-that-happen",
    "month": "2024-01",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6716,8 +6538,7 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -6747,8 +6568,7 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -6766,7 +6586,7 @@
    "slug": "wida-to-help-mainstream-teachers-work-with-english-learners",
    "month": "2024-01",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6798,8 +6618,7 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -6807,7 +6626,7 @@
    "slug": "timeline-the-u-s-supreme-court-case-that-established-english-learners-rights",
    "month": "2024-01",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6860,19 +6679,9 @@
    "slug": "federal-funding-for-english-learners-has-a-new-home-what-are-educators-hoping-this-means",
    "month": "2024-01",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/opinion-students-need-math-fact-fluency/2024/01",
-   "slug": "opinion-students-need-math-fact-fluency",
-   "month": "2024-01",
-   "year": "2024",
-   "tier": "reading",
-   "matched": [
-    "fluency"
    ]
   },
   {
@@ -6880,7 +6689,7 @@
    "slug": "nuanced-accountability-would-help-english-learners-new-research-shows-how",
    "month": "2024-02",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -6932,19 +6741,9 @@
    "slug": "bilingual-teachers-are-in-short-supply-how-3-districts-solved-that-problem",
    "month": "2024-02",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/opinion-how-to-expand-teens-vocabulary/2024/02",
-   "slug": "opinion-how-to-expand-teens-vocabulary",
-   "month": "2024-02",
-   "year": "2024",
-   "tier": "reading",
-   "matched": [
-    "vocabulary"
    ]
   },
   {
@@ -6973,7 +6772,7 @@
    "slug": "opinion-how-to-use-ai-tools-to-support-english-language-learners",
    "month": "2024-03",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english language learners"
    ]
@@ -7014,7 +6813,7 @@
    "slug": "title-iii-funding-for-english-learners-explained",
    "month": "2024-04",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7024,7 +6823,7 @@
    "slug": "english-learners-proficiency-scores-are-still-in-decline-data-find",
    "month": "2024-04",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7046,8 +6845,7 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading",
-    "fluency"
+    "reading"
    ]
   },
   {
@@ -7065,7 +6863,7 @@
    "slug": "a-unique-challenge-what-english-learners-with-disabilities-need",
    "month": "2024-05",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7097,7 +6895,7 @@
    "slug": "what-all-teachers-should-know-about-widas-test-for-english-learners",
    "month": "2024-05",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7107,7 +6905,7 @@
    "slug": "play-the-edweek-spelling-bee",
    "month": "2024-05",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "spelling"
    ]
@@ -7117,7 +6915,7 @@
    "slug": "widas-test-for-english-learners-try-sample-questions",
    "month": "2024-05",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7148,7 +6946,7 @@
    "slug": "drama-and-delight-the-faces-of-the-national-spelling-bee",
    "month": "2024-05",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "spelling"
    ]
@@ -7158,7 +6956,7 @@
    "slug": "opinion-when-teaching-english-learners-embrace-these-3-critical-mindsets",
    "month": "2024-05",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7168,7 +6966,7 @@
    "slug": "opinion-how-winning-the-national-spelling-bee-prepared-me-for-high-school",
    "month": "2024-05",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "spelling"
    ]
@@ -7178,7 +6976,7 @@
    "slug": "video-how-teachers-can-prepare-english-learners-for-the-wida-test-video",
    "month": "2024-06",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7221,7 +7019,7 @@
    "slug": "how-parents-feel-about-bilingual-schools-and-english-only-programs",
    "month": "2024-06",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -7231,7 +7029,7 @@
    "slug": "why-teachers-of-english-learners-with-disabilities-need-specialized-training",
    "month": "2024-06",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7241,7 +7039,7 @@
    "slug": "the-problem-schools-have-accurately-identifying-english-learners",
    "month": "2024-06",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7251,7 +7049,7 @@
    "slug": "english-learners-with-disabilities-lack-consistent-state-support",
    "month": "2024-07",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7261,7 +7059,7 @@
    "slug": "opinion-short-and-sweet-tips-for-supporting-english-learners",
    "month": "2024-07",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7281,7 +7079,7 @@
    "slug": "opinion-teachers-share-their-best-lessons-for-intermediate-english-learners",
    "month": "2024-07",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7311,7 +7109,7 @@
    "slug": "the-classroom-traits-and-practices-linked-to-english-learners-success",
    "month": "2024-09",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7321,19 +7119,9 @@
    "slug": "what-schools-can-do-so-they-dont-exclude-english-learners-from-core-courses",
    "month": "2024-09",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
-   ]
-  },
-  {
-   "source_url": "https://www.edweek.org/teaching-learning/math-fluency-is-all-about-problem-solving-do-we-teach-it-that-way/2024/09",
-   "slug": "math-fluency-is-all-about-problem-solving-do-we-teach-it-that-way",
-   "month": "2024-09",
-   "year": "2024",
-   "tier": "reading",
-   "matched": [
-    "fluency"
    ]
   },
   {
@@ -7373,7 +7161,7 @@
    "slug": "2-districts-overhauled-how-they-teach-english-learners-heres-how",
    "month": "2024-10",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7403,7 +7191,7 @@
    "slug": "no-the-arrival-of-english-learners-doesnt-hurt-other-students-a-study-finds",
    "month": "2024-10",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7423,7 +7211,7 @@
    "slug": "a-teacher-makes-the-case-for-using-ai-with-english-learners",
    "month": "2024-10",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7443,7 +7231,7 @@
    "slug": "english-learners-with-disabilities-the-rules-schools-have-to-follow",
    "month": "2024-11",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7464,7 +7252,7 @@
    "slug": "how-schools-can-involve-english-learners-parents-in-their-kids-learning",
    "month": "2024-11",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7484,7 +7272,7 @@
    "slug": "what-new-research-shows-about-the-academic-success-of-former-english-learners",
    "month": "2024-11",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7494,7 +7282,7 @@
    "slug": "opinion-teacher-tips-for-supporting-english-learners",
    "month": "2024-11",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7514,7 +7302,7 @@
    "slug": "video-what-2025-could-bring-for-english-learners",
    "month": "2024-12",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7524,7 +7312,7 @@
    "slug": "want-to-try-ai-with-english-learners-heres-where-to-start",
    "month": "2024-12",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7564,7 +7352,7 @@
    "slug": "can-ai-improve-literacy-outcomes-for-english-learners",
    "month": "2024-12",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7574,7 +7362,7 @@
    "slug": "whats-ahead-for-the-5-3-million-english-learners-in-our-schools",
    "month": "2024-12",
    "year": "2024",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7605,7 +7393,7 @@
    "slug": "researchers-created-a-phonics-program-with-dramatic-results-how-it-works",
    "month": "2025-01",
    "year": "2025",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonics"
    ]
@@ -7665,7 +7453,7 @@
    "slug": "spellcheck-wont-cut-it-heres-why-kids-need-spelling-instruction",
    "month": "2025-02",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "spelling instruction",
     "spelling"
@@ -7717,7 +7505,7 @@
    "slug": "video-how-everyday-objects-can-strengthen-phonemic-awareness",
    "month": "2025-03",
    "year": "2025",
-   "tier": "reading",
+   "tier": "subjects",
    "matched": [
     "phonemic awareness"
    ]
@@ -7727,7 +7515,7 @@
    "slug": "political-divides-shape-educators-views-on-english-learners-rights",
    "month": "2025-03",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7749,8 +7537,7 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -7758,7 +7545,7 @@
    "slug": "opinion-english-learners-may-feel-under-attack-teachers-can-help-ease-their-fear",
    "month": "2025-03",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7768,7 +7555,7 @@
    "slug": "who-will-support-english-learners-experts-warn-of-crisis",
    "month": "2025-04",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7780,8 +7567,7 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -7812,8 +7598,7 @@
    "tier": "reading",
    "matched": [
     "reading",
-    "science of reading",
-    "phonics"
+    "science of reading"
    ]
   },
   {
@@ -7823,8 +7608,7 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -7843,7 +7627,7 @@
    "slug": "do-teachers-political-beliefs-shape-outcomes-for-english-learners",
    "month": "2025-05",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7903,7 +7687,7 @@
    "slug": "encouraging-mental-flexibility-can-help-boost-english-learners-math-skills",
    "month": "2025-06",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7934,7 +7718,7 @@
    "slug": "teachers-arent-prepared-or-equipped-to-teach-english-learners-survey-finds",
    "month": "2025-06",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7965,7 +7749,7 @@
    "slug": "hispanic-english-learners-are-underrepresented-in-gifted-programs-what-can-help",
    "month": "2025-06",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -7997,8 +7781,7 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -8017,7 +7800,7 @@
    "slug": "how-a-spanish-spelling-bee-winner-serves-her-community-as-an-adult",
    "month": "2025-07",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "spelling"
    ]
@@ -8038,7 +7821,7 @@
    "slug": "video-how-this-small-title-i-district-is-churning-out-spelling-bee-champions",
    "month": "2025-08",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "spelling"
    ]
@@ -8048,7 +7831,7 @@
    "slug": "bilingual-education-vs-english-only-what-the-research-says",
    "month": "2025-08",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -8068,7 +7851,7 @@
    "slug": "trump-admin-quietly-rescinds-guidance-on-english-learners-rights",
    "month": "2025-08",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8078,7 +7861,7 @@
    "slug": "advocates-push-congress-to-protect-funding-for-english-learners",
    "month": "2025-08",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8099,7 +7882,7 @@
    "slug": "teachers-say-they-need-more-support-for-english-learners-survey-finds",
    "month": "2025-09",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8109,7 +7892,7 @@
    "slug": "the-critical-role-states-play-in-english-learners-education",
    "month": "2025-09",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8119,7 +7902,7 @@
    "slug": "advocates-call-for-return-of-rescinded-federal-guidance-on-english-learners",
    "month": "2025-09",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8129,7 +7912,7 @@
    "slug": "trump-admin-cuts-some-teacher-training-grants-for-english-learners",
    "month": "2025-09",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8139,7 +7922,7 @@
    "slug": "opinion-how-to-teach-english-learners-the-right-way",
    "month": "2025-09",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8189,7 +7972,7 @@
    "slug": "why-bilingual-hispanic-teachers-make-a-big-difference-for-english-learners",
    "month": "2025-10",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners",
     "bilingual"
@@ -8241,7 +8024,7 @@
    "slug": "how-one-state-is-leading-the-way-for-english-learners-with-disabilities",
    "month": "2025-10",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8251,7 +8034,7 @@
    "slug": "opinion-teaching-english-learners-is-complex-here-are-some-tested-strategies",
    "month": "2025-10",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8263,8 +8046,7 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading",
-    "comprehension"
+    "reading"
    ]
   },
   {
@@ -8272,7 +8054,7 @@
    "slug": "quiz-how-much-do-you-know-about-supporting-english-learners",
    "month": "2025-11",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8284,8 +8066,7 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading",
-    "phonemic awareness"
+    "reading"
    ]
   },
   {
@@ -8323,7 +8104,7 @@
    "slug": "latino-families-show-high-demand-for-bilingual-education-poll-finds",
    "month": "2025-11",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -8353,7 +8134,7 @@
    "slug": "video-how-this-district-teaches-bilingual-students-with-dyslexia",
    "month": "2025-12",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "bilingual"
    ]
@@ -8393,7 +8174,7 @@
    "slug": "thousands-more-english-learners-will-soon-be-taking-a-popular-language-exam",
    "month": "2025-12",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8403,7 +8184,7 @@
    "slug": "opinion-10-ways-to-support-instruction-for-english-learners",
    "month": "2025-12",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
@@ -8413,7 +8194,7 @@
    "slug": "opinion-instant-support-why-we-should-embrace-ai-tools-for-english-learners",
    "month": "2025-12",
    "year": "2025",
-   "tier": "extended",
+   "tier": "subjects",
    "matched": [
     "english learners"
    ]
