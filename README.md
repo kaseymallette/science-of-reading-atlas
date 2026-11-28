@@ -105,7 +105,7 @@ Corpus-specific inclusion and exclusion criteria:
 
 Popular press, state legislation, and state educational agency documents will be identified through broad searches concerning reading development and instruction, rather than searches for individual subject areas.
 
-Scholarly research articles will be identified through 10 search groups: one for each of the nine subject areas in Section 2.2, plus one for the science of reading in general. The science of reading search group is used for document selection only and is not added to the subject taxonomy.
+Scholarly research articles will be identified through 10 search groups: one for each of the nine subject areas in Section 2.2, plus one for English learners. The English learners search group is used for document selection only and is not added to the subject taxonomy. It replaces an earlier general science of reading search group, which returned too few eligible articles because the term is recent and rarely used in peer-reviewed research.
 
 All searches are run once, and the search date is recorded.
 
@@ -122,7 +122,7 @@ All searches are run once, and the search date is recorded.
 | Background knowledge | `"background knowledge" OR "prior knowledge"` |
 | Motivation and engagement | `"reading motivation" OR "reading engagement"` |
 | Writing | `"writing instruction"` |
-| Science of reading | `"science of reading"` |
+| English learners | `"English learners" OR "English language learners" OR "dual language learners" OR bilingual` |
 
 **Popular press (Education Week).** The inventory is the combined results of the searches `"reading instruction"`, `"early literacy"`, and `"science of reading"`. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
 
@@ -138,7 +138,7 @@ Before sorting, source URLs are normalized: scholarly articles use their DOI URL
 
 Each search group (scholarly research), the popular press inventory, and each state's inventory (state legislation and state educational agencies) is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Candidates are screened against the inclusion criteria in shuffled order, without replacement, until the quota is filled:
 
-- Scholarly research: 5 eligible articles from each search group, for a total of 50. Search groups are processed in the order listed in Section 1.4. An article already selected in an earlier search group is skipped.
+- Scholarly research: 5 eligible articles from each search group, for a total of 50. Search groups are processed in the order listed in Section 1.4. An article already screened in an earlier search group is not screened again; its earlier decision applies.
 - Popular press: 50 eligible articles.
 - State legislation: one eligible enacted legislative document per state.
 - State educational agencies: one eligible official educational agency document per state.
@@ -149,9 +149,9 @@ Any state for which an eligible document cannot be obtained will be recorded. Do
 
 Criteria that can be verified from source metadata (document type, language, date, open-access status, enactment status, and state) are checked automatically.
 
-For scholarly research, accessible full text means a PDF that can be retrieved from an open-access location listed in OpenAlex and that yields at least 5,000 characters of extractable text. Articles available only as HTML are excluded.
+For scholarly research, accessible full text means a PDF that yields at least 5,000 characters of extractable text and can be retrieved from, in order: a PDF link listed in OpenAlex; a PDF link declared (`citation_pdf_url`) on an open-access landing page or DOI page listed in OpenAlex; or ERIC, for a record with an exactly matching title. Articles available only as HTML are excluded.
 
-The remaining criteria (K–3 relevance, empirical versus review articles, and reported versus opinion articles) are screened by an OpenAI language model (`gpt-6.1-sol`, medium reasoning effort) against the inclusion criteria in Section 1.3. A document concerns K–3 reading if it explicitly addresses kindergarten through grade 3 or beginning readers. Borderline documents are excluded.
+The remaining criteria (K–3 relevance, empirical versus review articles, and reported versus opinion articles) are screened by an OpenAI language model (`gpt-6.1-sol`, medium reasoning effort) against the inclusion criteria in Section 1.3. A document concerns K–3 reading if its primary focus is children in kindergarten through grade 3 or beginning readers. For empirical studies, participants and reading outcomes must be in prekindergarten through grade 3; studies that use early measures only to predict reading in grade 4 or later are excluded. Borderline documents are excluded.
 
 Every screening decision and its reason are recorded in a screening log. A random sample of 20 decisions is reviewed by the researcher.
 

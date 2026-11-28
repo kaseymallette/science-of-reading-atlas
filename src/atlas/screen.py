@@ -15,7 +15,7 @@ COMMON = """You are screening documents for a research study on K–3 reading in
 
 A document is ELIGIBLE only if ALL of the following hold:
 - It is written in English.
-- It concerns K–3 reading development or instruction in the United States. A document concerns K–3 reading if it explicitly addresses kindergarten through grade 3 or beginning readers.
+- It concerns K–3 reading development or instruction in the United States. A document concerns K–3 reading if its primary focus is children in kindergarten through grade 3 or beginning readers. For studies, the participants and the reading outcomes must be in prekindergarten through grade 3. Studies that use early measures only to predict reading in grade 4 or later, or that focus mainly on older students, are NOT eligible.
 - {corpus_rule}
 
 Borderline documents are NOT eligible. If you are unsure, answer not eligible."""

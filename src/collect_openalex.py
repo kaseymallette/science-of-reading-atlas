@@ -2,6 +2,7 @@
 
 Usage:
     uv run src/collect_openalex.py inventory   # run the 10 searches, save inventories
+    uv run src/collect_openalex.py inventory english_learners   # rebuild one group only
     uv run src/collect_openalex.py select      # screen in seeded order until 5 per group
 
 Implements README Sections 1.4-1.7 for the scholarly research corpus.
@@ -12,7 +13,10 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
+from html.parser import HTMLParser
+from urllib.parse import urljoin
 
 import pymupdf
 
@@ -42,7 +46,8 @@ GROUPS = [
     ("background_knowledge", '("background knowledge" OR "prior knowledge")'),
     ("motivation_engagement", '("reading motivation" OR "reading engagement")'),
     ("writing", '"writing instruction"'),
-    ("science_of_reading", '"science of reading"'),
+    ("english_learners",
+     '("English learners" OR "English language learners" OR "dual language learners" OR bilingual)'),
 ]
 
 SELECT_FIELDS = "id,doi,title,publication_date,abstract_inverted_index,best_oa_location,locations"
@@ -86,10 +91,12 @@ def search(group_query: str) -> list[dict]:
         params["page"] += 1
 
 
-def build_inventory() -> None:
+def build_inventory(only: list[str] | None = None) -> None:
     out_dir = INVENTORY_DIR / CORPUS
     out_dir.mkdir(parents=True, exist_ok=True)
     for slug, term in GROUPS:
+        if only and slug not in only:
+            continue
         works = search(term)
         records = []
         for w in works:
@@ -117,30 +124,129 @@ def build_inventory() -> None:
         print(f"{slug:24s} {len(records):5d} records")
 
 
+class _PdfMetaParser(HTMLParser):
+    """Collect <meta name="citation_pdf_url" content="..."> values."""
+
+    def __init__(self):
+        super().__init__()
+        self.urls: list[str] = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "meta":
+            a = {k.lower(): (v or "") for k, v in attrs}
+            name = a.get("name", "").lower()
+            if name in {"citation_pdf_url", "bepress_citation_pdf_url"} and a.get("content"):
+                self.urls.append(a["content"].strip())
+
+
+def landing_pages(record: dict) -> list[str]:
+    """Open-access landing pages listed in OpenAlex for this work, plus its DOI."""
+    pages = []
+    params = {"select": "best_oa_location,locations"}
+    if key := os.environ.get("OPENALEX_API_KEY"):
+        params["api_key"] = key
+    try:
+        work = http_get(record["openalex_id"].replace("https://openalex.org/", API + "/"),
+                        params=params, timeout=(10, 30), retries=2).json()
+    except Exception:
+        work = {}
+    for loc in [work.get("best_oa_location"), *(work.get("locations") or [])]:
+        if loc and loc.get("is_oa") and loc.get("landing_page_url"):
+            pages.append(loc["landing_page_url"])
+    if record["source_url"].startswith("https://doi.org/"):
+        pages.append(record["source_url"])
+    return list(dict.fromkeys(pages))
+
+
+def pdf_from_landing_page(page_url: str) -> list[str]:
+    """PDF links declared on a landing page via citation_pdf_url."""
+    try:
+        resp = http_get(page_url, timeout=(10, 30), retries=1)
+    except Exception:
+        return []
+    if resp.status_code != 200 or "html" not in resp.headers.get("Content-Type", ""):
+        return []
+    parser = _PdfMetaParser()
+    try:
+        parser.feed(resp.text)
+    except Exception:
+        return []
+    return [urljoin(resp.url, u) for u in parser.urls]
+
+
+ERIC_API = "https://api.ies.ed.gov/eric/"
+
+
+def _norm_title(title: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
+
+
+def eric_pdfs(record: dict) -> list[str]:
+    """Free full-text PDFs in ERIC for a record whose title matches exactly."""
+    title = _norm_title(record["title"])
+    if not title:
+        return []
+    try:
+        resp = http_get(ERIC_API, params={"search": f'title:"{title[:150]}"', "format": "json",
+                                          "fields": "id,title,e_fulltextauth", "rows": 5},
+                        timeout=(10, 30), retries=2)
+        docs = resp.json()["response"]["docs"]
+    except Exception:
+        return []
+    return [f"https://files.eric.ed.gov/fulltext/{d['id']}.pdf" for d in docs
+            if str(d.get("e_fulltextauth")) == "1" and _norm_title(d.get("title", "")) == title]
+
+
+def try_pdf(url: str) -> tuple[str, bytes] | None:
+    try:
+        resp = http_get(url, timeout=(10, 30), retries=2)
+    except Exception:
+        return None
+    if resp.status_code != 200 or not resp.content.startswith(b"%PDF"):
+        return None
+    try:
+        with pymupdf.open(stream=resp.content, filetype="pdf") as doc:
+            text = "\n".join(page.get_text() for page in doc)
+    except Exception:
+        return None
+    if len(text.strip()) >= MIN_TEXT_CHARS:
+        return text, resp.content
+    return None
+
+
 def fetch_fulltext(record: dict) -> tuple[str, bytes] | None:
     """Download the first retrievable PDF; return (extracted text, original
-    downloaded bytes) or None. Nothing is written to disk here."""
+    downloaded bytes) or None. Nothing is written to disk here.
+
+    Tries, in order: PDF links listed in OpenAlex; PDF links declared
+    (citation_pdf_url) on the work's open-access landing pages and DOI page;
+    ERIC full text for an exact title match."""
+    tried: set[str] = set()
     for url in record["pdf_urls"]:
-        try:
-            resp = http_get(url, timeout=(10, 30), retries=2)
-        except Exception:
-            continue
-        if resp.status_code != 200 or not resp.content.startswith(b"%PDF"):
-            continue
-        try:
-            with pymupdf.open(stream=resp.content, filetype="pdf") as doc:
-                text = "\n".join(page.get_text() for page in doc)
-        except Exception:
-            continue
-        if len(text.strip()) >= MIN_TEXT_CHARS:
-            return text, resp.content
+        tried.add(url)
+        if got := try_pdf(url):
+            return got
+    for page in landing_pages(record):
+        for url in pdf_from_landing_page(page):
+            if url in tried:
+                continue
+            tried.add(url)
+            if got := try_pdf(url):
+                return got
+    for url in eric_pdfs(record):
+        if url not in tried and (got := try_pdf(url)):
+            return got
     return None
 
 
 def select() -> None:
     from atlas.screen import screen  # needs OPENAI_API_KEY
 
-    prior = {(r["stratum"], r["source_url"]): r for r in read_log() if r["corpus"] == CORPUS}
+    log = [r for r in read_log() if r["corpus"] == CORPUS]
+    logged = {(r["stratum"], r["source_url"]) for r in log}
+    first_decision: dict[str, dict] = {}
+    for r in log:
+        first_decision.setdefault(r["source_url"], r)
     manifest = [r for r in read_manifest() if r["corpus"] == CORPUS]
     selected_urls = {r["source_url"] for r in manifest}
     next_id = len(manifest) + 1
@@ -154,23 +260,34 @@ def select() -> None:
             url = rec["source_url"]
             if url in selected_urls:
                 continue  # already selected in an earlier search group
-            if (slug, url) in prior:
-                continue  # screened on a previous run (excluded)
+            if (slug, url) in logged:
+                continue  # already decided in this group on a previous run
             base = {"corpus": CORPUS, "stratum": slug, "rank": rank, "source_url": url,
                     "title": rec["title"]}
+            if url in first_decision:
+                # Screened in an earlier search group: reuse that decision.
+                p = first_decision[url]
+                log_decision({**base, "decision": "exclude", "criterion": p["criterion"],
+                              "reason": f"Reused decision from {p['stratum']}: {p['reason']}",
+                              "model": p["model"]})
+                continue
             print(f"{slug:24s} #{rank:<4d} {rec['title'][:60]}", flush=True)
             fetched = fetch_fulltext(rec)
             if fetched is None:
-                log_decision({**base, "decision": "exclude", "criterion": "accessible full text",
-                              "reason": "No retrievable PDF with extractable text."})
+                row = {**base, "decision": "exclude", "criterion": "accessible full text",
+                       "reason": "No retrievable PDF with extractable text.", "model": ""}
+                log_decision(row)
+                first_decision[url] = row
                 print(f"{'':24s}       exclude: no PDF", flush=True)
                 continue
             text, content = fetched
             snippet = (rec["abstract"] + "\n\n" + text) if rec["abstract"] else text
             result = screen(CORPUS, rec["title"], snippet)
             decision = "include" if result["eligible"] else "exclude"
-            log_decision({**base, "decision": decision, "criterion": result["criterion"],
-                          "reason": result["reason"], "model": result["model"]})
+            row = {**base, "decision": decision, "criterion": result["criterion"],
+                   "reason": result["reason"], "model": result["model"]}
+            log_decision(row)
+            first_decision[url] = row
             if not result["eligible"]:
                 print(f"{'':24s}       exclude: {result['criterion']}", flush=True)
                 continue
@@ -196,7 +313,7 @@ def select() -> None:
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "inventory":
-        build_inventory()
+        build_inventory(sys.argv[2:] or None)  # optionally: inventory <group> ...
     elif cmd == "select":
         select()
     else:
