@@ -10,17 +10,17 @@ How does the semantic representation of the major subject areas of the science o
 
 ### 1.1 Corpora
 
-The study consists of four distinct document corpora, with 20 documents per corpus.
+The study consists of four distinct document corpora, with 50 documents per corpus.
 
 | Corpus | Data Source | Documents |
 |---|---|---:|
-| Scholarly research | OpenAlex | 20 |
-| Popular press | Education Week | 20 |
-| State legislation | Shanker Institute and LegiScan | 20 |
-| State educational agencies | The Reading League Compass | 20 |
-| **Total** | | **80** |
+| Scholarly research | OpenAlex | 50 |
+| Popular press | Education Week | 50 |
+| State legislation | Shanker Institute and LegiScan | 50 |
+| State educational agencies | The Reading League Compass | 50 |
+| **Total** | | **200** |
 
-The legislative and educational agency corpora will cover the same 10 states, with two documents per state per corpus.
+The legislative and educational agency corpora will cover all 50 U.S. states, with one document per state per corpus. Washington, D.C., and U.S. territories are excluded.
 
 ### 1.2 Temporal Scope
 
@@ -44,11 +44,59 @@ Corpus-specific inclusion and exclusion criteria:
 | State legislation | Enacted bills containing reading-related provisions | Failed or pending bills |
 | State educational agencies | Official instructional standards, regulations, and literacy guidance | Unofficial third-party summaries |
 
-### 1.4 Document Selection
+### 1.4 Search Strategy
 
-Documents will be identified through broad searches concerning reading development and instruction, rather than searches for individual subject areas.
+Popular press, state legislation, and state educational agency documents will be identified through broad searches concerning reading development and instruction, rather than searches for individual subject areas.
 
-Eligible document candidates will be randomly ordered using seed `42` and screened against the inclusion criteria.
+Scholarly research articles will be identified through 10 search groups: one for each of the nine subject areas in Section 2.2, plus one for the science of reading in general. The science of reading search group is used for document selection only and is not added to the subject taxonomy.
+
+All searches are run once, and the search date is recorded.
+
+**Scholarly research (OpenAlex).** Each search group matches its term against titles and abstracts, combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary"`. Results are filtered to English-language, open-access journal articles published on or after January 1, 2000.
+
+| Search Group | Search Term |
+|---|---|
+| Phonemic awareness | `"phonemic awareness"` |
+| Phonics | `"phonics"` |
+| Fluency | `"reading fluency"` |
+| Vocabulary | `"vocabulary instruction"` |
+| Reading comprehension | `"reading comprehension"` |
+| Oral language | `"oral language"` |
+| Background knowledge | `"background knowledge" OR "prior knowledge"` |
+| Motivation and engagement | `"reading motivation" OR "reading engagement"` |
+| Writing | `"writing instruction"` |
+| Science of reading | `"science of reading"` |
+
+**Popular press (Education Week).** The inventory is the combined results of the searches `"reading instruction"`, `"early literacy"`, and `"science of reading"`. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
+
+**State legislation (Shanker Institute and LegiScan).** Each state's inventory consists of the enacted laws listed for that state by the Shanker Institute, plus LegiScan bills with Passed status whose subject or title includes "reading" or "literacy". The final enacted text from LegiScan is used: the chaptered text where available, otherwise the enrolled text.
+
+**State educational agencies (The Reading League Compass).** Each state's inventory consists of all documents listed for that state in The Reading League Compass.
+
+### 1.5 Document Selection
+
+States are not randomly selected. Randomization applies only to document selection.
+
+Before sorting, source URLs are normalized: scholarly articles use their DOI URL (`https://doi.org/...`); all other URLs use `https`, a lowercase host, no trailing slash, no fragment, and no tracking parameters. Duplicate URLs are removed.
+
+Each search group (scholarly research), the popular press inventory, and each state's inventory (state legislation and state educational agencies) is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Candidates are screened against the inclusion criteria in shuffled order, without replacement, until the quota is filled:
+
+- Scholarly research: 5 eligible articles from each search group, for a total of 50. Search groups are processed in the order listed in Section 1.4. An article already selected in an earlier search group is skipped.
+- Popular press: 50 eligible articles.
+- State legislation: one eligible enacted legislative document per state.
+- State educational agencies: one eligible official educational agency document per state.
+
+Any state for which an eligible document cannot be obtained will be recorded. Documents from another state will not be substituted.
+
+### 1.6 Screening
+
+Criteria that can be verified from source metadata (document type, language, date, open-access status, enactment status, and state) are checked automatically.
+
+The remaining criteria (K–3 relevance, empirical versus review articles, and reported versus opinion articles) are screened by an OpenAI language model against the inclusion criteria in Section 1.3. A document concerns K–3 reading if it explicitly addresses kindergarten through grade 3 or beginning readers. Borderline documents are excluded.
+
+Every screening decision and its reason are recorded in a screening log. A random sample of 20 decisions is reviewed by the researcher.
+
+### 1.7 Metadata
 
 Each document will retain the following metadata:
 
