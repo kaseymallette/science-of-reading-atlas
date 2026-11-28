@@ -18,7 +18,7 @@ import pymupdf
 
 from atlas.common import (
     INVENTORY_DIR, RAW_DIR, add_to_manifest, dedupe, http_get, log_decision,
-    normalize_url, now_iso, read_log, read_manifest, seeded_order,
+    normalize_url, now_iso, read_log, read_manifest, seeded_order, sha256_bytes,
 )
 
 CORPUS = "scholarly"
@@ -26,7 +26,10 @@ PER_GROUP = 5
 MIN_TEXT_CHARS = 5000
 API = "https://api.openalex.org/works"
 GRADES = '(kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary")'
-FILTERS = "type:article,language:en,from_publication_date:2000-01-01,is_oa:true,primary_location.source.type:journal"
+FILTERS = (
+    "type:article,language:en,from_publication_date:2000-01-01,is_oa:true,"
+    "primary_location.source.type:journal,authorships.institutions.country_code:us"
+)
 
 # Processed in this order (README 1.4 / 1.5).
 GROUPS = [
@@ -114,11 +117,12 @@ def build_inventory() -> None:
         print(f"{slug:24s} {len(records):5d} records")
 
 
-def fetch_fulltext(record: dict, dest) -> str | None:
-    """Download the first retrievable PDF; return extracted text or None."""
+def fetch_fulltext(record: dict) -> tuple[str, bytes] | None:
+    """Download the first retrievable PDF; return (extracted text, original
+    downloaded bytes) or None. Nothing is written to disk here."""
     for url in record["pdf_urls"]:
         try:
-            resp = http_get(url, timeout=60, retries=2)
+            resp = http_get(url, timeout=(10, 30), retries=2)
         except Exception:
             continue
         if resp.status_code != 200 or not resp.content.startswith(b"%PDF"):
@@ -129,9 +133,7 @@ def fetch_fulltext(record: dict, dest) -> str | None:
         except Exception:
             continue
         if len(text.strip()) >= MIN_TEXT_CHARS:
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(resp.content)
-            return text
+            return text, resp.content
     return None
 
 
@@ -156,24 +158,31 @@ def select() -> None:
                 continue  # screened on a previous run (excluded)
             base = {"corpus": CORPUS, "stratum": slug, "rank": rank, "source_url": url,
                     "title": rec["title"]}
-            doc_id = f"SCH-{next_id:03d}"
-            dest = RAW_DIR / CORPUS / f"{doc_id}.pdf"
-            text = fetch_fulltext(rec, dest)
-            if text is None:
+            print(f"{slug:24s} #{rank:<4d} {rec['title'][:60]}", flush=True)
+            fetched = fetch_fulltext(rec)
+            if fetched is None:
                 log_decision({**base, "decision": "exclude", "criterion": "accessible full text",
                               "reason": "No retrievable PDF with extractable text."})
+                print(f"{'':24s}       exclude: no PDF", flush=True)
                 continue
+            text, content = fetched
             snippet = (rec["abstract"] + "\n\n" + text) if rec["abstract"] else text
             result = screen(CORPUS, rec["title"], snippet)
             decision = "include" if result["eligible"] else "exclude"
             log_decision({**base, "decision": decision, "criterion": result["criterion"],
                           "reason": result["reason"], "model": result["model"]})
             if not result["eligible"]:
-                dest.unlink(missing_ok=True)
+                print(f"{'':24s}       exclude: {result['criterion']}", flush=True)
                 continue
+            # Only selected documents are saved, byte-for-byte as downloaded.
+            doc_id = f"SCH-{next_id:03d}"
+            dest = RAW_DIR / CORPUS / f"{doc_id}.pdf"
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(content)
             row = {"doc_id": doc_id, "title": rec["title"], "corpus": CORPUS,
                    "date": rec["date"], "source_url": url, "state": "",
-                   "search_group": slug, "file": str(dest.relative_to(RAW_DIR.parent.parent))}
+                   "search_group": slug, "file": str(dest.relative_to(RAW_DIR.parent.parent)),
+                   "sha256": sha256_bytes(content)}
             add_to_manifest(row)
             manifest.append(row)
             selected_urls.add(url)

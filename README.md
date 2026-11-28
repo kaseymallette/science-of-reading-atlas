@@ -109,7 +109,7 @@ Scholarly research articles will be identified through 10 search groups: one for
 
 All searches are run once, and the search date is recorded.
 
-**Scholarly research (OpenAlex).** Each search group matches its term against titles and abstracts, combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary"`. Results are filtered to English-language, open-access journal articles published on or after January 1, 2000.
+**Scholarly research (OpenAlex).** Each search group matches its term against titles and abstracts, combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary"`. Results are filtered to English-language, open-access journal articles published on or after January 1, 2000, with at least one author affiliated with a U.S. institution.
 
 | Search Group | Search Term |
 |---|---|
@@ -149,6 +149,8 @@ Any state for which an eligible document cannot be obtained will be recorded. Do
 
 Criteria that can be verified from source metadata (document type, language, date, open-access status, enactment status, and state) are checked automatically.
 
+For scholarly research, accessible full text means a PDF that can be retrieved from an open-access location listed in OpenAlex and that yields at least 5,000 characters of extractable text. Articles available only as HTML are excluded.
+
 The remaining criteria (K–3 relevance, empirical versus review articles, and reported versus opinion articles) are screened by an OpenAI language model (`gpt-6.1-sol`, medium reasoning effort) against the inclusion criteria in Section 1.3. A document concerns K–3 reading if it explicitly addresses kindergarten through grade 3 or beginning readers. Borderline documents are excluded.
 
 Every screening decision and its reason are recorded in a screening log. A random sample of 20 decisions is reviewed by the researcher.
@@ -163,6 +165,9 @@ Each document will retain the following metadata:
 - Publication or enactment date
 - Source URL
 - State, where applicable
+- SHA-256 hash of the original downloaded file, calculated before preprocessing
+
+Downloaded source files are not redistributed in this repository. The SHA-256 hash identifies the exact file analyzed.
 
 ## 2. Subject Areas
 

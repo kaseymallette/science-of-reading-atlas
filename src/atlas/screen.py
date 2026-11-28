@@ -22,8 +22,9 @@ Borderline documents are NOT eligible. If you are unsure, answer not eligible.""
 
 CORPUS_RULES = {
     "scholarly": (
-        "It is a peer-reviewed empirical journal article (it reports original data "
-        "collection or analysis). Editorials, dissertations, literature reviews, "
+        "It is an empirical article (it reports original data collection or analysis). "
+        "Publication in a journal has already been verified from source metadata; do not "
+        "judge peer-review status. Editorials, dissertations, literature reviews, "
         "meta-analyses, and conceptual or theoretical papers are NOT eligible. "
         "Studies conducted entirely outside the United States are NOT eligible."
     ),
@@ -53,7 +54,7 @@ def screen(corpus: str, title: str, text: str) -> dict:
     if _client is None:
         _client = OpenAI()
     system = COMMON.format(corpus_rule=CORPUS_RULES[corpus]) + "\n\n" + RESPONSE_FORMAT
-    user = f"Title: {title}\n\nText:\n{text[:MAX_CHARS]}"
+    user = f"Screen this document and respond in JSON.\n\nTitle: {title}\n\nText:\n{text[:MAX_CHARS]}"
     resp = _client.responses.create(
         model=MODEL,
         instructions=system,

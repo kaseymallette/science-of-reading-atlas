@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import random
 import time
 from datetime import datetime, timezone
@@ -25,7 +26,7 @@ USER_AGENT = (
 )
 
 MANIFEST_FIELDS = [
-    "doc_id", "title", "corpus", "date", "source_url", "state", "search_group", "file",
+    "doc_id", "title", "corpus", "date", "source_url", "state", "search_group", "file", "sha256",
 ]
 LOG_FIELDS = [
     "corpus", "stratum", "rank", "source_url", "title",
@@ -121,7 +122,28 @@ def log_decision(row: dict) -> None:
     _append_csv(SCREENING_LOG, LOG_FIELDS, {"screened_at": now_iso(), **row})
 
 
+def sha256_bytes(data: bytes) -> str:
+    """SHA-256 of the original downloaded file, before any preprocessing."""
+    return hashlib.sha256(data).hexdigest()
+
+
+def migrate_manifest() -> None:
+    """Rewrite the manifest with the current columns, filling any missing sha256
+    from the saved raw file (saved byte-for-byte as downloaded)."""
+    rows = _read_csv(MANIFEST)
+    if not rows or list(rows[0].keys()) == MANIFEST_FIELDS:
+        return
+    for row in rows:
+        if not row.get("sha256") and row.get("file"):
+            row["sha256"] = sha256_bytes((ROOT / row["file"]).read_bytes())
+    with MANIFEST.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=MANIFEST_FIELDS)
+        writer.writeheader()
+        writer.writerows({k: r.get(k, "") for k in MANIFEST_FIELDS} for r in rows)
+
+
 def read_manifest() -> list[dict]:
+    migrate_manifest()
     return _read_csv(MANIFEST)
 
 
