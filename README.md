@@ -75,7 +75,7 @@ Corpus-specific inclusion and exclusion criteria:
 
 | Corpus | Include | Exclude |
 |---|---|---|
-| Scholarly research | Peer-reviewed empirical journal articles | Editorials, dissertations, literature reviews |
+| Scholarly research | Peer-reviewed empirical journal articles mainly about reading instruction or reading development in school or classroom settings | Editorials, dissertations, literature reviews; studies mainly about developmental psychology, cognition, or general child development in which reading is one outcome among others |
 | Popular press | Reported articles mainly about reading development or instruction in the early or elementary grades (specific grades need not be named) | Opinion pieces, advertisements; articles mainly about middle or high school, adult literacy, or education politics |
 | State legislation | Enacted bills whose primary purpose is reading or literacy (including dyslexia bills), or that contain a named or substantive reading act or part (such as a "Reads Act"), even within a larger bill; reading provisions must apply to K–3 | Failed or pending bills; budget and appropriations bills that only fund programs; bills whose reading provisions are incidental |
 | State educational agencies | Official instructional standards, regulations, and literacy guidance | Unofficial third-party summaries |

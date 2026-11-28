@@ -26,7 +26,11 @@ CORPUS_RULES = {
         "Publication in a journal has already been verified from source metadata; do not "
         "judge peer-review status. Editorials, dissertations, literature reviews, "
         "meta-analyses, and conceptual or theoretical papers are NOT eligible. "
-        "Studies conducted entirely outside the United States are NOT eligible."
+        "Studies conducted entirely outside the United States are NOT eligible. "
+        "The study must be mainly about reading instruction or reading development in school "
+        "or classroom settings. Studies mainly about developmental psychology, cognition, or "
+        "general child development, in which reading is one outcome among others, are NOT "
+        "eligible."
     ),
     "press": (
         "It is a reported news article concerning reading instruction. Opinion pieces, "
