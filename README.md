@@ -105,7 +105,7 @@ Corpus-specific inclusion and exclusion criteria:
 
 Popular press, state legislation, and state educational agency documents will be identified through broad searches concerning reading development and instruction, rather than searches for individual subject areas.
 
-Scholarly research articles will be identified through 10 search groups: one for each of the nine subject areas in Section 2.2, plus one for English learners. The English learners search group is used for document selection only and is not added to the subject taxonomy. It replaces an earlier general science of reading search group, which returned too few eligible articles because the term is recent and rarely used in peer-reviewed research.
+Scholarly research articles will be identified through 10 search groups, one for each of the 10 subject areas in Section 2.2.
 
 All searches are run once, and the search date is recorded.
 
@@ -119,10 +119,10 @@ All searches are run once, and the search date is recorded.
 | Vocabulary | `"vocabulary instruction"` |
 | Reading comprehension | `"reading comprehension"` |
 | Oral language | `"oral language"` |
-| Background knowledge | `"background knowledge" OR "prior knowledge"` |
 | Motivation and engagement | `"reading motivation" OR "reading engagement"` |
-| Writing | `"writing instruction"` |
-| English learners | `"English learners" OR "English language learners" OR "dual language learners" OR bilingual` |
+| Bilingual and English language learners | `"English learners" OR "English language learners" OR "dual language learners" OR bilingual` |
+| Assessment | `"reading assessment" OR "reading screening" OR "progress monitoring"` |
+| Writing and spelling | `"writing instruction" OR "spelling instruction" OR spelling` |
 
 **Popular press (Education Week).** The inventory is the combined results of the searches `"reading instruction"`, `"early literacy"`, and `"science of reading"`. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
 
@@ -138,7 +138,7 @@ Before sorting, source URLs are normalized: scholarly articles use their DOI URL
 
 Each search group (scholarly research), the popular press inventory, and each state's inventory (state legislation and state educational agencies) is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Candidates are screened against the inclusion criteria in shuffled order, without replacement, until the quota is filled:
 
-- Scholarly research: 5 eligible articles from each search group, for a total of 50. Search groups are processed in the order listed in Section 1.4. An article already screened in an earlier search group is not screened again; its earlier decision applies.
+- Scholarly research: 5 eligible articles from each search group, for a total of 50. Search groups are processed in the order listed in Section 1.4. An article already screened in an earlier search group is not screened again; its earlier decision applies. Articles found by the bilingual and English language learners search are assigned only to that search group.
 - Popular press: 50 eligible articles.
 - State legislation: one eligible enacted legislative document per state.
 - State educational agencies: one eligible official educational agency document per state.
@@ -180,7 +180,7 @@ The study uses a predefined taxonomy informed by two foundational research synth
 
 ### 2.2 Subject Taxonomy
 
-The taxonomy consists of nine subject areas.
+The taxonomy consists of 10 subject areas.
 
 | Subject Area | Category |
 |---|---|
@@ -190,9 +190,10 @@ The taxonomy consists of nine subject areas.
 | Vocabulary | National Reading Panel |
 | Reading comprehension | National Reading Panel |
 | Oral language | Extended taxonomy |
-| Background knowledge | Extended taxonomy |
+| Assessment | Extended taxonomy |
 | Motivation and engagement | Extended taxonomy |
-| Writing | Extended taxonomy |
+| Writing and spelling | Extended taxonomy |
+| Bilingual and English language learners | Extended taxonomy |
 
 ### 2.3 Subject Representation
 
@@ -256,7 +257,7 @@ Concatenate each subject name and its corresponding definition into a single inp
 
 Format: `Subject name: Subject definition`
 
-Generate one embedding per subject area, producing nine subject embeddings.
+Generate one embedding per subject area, producing 10 subject embeddings.
 
 ### 4.3 Passage Embeddings
 
@@ -278,14 +279,14 @@ Where:
 
 - `N` = total number of passages.
 - `P` = passage embedding matrix of dimensions N × 384.
-- `Q` = subject embedding matrix of dimensions 9 × 384.
-- `S` = cosine similarity matrix of dimensions N × 9.
+- `Q` = subject embedding matrix of dimensions 10 × 384.
+- `S` = cosine similarity matrix of dimensions N × 10.
 
 ### 5.2 Measurement
 
 Retain continuous cosine similarity scores without applying classification thresholds.
 
-Each passage receives nine independent similarity scores. Subject areas are not mutually exclusive, and scores are not normalized to sum to one.
+Each passage receives 10 independent similarity scores. Subject areas are not mutually exclusive, and scores are not normalized to sum to one.
 
 Cosine similarity measures semantic relatedness to the expert-defined subject areas. It does not establish subject presence, factual agreement, or causal transmission.
 

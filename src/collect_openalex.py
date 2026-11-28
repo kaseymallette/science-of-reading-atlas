@@ -21,7 +21,7 @@ from urllib.parse import urljoin
 import pymupdf
 
 from atlas.common import (
-    INVENTORY_DIR, RAW_DIR, add_to_manifest, dedupe, http_get, log_decision,
+    INVENTORY_DIR, RAW_DIR, ROOT, add_to_manifest, write_manifest, dedupe, http_get, log_decision,
     normalize_url, now_iso, read_log, read_manifest, seeded_order, sha256_bytes,
 )
 
@@ -43,11 +43,11 @@ GROUPS = [
     ("vocabulary", '"vocabulary instruction"'),
     ("reading_comprehension", '"reading comprehension"'),
     ("oral_language", '"oral language"'),
-    ("background_knowledge", '("background knowledge" OR "prior knowledge")'),
     ("motivation_engagement", '("reading motivation" OR "reading engagement")'),
-    ("writing", '"writing instruction"'),
     ("english_learners",
      '("English learners" OR "English language learners" OR "dual language learners" OR bilingual)'),
+    ("assessment", '("reading assessment" OR "reading screening" OR "progress monitoring")'),
+    ("writing_spelling", '("writing instruction" OR "spelling instruction" OR spelling)'),
 ]
 
 SELECT_FIELDS = "id,doi,title,publication_date,abstract_inverted_index,best_oa_location,locations"
@@ -239,6 +239,48 @@ def fetch_fulltext(record: dict) -> tuple[str, bytes] | None:
     return None
 
 
+EXCLUSIVE_GROUP = "english_learners"
+
+
+def exclusive_urls() -> set[str]:
+    """Articles found by the bilingual/English learner search are assigned only to that group."""
+    path = INVENTORY_DIR / CORPUS / f"{EXCLUSIVE_GROUP}.json"
+    return {r["source_url"] for r in json.loads(path.read_text())["records"]}
+
+
+def reassign() -> None:
+    """Move already-selected articles that are in the bilingual search into that
+    group, keep the first PER_GROUP in its seed-42 order, and drop the rest.
+    Afterwards, `select` refills the groups that lost articles."""
+    inv = json.loads((INVENTORY_DIR / CORPUS / f"{EXCLUSIVE_GROUP}.json").read_text())
+    order = {r["source_url"]: i for i, r in enumerate(seeded_order(inv["records"]), start=1)}
+    rows = read_manifest()
+    pool = [r for r in rows if r["corpus"] == CORPUS and r["source_url"] in order]
+    pool.sort(key=lambda r: order[r["source_url"]])
+    keep = {r["doc_id"] for r in pool[:PER_GROUP]}
+    out = []
+    for r in rows:
+        if r not in pool:
+            out.append(r)
+            continue
+        base = {"corpus": CORPUS, "stratum": EXCLUSIVE_GROUP, "rank": order[r["source_url"]],
+                "source_url": r["source_url"], "title": r["title"], "model": ""}
+        if r["doc_id"] in keep:
+            if r["search_group"] != EXCLUSIVE_GROUP:
+                log_decision({**base, "decision": "include", "criterion": "reassigned",
+                              "reason": f"Moved from {r['search_group']} ({r['doc_id']}): "
+                                        "bilingual search articles belong only to that group."})
+                print(f"moved   {r['doc_id']}  {r['search_group']} -> {EXCLUSIVE_GROUP}")
+            out.append({**r, "search_group": EXCLUSIVE_GROUP})
+        else:
+            log_decision({**base, "decision": "exclude", "criterion": "group quota",
+                          "reason": f"Was {r['doc_id']} in {r['search_group']}; not among the first "
+                                    f"{PER_GROUP} bilingual articles in seed order."})
+            (ROOT / r["file"]).unlink(missing_ok=True)
+            print(f"dropped {r['doc_id']}  ({r['search_group']})")
+    write_manifest(out)
+
+
 def select() -> None:
     from atlas.screen import screen  # needs OPENAI_API_KEY
 
@@ -249,7 +291,8 @@ def select() -> None:
         first_decision.setdefault(r["source_url"], r)
     manifest = [r for r in read_manifest() if r["corpus"] == CORPUS]
     selected_urls = {r["source_url"] for r in manifest}
-    next_id = len(manifest) + 1
+    exclusive = exclusive_urls()
+    next_id = max((int(r["doc_id"].split("-")[1]) for r in manifest), default=0) + 1
 
     for slug, _ in GROUPS:
         inv = json.loads((INVENTORY_DIR / CORPUS / f"{slug}.json").read_text())
@@ -260,16 +303,18 @@ def select() -> None:
             url = rec["source_url"]
             if url in selected_urls:
                 continue  # already selected in an earlier search group
+            if slug != EXCLUSIVE_GROUP and url in exclusive:
+                continue  # bilingual/English learner articles belong only to that group
             if (slug, url) in logged:
                 continue  # already decided in this group on a previous run
             base = {"corpus": CORPUS, "stratum": slug, "rank": rank, "source_url": url,
                     "title": rec["title"]}
-            if url in first_decision:
+            reused = first_decision.get(url)
+            if reused and reused["decision"] == "exclude":
                 # Screened in an earlier search group: reuse that decision.
-                p = first_decision[url]
-                log_decision({**base, "decision": "exclude", "criterion": p["criterion"],
-                              "reason": f"Reused decision from {p['stratum']}: {p['reason']}",
-                              "model": p["model"]})
+                log_decision({**base, "decision": "exclude", "criterion": reused["criterion"],
+                              "reason": f"Reused decision from {reused['stratum']}: {reused['reason']}",
+                              "model": reused["model"]})
                 continue
             print(f"{slug:24s} #{rank:<4d} {rec['title'][:60]}", flush=True)
             fetched = fetch_fulltext(rec)
@@ -282,7 +327,12 @@ def select() -> None:
                 continue
             text, content = fetched
             snippet = (rec["abstract"] + "\n\n" + text) if rec["abstract"] else text
-            result = screen(CORPUS, rec["title"], snippet)
+            if reused:  # included under a retired search group: reuse, don't rescreen
+                result = {"eligible": True, "criterion": reused["criterion"],
+                          "reason": f"Reused decision from {reused['stratum']}: {reused['reason']}",
+                          "model": reused["model"]}
+            else:
+                result = screen(CORPUS, rec["title"], snippet)
             decision = "include" if result["eligible"] else "exclude"
             row = {**base, "decision": decision, "criterion": result["criterion"],
                    "reason": result["reason"], "model": result["model"]}
@@ -316,5 +366,7 @@ if __name__ == "__main__":
         build_inventory(sys.argv[2:] or None)  # optionally: inventory <group> ...
     elif cmd == "select":
         select()
+    elif cmd == "reassign":
+        reassign()
     else:
         sys.exit(__doc__)

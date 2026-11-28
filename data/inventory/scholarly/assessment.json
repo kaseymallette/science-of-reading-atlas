@@ -1,0 +1,468 @@
+{
+ "corpus": "scholarly",
+ "search_group": "assessment",
+ "search_term": "(\"reading assessment\" OR \"reading screening\" OR \"progress monitoring\")",
+ "query": "(\"reading assessment\" OR \"reading screening\" OR \"progress monitoring\") AND (kindergarten OR \"first grade\" OR \"second grade\" OR \"third grade\" OR \"early elementary\")",
+ "filters": "type:article,language:en,from_publication_date:2000-01-01,is_oa:true,primary_location.source.type:journal,authorships.institutions.country_code:us",
+ "search_date": "2026-11-28T07:35:30+00:00",
+ "count": 49,
+ "records": [
+  {
+   "source_url": "https://doi.org/10.3102/0013189x221091535",
+   "openalex_id": "https://openalex.org/W3175612226",
+   "title": "Racial and Socioeconomic Disparities in the Relationship Between Children’s Early Literacy Skills and Third-Grade Outcomes: Lessons From a Kindergarten Readiness Assessment",
+   "date": "2022-04-28",
+   "abstract": "Federal accountability policy mandates that states administer standardized tests beginning in third grade. In turn, third-grade test scores are often viewed as a key indicator in policy and practice. Yet literacy struggles begin well before third grade, as do racial and socioeconomic disparities in children’s literacy skills. Kindergarten readiness assessments provide a unique opportunity to better understand the emergence of literacy disparities. We use unique kindergarten literacy data from nearly every school division in Virginia to document the relationship between children’s early literacy skills and their later reading proficiency. When comparing children with similar literacy skills at kindergarten entry, we find significant racial and socioeconomic differences in the likelihood that a child will be proficient on their third-grade reading assessment.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.20429/ger.2008.060101",
+   "openalex_id": "https://openalex.org/W1447346556",
+   "title": "Using Poetry to Improve Fluency and Comprehension in Third-Grade Students",
+   "date": "2008-10-01",
+   "abstract": "This study examined the effects of repeated choral reading of poetry on fluency and comprehension of third-grade students (N = 76) in the southeastern United States. Student attitudes toward poetry were also measured. Students served in regular, remedial, and special education were taught reading using the school’s basal series for four weeks. Choral repeated reading of poetry was then added to the curriculum. The DIBELS ORF test, STAR reading assessment, and an attitude survey were used to assess student performance. Statistically significant gains were made during the poetry intervention in fluency (M = 18.78, p < .01) and comprehension (M = 0.33, p < .05). Slight improvements in students’ attitudes toward poetry were also observed.",
+   "pdf_urls": [
+    "https://digitalcommons.georgiasouthern.edu/cgi/viewcontent.cgi?article=1046&context=gerjournal"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.7334/psicothema2014.93",
+   "openalex_id": "https://openalex.org/W2123516669",
+   "title": "Internal structure and standardized scores of the Spanish adaptation of the EGRA (Early Grade Reading Assessment) for early reading assessment",
+   "date": "2014-11-01",
+   "abstract": "BACKGROUND: The EGRA (Early Grade Reading Assessment) is an assessment tool containing the main predictors of reading learning disabilities based on the National Reading Panel (NRP) (National Institute of Child Health and Human Development, 2000). This study has two main objectives: First, to analyze the internal structure of the EGRA, and second, to examine the validity and normative data for first and second grade primary school students in a Spanish-Speaking population. METHOD: This study had a sample of 400 children (196 female and 204 male) attending early grades of Primary School, between 6 and 8 years of age. RESULTS: Our findings indicate that the EGRA has acceptable psychometric properties and an internal structure that is based on the two main factors of \"decoding and comprehension\" and \"oral comprehension\". CONCLUSIONS: We believe that the normative data collected from this study may be useful for the early detection of 'at risk' Spanish children having reading disabilities, as well as for planning of early reading education.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1111/cdev.13175",
+   "openalex_id": "https://openalex.org/W2898493427",
+   "title": "Prevention: Necessary But Insufficient? A 2-Year Follow-Up of an Effective First-Grade Mathematics Intervention",
+   "date": "2020-03-01",
+   "abstract": "We present first-grade, second-grade, and third-grade impacts for a first-grade intervention targeting the conceptual and procedural bases that support arithmetic. At-risk students (average age at pretest = 6.5) were randomly assigned to three conditions: a control group (n = 224) and two variants of the intervention (same conceptual instruction but different forms of practice: speeded [n = 211] vs. nonspeeded [n = 204]). Impacts on all first-grade content outcomes were significant and positive, but no follow-up impacts were significant. Many intervention children achieved average mathematics achievement at the end of third grade, and prior math and reading assessment performance predicted which students will require sustained intervention. Finally, projecting impacts 2 years later based on nonexperimental estimates of effects of first-grade math skills overestimates long-term intervention effects.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1177/001440291207800204",
+   "openalex_id": "https://openalex.org/W2157315066",
+   "title": "Using Word Identification Fluency to Monitor First-Grade Reading Development",
+   "date": "2012-01-01",
+   "abstract": "This study assessed the effects of sampling breadth on technical features of word identification fluency (WIF), a tool for screening and monitoring the reading development of first graders. From a potential pool of 704 first-grade students, the authors measured both a representative sample (n = 284) and 2 other subgroups: those with low reading achievement (n = 202) and those with high/average achievement (n = 213). Data were collected weekly on broadly and narrowly sampled WIF lists for 15 weeks and on criterion measures in the fall and spring. Broad lists were developed by sampling words from 500 high-frequency words, whereas narrow lists were created by sampling from the 133 words from Dolch preprimer, primer, and first-grade word lists. Overall, predictive validity for performance level, predictive validity for growth, and commonality analysis showed narrow sampling was better for screening the representative group and the high/average subgroup. Broad sampling was superior for screening the low-achieving subgroup and for progress monitoring across groups.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s11145-007-9079-5",
+   "openalex_id": "https://openalex.org/W2092898877",
+   "title": "Contextual effects on predicting risk for reading difficulties in first and second grade",
+   "date": "2007-06-30",
+   "abstract": "This study utilized early reading assessment data from a randomized trial of 210 urban and rural schools in Texas to examine contextual effects on risk prediction in first and second grade. The primary objective was to examine the roles of (a) individual differences, (b) the grade 1 classroom, and (c) the pairing of first and second grade teachers in determining grade 2 outcomes in word reading and fluency. A second objective was to investigate whether the administration format of the assessment (paper, paper plus desktop, handheld plus desktop) or the level of teacher support (web mentoring, no mentoring) moderated the prediction. These moderator variables proved not to be significant. Subsequent analyses found that a combination of student pretest and mean of pretest classroom was a better predictor than student pretest alone. Additionally, the effect of student scores varied by teacher-pair. On average, intraclass correlations (ICCs) ranged from 6% to 17%. Differences in ICCs at the classroom level were much greater than at the school level, and differences in urban schools were twice that of rural schools.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11145-007-9079-5.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1080/07380569.2015.1100652",
+   "openalex_id": "https://openalex.org/W2178454905",
+   "title": "Exploration of a Blended Learning Approach to Reading Instruction for Low SES Students in Early Elementary Grades",
+   "date": "2015-10-02",
+   "abstract": "This study investigated the potential benefits of a blended learning approach on the reading skills of low socioeconomic status students in Grades 1 and 2. Treatment students received English language arts instruction that was both teacher-led and technology-based. Comparisons were made with control students who received the same English language arts instruction without the blended learning component. Results showed significantly greater pretest/posttest gains on a standardized reading assessment for the treatment students compared to the control students. The greatest discrepancy occurred in reading comprehension. A sub-analysis of low-performing English language learner students in the treatment group revealed the largest reading gains. At posttest, these students performed at the level of non-English language learner students in the control group. Results indicated a blended learning approach can be effective in enhancing the reading skills of low socioeconomic students.",
+   "pdf_urls": [
+    "https://www.tandfonline.com/doi/pdf/10.1080/07380569.2015.1100652?needAccess=true"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1080/19345747.2010.530127",
+   "openalex_id": "https://openalex.org/W1988088553",
+   "title": "An Experimental Study of Scheduling and Duration of “Tier 2” First-Grade Reading Intervention",
+   "date": "2011-07-01",
+   "abstract": "This study compared the effects on reading outcomes of delivering supplemental, small-group intervention to first-grade students at risk for reading difficulties randomly assigned to one of three different treatment schedules: extended (4 sessions per week, 16 weeks; n = 66), concentrated (4 sessions per week, 8 weeks; n = 64), or distributed (2 sessions per week, 16 weeks; n = 62) schedules. All at-risk readers, identified through screening followed by 8 weeks of oral reading fluency (ORF) progress monitoring, received the same Tier 2 reading intervention in groups of 2 to 4 beginning in January of Grade 1. Group means were higher in word reading and ORF at the final time point relative to pretest; however, the groups did not differ significantly on any reading outcome or on rates of adequate intervention response. Of potential covariates, site, age, free lunch status, program coverage rate, and tutor were significantly related to student outcomes; however, the addition of these variables in multivariate models did not substantially change results. Rates of adequate intervention response were lower than have been reported for some first-grade interventions of longer duration.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1177/0014402914532234",
+   "openalex_id": "https://openalex.org/W2036892708",
+   "title": "To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First-Grade Response to Intervention in Reading",
+   "date": "2014-09-16",
+   "abstract": "This randomized controlled experiment compared the efficacy of two Response to Intervention (RTI) models - Typical RTI and Dynamic RTI - and included 34 first-grade classrooms (n = 522 students) across 10 socio-economically and culturally diverse schools. Typical RTI was designed to follow the two-stage RTI decision rules that wait to assess response to Tier 1 in many districts, whereas Dynamic RTI provided Tier 2 or Tier 3 interventions immediately according to students' initial screening results. Interventions were identical across conditions except for when intervention began. Reading assessments included letter-sound, word, and passage reading, and teacher-reported severity of reading difficulties. An intent-to-treat analysis using multi-level modeling indicated an overall effect favoring the Dynamic RTI condition (d = .36); growth curve analyses demonstrated that students in Dynamic RTI showed an immediate score advantage, and effects accumulated across the year. Analyses of standard score outcomes confirmed that students in the Dynamic condition who received Tier 2 and Tier 3 ended the study with significantly higher reading performance than students in the Typical condition. Implications for RTI implementation practice and for future research are discussed.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1037/a0018448",
+   "openalex_id": "https://openalex.org/W2071402244",
+   "title": "Selecting at-risk first-grade readers for early intervention: Eliminating false positives and exploring the promise of a two-stage gated screening process.",
+   "date": "2010-05-01",
+   "abstract": "The purposes of this study were (a) to identify measures that when added to a base 1(st)-grade screening battery help eliminate false positives and (b) to investigate gains in efficiency associated with a 2-stage gated screening procedure. We tested 355 children in the fall of 1(st) grade, and assessed for reading difficulty at the end of 2(nd) grade. The base screening model, included measures of phonemic awareness, rapid naming skill, oral vocabulary, and initial word identification fluency (WIF). Short-term WIF progress monitoring (intercept and slope), dynamic assessment, running records, and oral reading fluency were each considered as an additional screening measure in contrasting models. Results indicated that the addition of WIF progress monitoring and dynamic assessment, but not running records or oral reading fluency, significantly decreased false positives. The 2-stage gated screening process using phonemic decoding efficiency in the first stage significantly reduced the number of children requiring the full screening battery.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.5926/jjep1953.56.4_534",
+   "openalex_id": "https://openalex.org/W3030938837",
+   "title": "Multilayer Instruction Model for First-Grade Students in General Education Classes",
+   "date": "2008-01-01",
+   "abstract": "Response to Intervention/Instruction (RTI) を基にした, 通常の学級における多層指導モデル (Multilayer Instruction Model: MIM〔ミム〕) の開発を行った。MIMを用いて小学1年生7クラス計208名に行った特殊音節の指導の効果が, 学習につまずく危険性のある子どもをはじめ, その他の異なる学力層の子どもにおいてもみられるかを統制群小学1年生31クラス計790名との比較により行った。まず, 参加群, 統制群を教研式標準学力検査CRT-IIの算数の得点でマッチングし, 25, 50, 75パーセンタイルで区切った4つの群に分けた。次に, パーセンタイルで分けた群内で, 教研式全国標準読書力診断検査A形式, MIM-Progress Monitoring (MIM-PM), 特殊音節の聴写課題の得点について, 参加群と統制群との間で比較した。t検定の結果, 4つ全てのパーセンタイルの群で, 読み書きに関する諸検査では, 参加群が高く, 有意差がみられた。参加群の担任教員が行った授業の変容を複数観察者により評価・分析した結果, MIM導入後では, 指導形態の柔軟化や指導内容, 教材の多様化がみられ, クラス内で約90% の子どもが取り組んでいると評定された割合が2倍近くにまで上昇していた。",
+   "pdf_urls": [
+    "https://www.jstage.jst.go.jp/article/jjep1953/56/4/56_534/_pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.3389/feduc.2022.940994",
+   "openalex_id": "https://openalex.org/W4297236089",
+   "title": "Developing progress monitoring measures: Parallel test construction from the item-up",
+   "date": "2022-09-26",
+   "abstract": "Progress monitoring is a process of collecting ongoing samples of student work and tracking performance of individual students over time. Progress monitoring involves administering parallel sets of items to the same student on a regular basis (at least monthly) that are sensitive to changes in the student’s understanding based on instruction. The sets of items administered over time should be parallel in difficulty so that differences in performance can be attributed to differences in the student’s understanding as opposed to variability in item difficulty across sets. In this manuscript, we describe an approach to designing items that controls item-level variability by constraining the item features that may elicit different cognitive processing. This approach adapts the principles of Automated Item Generation (AIG) and includes carefully designing test specifications, isolating specific components of the content that will be assessed, creating item models to serve as templates, duplicating the templates to create parallel item clones, and verifying that the duplicated item clones align with the original item model. An example from an operational progress monitoring system for mathematics in Kindergarten through Grade 6 is used to illustrate the process. We also propose future studies to empirically evaluate the assertion of parallel form difficulty.",
+   "pdf_urls": [
+    "https://www.frontiersin.org/articles/10.3389/feduc.2022.940994/pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1002/rrq.70074",
+   "openalex_id": "https://openalex.org/W4415983542",
+   "title": "Differences in Reading Screening Accuracy by Percentile Cutoff and English Proficiency: Feature Selection and Group‐Wise Prediction Evaluation",
+   "date": "2025-11-06",
+   "abstract": "This exploratory predictive study investigates our capacity to equitably predict the risk of developing reading difficulties based on a battery of tasks tapping into commonly used reading screening constructs. A key question pertains to the extent to which we can make predictions with equal accuracy for native English speakers (EO) and emerging multilinguals (English learners [ELs] with sufficient English proficiency to participate in English screening). This prediction exercise takes place in a linguistically diverse sample, over different prediction intervals (end of the same and subsequent academic year), and across a range of percentile cutoffs (1st–25th) defining reading difficulty. Specifically, using a sample of 1692 kindergarteners and first graders from 24 schools across 13 Californian public school districts, we (a) identified the most important reading screening tasks for a range of percentile cutoffs defining “risk” using random forest feature selection; (b) built a series of logistic regression classifiers; and (c) evaluated these models' performances for ELs and EO students separately. When risk is defined as performance below the tenth percentile or higher, the same tasks generally surface as the most important predictors of later word reading difficulty (letter naming and sounds for kindergarten; word and non‐word reading for first graders), though with different relative importance for EO versus EL students and for the different prediction intervals. Phonological skills (blending, deletion) also show to be more predictive for ELs. Though most models can be optimized to exceed sensitivity and specificity values of 0.80, classification accuracy is higher for EO students, especially for 2‐year predictions. Though models meeting conventionally used minimum accuracy requirements for both the EO and EL groups can be produced, more work is needed to achieve truly linguistically equitable (i.e., equally accurate) screening. We discuss the equity implications and feasibility of universal reading screening using English screening tasks in linguistically diverse populations.",
+   "pdf_urls": [
+    "https://osf.io/kswau/download"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.28987/ijrld.7.1.34",
+   "openalex_id": "https://openalex.org/W7220740053",
+   "title": "Comparing Istation and easyCBM as Progress-Monitoring Tools in a Rural School in New Mexico",
+   "date": "2024-05-08",
+   "abstract": "This study compared students’ performance on Istation, a computer-based progressmonitoring tool, and easyCBM, a paper-pencil progress-monitoring tool. Participants included 106 students in Grades K-6 from a rural school in New Mexico. Teachers in these grade levels administered both assessments three times during the school year. Results suggested that for measuring progress in reading, easyCBM was a preferred tool for students in kindergarten whereas Istation was a preferred tool for students in Grade 3. For students in Grade 5, easyCBM was preferred for measuring math and Istation was preferred for measuring reading. For the other grades, we observed no significant differences in students’ scores on Istation and easyCBM for both reading and math measures. The measure used directly impacts intervention for students in reading and math at all levels, both in general and special education. Implications for research and practice within this context are discussed.",
+   "pdf_urls": [
+    "https://journals.ub.uni-koeln.de/index.php/IJRLD/article/download/2307/2477"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.3390/educsci10120389",
+   "openalex_id": "https://openalex.org/W3111647633",
+   "title": "Features of Known and Unknown Words for First Graders of Different Proficiency Levels in Winter and Spring",
+   "date": "2020-12-18",
+   "abstract": "This study describes the features of words known and unknown by first graders of different proficiency levels in six instances of an oral reading fluency assessment: three in winter and three in spring. A sample of 411 students was placed into four groups (very high, high, middle, and low) based on their median correct words per minute in spring. Each word in the assessment was coded on 11 features: numbers of phonemes, letters, syllables, blends, morphemes, percentages of multisyllabic and of morphologically complex words, concreteness, age of acquisition, decodability, and U function. Words were classified as known if more than 50% of the students within a group were able to correctly read those words. Features of known and unknown words were contrasted for all but the highest group, which made no errors, at each point in time. An analysis of the patterns of known words across groups from winter to spring shows that students followed a similar general progression in the number and type of words recognized. The most prominent feature of unknown words in winter and spring for the middle group of students was the presence of multiple syllables. The lowest-performing group of students continued to be limited by word length and frequency in their recognition of words, but on both features, their proficiency increased from winter to spring. The discussion addresses several critical issues, most notably the relationship of words in oral reading assessments to the word recognition curriculum of many beginning reading programs.",
+   "pdf_urls": [
+    "https://www.mdpi.com/2227-7102/10/12/389/pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1044/2020_lshss-20-00041",
+   "openalex_id": "https://openalex.org/W3091434402",
+   "title": "An Exploration of Early Spelling in Kindergarten Children With Hearing Loss",
+   "date": "2020-09-30",
+   "abstract": "Purpose The purpose of this study was to determine if group differences exist in spelling accuracy or spelling errors between kindergarten children with hearing loss and children with normal hearing loss. Method Participants included 23 kindergarten children with hearing loss and 21 children with normal hearing. All children used spoken English as their primary language, and the children with hearing loss used amplification. Participants completed three single-word spelling assessments, a language assessment, and an oral reading assessment. Spelling was scored holistically and with two linguistic-based scoring systems. Results Children with hearing loss did not differ significantly from children with normal hearing in spelling accuracy or linguistic-based spelling error analyses. Conclusions The current study provides evidence that children with hearing loss in kindergarten do not differ significantly in their spelling errors compared to children with normal hearing, aside from a lower proportion of mental graphemic representation errors. With these data, in combination with previous research conducted, speech-language pathologists can further individualize treatment to focus on these specific error patterns. Additionally, this focus of treatment can help better prepare children with hearing loss for spelling and writing tasks in later grades. Future research should be conducted to determine when in elementary school the differences in spelling errors are initially seen.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.62798/upno2495",
+   "openalex_id": "https://openalex.org/W4413817931",
+   "title": "Impact of Kindergarten Instructional Assistants on Student Reading Achievement",
+   "date": "2025-08-29",
+   "abstract": "A Florida school district provided kindergarten instructional assistants (KIAs) after the COVID-19 pandemic. In this paper, we seek to understand the effects of KIAs during the pandemic and recovery period on students’ reading achievement. Due to the lack of a comparison group, we used propensity score matching to create a comparison group of students from charter schools within the district that did not have KIAs. Regression analyses revealed a slight but significant advantage for students without KIAs in the charter schools on the state reading assessment. The paper explores possible explanations for this outcome and then focuses on evidence-based practices for utilizing KIAs and other paraprofessionals to best support students and teachers. Suggestions include role clarification, targeted professional learning, coaching, and fidelity checks.",
+   "pdf_urls": [
+    "https://journals.flvc.org/fjer/article/download/138294/145090"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1080/07380577.2026.2637667",
+   "openalex_id": "https://openalex.org/W7134041992",
+   "title": "Screener of Handwriting Proficiency: Student Performance and Expectations from Kindergarten Through Fifth Grade",
+   "date": "2026-03-05",
+   "abstract": "Although handwriting skills are important for child development, there are limited screening tools available to measure print and cursive skills for performance or progress monitoring. The Screener of Handwriting Proficiency (SHP) is a quick non-standardized assessment designed to screen handwriting skills. A retrospective normative research design was used to begin establishing benchmarks using data of students who have completed the assessment compared to peers. The scores from kindergarten through fifth students collected up to three periods during the school year were compared to the assessment developer's expectations. All but one print criterion score increased in median score over the year for kindergarten through second grade with the most growth in kindergarten. Students progressed in all areas of cursive writing within the year except for fifth grade word skills with the most growth during third grade. The progression of handwriting expectations across grades and comparison to assessment developer's expectations are discussed to show gaps and alignments in addition to suggested updates for the assessment.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1177/0022219413498115",
+   "openalex_id": "https://openalex.org/W2172282277",
+   "title": "Early Identification of Reading Disabilities Within an RTI Framework",
+   "date": "2013-08-14",
+   "abstract": "Early and accurate identification of children at risk for reading disabilities (RD) is critical for the prevention of RD within a response to intervention framework. In this study, we investigated the use of universal screening and progress monitoring for the early identification of RD in kindergarten children. A total of 366 children were administered a battery of screening measures at the beginning of kindergarten and progress-monitoring probes across the school year. A subset of children who showed initial risk for RD also received a 26-week Tier 2 intervention. Participants' achievement in word reading accuracy and/or fluency was assessed at the end of first grade. Results indicated that a screening battery containing measures of letter naming fluency, phonological awareness, rapid naming, or nonword repetition accurately identified good and poor readers at the end of first grade. Findings also showed that children's response to supplemental and/or classroom instruction measured in terms of growth in letter naming fluency added significantly to the prediction of reading outcomes.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1111/jcal.12429",
+   "openalex_id": "https://openalex.org/W3007437792",
+   "title": "Measuring the impact of a blended learning model on early literacy growth",
+   "date": "2020-02-26",
+   "abstract": "In the context of trying to improve reading proficiency in elementary school students, this study investigated the use of digital technology as part of a blended learning program, Core5, in kindergarten and first grade classes. A quasi‐experimental design compared 283 treatment students instructed in schools using Core5 with 237 control students in schools using traditional instruction in an urban school district. At the beginning of the school year, all students were pretested with Dynamic Indicators of Basic Early Literacy Skills (DIBELS), a commonly used reading assessment. During the school year, the treatment schools implemented Core5, which includes the online component and offline teacher‐led lessons. The English Language Arts curriculum was evaluated and found to be similar across treatment and control schools. At the end of the school year, all students were post‐tested with DIBELS. Results from propensity score analyses showed that treatment students outperformed control students and that the discrepancy between treatment and control groups on post‐test scores was more pronounced when students had lower pretest scores. These outcomes point to the value of using Core5 for reading instruction in early elementary grades.",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcal.12429"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1080/00220671.2017.1302914",
+   "openalex_id": "https://openalex.org/W2606426992",
+   "title": "Elementary school–wide implementation of a blended learning program for reading intervention",
+   "date": "2017-04-19",
+   "abstract": "The authors examined the implementation of a blended learning program for literacy instruction across kindergarten through Grade 5 in a Title I urban elementary school, including a population of students (18%) who are English learners. Student progress in the online component of the blended learning program was a significant predictor of growth in reading performance on a standardized reading assessment (Group Reading Assessment and Diagnostic Evaluation, Pearson Assessment, Boulder, CO) when controlling for student grade level, initial student skill level, and English learner status; however, students in kindergarten through Grade 2 showed more substantial gains than students in later grades. These results suggest there is a benefit of a blended learning approach to literacy instruction for a diverse cross-section of students, particularly when beginning instruction in the early grades.",
+   "pdf_urls": [
+    "https://www.tandfonline.com/doi/pdf/10.1080/00220671.2017.1302914?needAccess=true"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1080/10824669.2023.2179056",
+   "openalex_id": "https://openalex.org/W4321374813",
+   "title": "The Impact of a High-Dosage Tutoring Program on Reading Achievement of Beginning Readers: A Multi-Level Analysis",
+   "date": "2023-02-20",
+   "abstract": "The purpose of this randomized control trial (RCT) was to examine the impact of one-to-one high-dosage tutoring on reading achievement of kindergarten and first grade students, many at risk of reading failure. This nearly two-year study collected reading assessment data from 185 students, from across 13 classrooms, randomly assigned to either the one-to-one high-dosage tutoring group or the teacher-instruction-only group. Treatment students received tutoring support 2-3 times per week across the school year from specially trained tutors using a digital literacy platform. Tutoring focused on sequenced skills beginning with letter identification and sounds and moved to reading stories. The results of the Hierarchical Linear Modeling (HLM) analysis, from both Chapter One assessments as well as the nationally recognized assessments, indicate that Chapter One’s high impact tutoring program is highly effective in helping at-risk kindergarten and first grade students achieve reading proficiency. Tutored students outperformed non-tutored students on multiple measures of reading achievement.",
+   "pdf_urls": [
+    "https://www.tandfonline.com/doi/pdf/10.1080/10824669.2023.2179056?needAccess=true&role=button"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.26855/er.2022.04.003",
+   "openalex_id": "https://openalex.org/W4225143892",
+   "title": "Effects of Curriculum, Socioeconomic Status and Gender on L2 English Reading Acquisition for Students in Grade 1",
+   "date": "2022-04-28",
+   "abstract": "This longitudinal study was targeted at (a) measuring L2 English reading acquisi-tion across the school year using progress-monitoring tools and; (b) describing the effects of independent variables on the reading growth trajectory for students across first grade. Participants included 368 students in Grade 1 (ages 6-7 years), representing low-cost, middle-cost and high-cost schools in Bangalore, India. We utilized a mixed-effects hierarchical growth model to observe growth in their reading abilities. The results suggested that curriculum had the most significant and positive effect on skills acquisition, irrespective of gender or socio-economic status. These results will shed light on the linguistic context of learning English as a second language; reading assessment and intervention practices in the Indian context; and the implications on students from low-cost schools who do not have access to adequate reading assessment and instruction.",
+   "pdf_urls": [
+    "https://www.hillpublisher.com/ArticleDetails.aspx?type=PDF&cid=940"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.2307/20528819",
+   "openalex_id": "https://openalex.org/W1885273217",
+   "title": "Intensive Intervention for Students with Mathematics Disabilities: Seven Principles of Effective Practice",
+   "date": "2008-05-01",
+   "abstract": "The focus of this article is intervention for third - grade students with serious mathematics deficits at third grade. In third grade, such deficits are clearly established, and identification of mathematics disabilities typically begins. We provide background information on two aspects of mathematical cognition that present major challenges for students in the primary grades: number combinations and story problems. We then focus on seven principles of effective intervention. First, we describe a validated, intensive remedial intervention for number combinations and another for story problems. Then, we use these interventions to illustrate the first six principles for designing intensive tutoring protocols for students with mathematics disabilities. Next, using the same validated interventions, we report the percentage of students whose learning outcomes were inadequate despite the overall efficacy of the interventions and explain how ongoing progress monitoring represents a seventh, and perhaps the most essential, principle of intensive intervention. We conclude by identifying issues and directions for future research in the primary and later grades.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1080/10409289.2020.1829292",
+   "openalex_id": "https://openalex.org/W3113256149",
+   "title": "Poverty, Parent Involvement, and Children’s Reading Skills: Testing the Compensatory Effect of the Amount of Classroom Reading Instruction",
+   "date": "2020-10-15",
+   "abstract": "Research Findings: Parent involvement is a critical way for children to learn about the importance of education and develop reading skills. Unfortunately, not all low-income parents are able to be involved in their children’s education, which can have negative implications for children’s reading development. The present study tested if the strength of the relation between low-income parents’ involvement and children’s reading skills in first grade varied by the amount of classroom reading instruction that children received at school. This study used data from the Early Childhood Longitudinal Study – Kindergarten: 2010–2011 (ECLS-K: 2011) to examine the relations between low-income parent involvement in education, amount of classroom reading instruction, and first-grade children’s reading skills. Parent involvement was significantly more impactful for children who received less than 2 hours of classroom reading instruction. Additionally, children from poor households scored lower, on average, on reading assessments than children from near-poor households. Practice or Policy: Parent involvement has a positive impact on children’s reading skills, but that impact can be contingent on what occurs within the classroom. This study underscores the need to consider both home and school influences on children’s reading skills. Implications for educational practice and policy are discussed.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1162/edfp.2008.3.3.316",
+   "openalex_id": "https://openalex.org/W2114959928",
+   "title": "Unscheduled School Closings and Student Performance",
+   "date": "2008-07-01",
+   "abstract": "Do students perform better on statewide assessments in years in which they have more school days to prepare? We explore this question using data on math and reading assessments taken by students in the third, fifth, and eighth grades since 1994 in Maryland. Our identification strategy is rooted in the fact that tests are administered on the same day(s) statewide in late winter or early spring, so any unscheduled closings due to snow reduce instruction time and are not made up until after the exams are over. We estimate that in academic years with an average number of unscheduled closures (five), the number of third graders performing satisfactorily on state reading and math assessments within a school is nearly 3 percent lower than in years with no school closings. The impacts of closure are smaller for students in fifth and eighth grades. Combining our estimates with actual patterns of unscheduled closings in the last three years, we find that more than half of schools failing to make adequate yearly progress (AYP) in third-grade math or reading, required under No Child Left Behind, would have met AYP if schools had been open on all scheduled days.",
+   "pdf_urls": [
+    "https://docs.iza.org/dp2923.pdf",
+    "http://www.mitpressjournals.org/doi/pdf/10.1162/edfp.2008.3.3.316"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1167/5.8.809",
+   "openalex_id": "https://openalex.org/W2038231878",
+   "title": "Preventing dyslexia? Early enhanced hand-eye coordination activities reduces reading difficulties",
+   "date": "2005-09-01",
+   "abstract": "Persons with developmental dyslexia were shown to have wider visual perceptual strategy (recognition of letters) than ordinary readers (e.g. Geiger et al. 1992, Lorusso et al. 2004). Dyslexic children and adults who practiced a regimen comprising hand-eye coordination activities and reading with a mask, improved reading dramatically while their perceptual strategy narrowed (Geiger et al. 1994, Geiger et al. VSS 2001). Given that this practice alleviates dyslexia, we asked: would small-scale hand-eye coordination activities, given to all the children at early stages of learning to read, reduce the number of those with severe reading difficulties? Would it impart to them the right perceptual strategy for reading? We conducted a study in a Boston public school during the last three years with 188 students from K-2, first and second grades. Students in each grade level were randomly assigned to two groups: experimental and control. The experimental groups started every school day with 40 minutes of hand-eye coordination activities in the form of arts and craft. At the same time the control groups performed general school activities. The reading assessments were made with the Developmental Reading Assessment (DRA) test that the teachers administered three times each year. At the end of the second grade the students were also measured for their strategy of visual perception. For the K-2 the DRA is not sensitive enough to indicate differences. In three consecutive years, the experimental groups of the first grade had significantly fewer students at risk for reading compared with the control groups (19% to 29%; p < 0.04). In the second grades the differences were larger. These results suggest that early practice of hand-eye coordination activities reduces the risk for reading difficulties. The results also support the notion that neural tuning can be narrowed by practice (Geiger et al. VSS, 2004) thus providing the students with an effective perceptual strategy for reading",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://openalex.org/W808527747",
+   "openalex_id": "https://openalex.org/W808527747",
+   "title": "The effects of repeated reading and goal setting on student reading fluency",
+   "date": "2006-01-01",
+   "abstract": "This study investigated the effect of repeated reading and goal setting on students' oral reading fluency (ORF). Third grade students (n=24) were randomly assigned to one of three groups: repeated reading and goal setting, repeated reading, and no-treatment control group. Treatment groups met for six weeks, four times per week for 20 minutes. A paired repeated reading procedure was used and weekly progress monitoring occurred using third grade DIBELS ORF progress monitoring probes. Repeated reading and goal setting group set weekly goals, graphed fluency data, and received feedback. All groups made gains in reading fluency. Although no significant effects were found for the repeated reading and goal setting condition, overall this group made greater fluency gains.",
+   "pdf_urls": [
+    "https://thekeep.eiu.edu/cgi/viewcontent.cgi?article=1879&context=theses"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.3390/children9030414",
+   "openalex_id": "https://openalex.org/W4221125990",
+   "title": "Pre-Birth Household Challenges Predict Future Child’s School Readiness and Academic Achievement",
+   "date": "2022-03-15",
+   "abstract": "Early developmental success and school readiness strongly influence future skill development, occupational opportunities, and health. Therefore, it is critical to identify and address early determinants of school readiness for supporting children's overall well-being and success. In this retrospective cohort study, we examined the effects of pre-birth household challenges, such as homelessness or experiences of intimate partner violence, on children's early school readiness. We linked data from the Alaska 2009-2011 Pregnancy Risk Assessment Monitoring System (PRAMS) to administrative and education records through 2019. Education records included kindergarten developmental scores, third grade reading assessments, and attendance records. Generalized linear models with Quasi-Poisson distributions for each outcome of interest examined the predictive value of pre-birth household challenges on the risks of not meeting school readiness expectations. We found that experiencing higher numbers of pre-birth household challenges was related to higher risk of the child not meeting developmental and reading proficiency and having chronic absenteeism. These results suggest that it is imperative support systems for pregnant persons and their families be introduced as soon as possible in pre-natal care routines to address current pre-birth household stressors and prevent future challenges. Such early prevention efforts are needed to ensure the best possible developmental start for children.",
+   "pdf_urls": [
+    "https://www.mdpi.com/2227-9067/9/3/414/pdf?version=1647319652"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1002/trtr.2282",
+   "openalex_id": "https://openalex.org/W4391614046",
+   "title": "Students as Partners: Using an Equity‐Oriented Critical Assessment Practices (CAPS) Approach in Reading to Empower Students and Inform Instruction",
+   "date": "2024-02-07",
+   "abstract": "This article offers a framework for more equitable classroom reading assessment known as a Critical Assessment Practices (CAPS) approach. CAPS includes a set of four principles that teachers can use to partner with, and to empower, students to support more equitable and informative classroom‐based reading assessment. Teachers can apply the CAPS approach to examine and adjust existing classroom reading assessment to make it more equitable and productive for students. The authors first describe a CAPS approach, then outline five stages teachers can use as they partner with students throughout assessment. Finally, the authors offer an example of how one first grade teacher applied a CAPS approach to adjust her existing assessment.",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/trtr.2282"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1016/j.jsp.2007.06.003",
+   "openalex_id": "https://openalex.org/W2082432009",
+   "title": "Form effects on the estimation of students' oral reading fluency using DIBELS",
+   "date": "2007-07-26",
+   "abstract": "",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.3758/s13428-024-02578-y",
+   "openalex_id": "https://openalex.org/W4406362085",
+   "title": "ROAR-CAT: Rapid Online Assessment of Reading ability with Computerized Adaptive Testing",
+   "date": "2025-01-14",
+   "abstract": "The Rapid Online Assessment of Reading (ROAR) is a web-based lexical decision task that measures single-word reading abilities in children and adults without a proctor. Here we study whether item response theory (IRT) and computerized adaptive testing (CAT) can be used to create a more efficient online measure of word recognition. To construct an item bank, we first analyzed data taken from four groups of students (N = 1960) who differed in age, socioeconomic status, and language-based learning disabilities. The majority of item parameters were highly consistent across groups (r = .78-.94), and six items that functioned differently across groups were removed. Next, we implemented a JavaScript CAT algorithm and conducted a validation experiment with 485 students in grades 1-8 who were randomly assigned to complete trials of all items in the item bank in either (a) a random order or (b) a CAT order. We found that, to achieve reliability of 0.9, CAT improved test efficiency by 40%: 75 CAT items produced the same standard error of measurement as 125 items in a random order. Subsequent validation in 32 public school classrooms showed that an approximately 3-min ROAR-CAT can achieve high correlations (r = .89 for first grade, r = .73 for second grade) with alternative 5-15-min individually proctored oral reading assessments. Our findings suggest that ROAR-CAT is a promising tool for efficiently and accurately measuring single-word reading ability. Furthermore, our development process serves as a model for creating adaptive online assessments that bridge research and practice.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.3758/s13428-024-02578-y.pdf",
+    "https://osf.io/7tpx2/download",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11732908/pdf/13428_2024_Article_2578.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.25148/lpr.009639",
+   "openalex_id": "https://openalex.org/W3196632062",
+   "title": "Writing for Comprehension: How does Writing Influence Informational Reading Comprehension in the Elementary Classroom?",
+   "date": "2021-08-24",
+   "abstract": "This quantitative study was conducted through a school and university partnership. Data from benchmark reading assessments and writing rubrics were gathered over five weeks in a third-grade classroom in the rural mountains of the southeastern United States. Results indicate student growth in reading comprehension and writing. Findings confirm the positive correlation between reading and writing, which suggests integrating explicit reading and writing instruction supports students’ reading comprehension. Based on these findings, we suggest ways teachers can improve reading comprehension skills, blend reading and writing instruction, and pique student interest through an informational writing unit.",
+   "pdf_urls": [
+    "https://digitalcommons.fiu.edu/cgi/viewcontent.cgi?article=1016&context=lpr"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1111/cdev.12901",
+   "openalex_id": "https://openalex.org/W2740761599",
+   "title": "Scaling and Sustaining Effective Early Childhood Programs Through School–Family–University Collaboration",
+   "date": "2017-09-01",
+   "abstract": "We describe the development, implementation, and evaluation of a comprehensive preschool to third grade prevention program for the goals of sustaining services at a large scale. The Midwest Child-Parent Center (CPC) Expansion is a multilevel collaborative school reform model designed to improve school achievement and parental involvement from ages 3 to 9. By increasing the dosage, coordination, and comprehensiveness of services, the program is expected to enhance the transition to school and promote more enduring effects on well-being in multiple domains. We review and evaluate evidence from two longitudinal studies (Midwest CPC, 2012 to present; Chicago Longitudinal Study, 1983 to present) and four implementation examples of how the guiding principles of shared ownership, committed resources, and progress monitoring for improvement can promote effectiveness. The implementation system of partners and further expansion using \"Pay for Success\" financing shows the feasibility of scaling the program while continuing to improve effectiveness.",
+   "pdf_urls": [
+    "https://srcd.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cdev.12901"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1002/trtr.70032",
+   "openalex_id": "https://openalex.org/W4417220083",
+   "title": "Universal Screeners for Dyslexia: Where is the Spelling?",
+   "date": "2025-12-10",
+   "abstract": "Given the integral role spelling plays in literacy development, it would be expected that universal dyslexia screeners include a spelling component. This analysis aimed to determine if spelling is included in commonly used universal dyslexia screeners throughout the United States. We found only 45% (9/20) of the universal dyslexia screeners for kindergarten–Grade 3 include a spelling measure. When spelling measures were included, they were always included in Grade 1 and least likely to be included at the kindergarten level. Results also indicate that phonetically regular words and a correct/incorrect scoring metric are used most frequently. Only one screener included spelling progress monitoring forms. This study provides a synthesis of the status of spelling measures in literacy screeners widely used in the U.S. Educators, researchers, and policymakers can utilize this comprehensive information to make informed decisions when creating, approving, selecting, administering, and/or interpreting universal dyslexia screeners.",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/trtr.70032"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1016/j.ecresq.2021.04.003",
+   "openalex_id": "https://openalex.org/W3162744230",
+   "title": "Assessing the Efficacy of Tier 2 Mathematics Intervention for Spanish Primary School Students",
+   "date": "2021-01-01",
+   "abstract": "",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.56887/galiteracy.64",
+   "openalex_id": "https://openalex.org/W4312580448",
+   "title": "Reading in Rural Georgia",
+   "date": "2011-10-30",
+   "abstract": "Young children in rural America face challenges in becoming proficient readers by the end of third grade. Assessment measures required by No Child Left Behind indicate that 50 percent of rural schools reported achievement gaps between low income and non-low income children. This paper examined school district productivity ratings and third grade reading Georgia Criterion-Referenced Competency Test (CRCT) scores from three small city school districts and their separate three county districts in the state's rural areas during the 2007-2008 academic year. Results indicated that school district productivity as measured by adjusted return on investment (ROI) scores varied across rural areas of the state; adjusted ROI scores also carried within city and county systems in the rural areas of the state. All six rural districts included low income percentages of students greater than 50 percent. The findings in this paper warrant additional research regarding the topics of school funding, especially in rural areas, the factors of productivity needed for effective school reform and the efficacy of the state's high-stakes reading assessment.",
+   "pdf_urls": [
+    "https://galiteracyjournal.org/index.php/gjl/article/download/64/62"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1002/rrq.181",
+   "openalex_id": "https://openalex.org/W2781826189",
+   "title": "Addressing Inadequacies of the Observation Survey of Early Literacy Achievement",
+   "date": "2017-03-13",
+   "abstract": "The authors used nationally based, random sample data from three different years (2009–2010, 2011–2012, and 2014–2015) for nearly 20,000 first‐grade students (n = 9,760, 3,657, and 3,121, respectively) to examine long‐reported inadequacies of a commonly used early literacy assessment tool, the Observation Survey of Early Literacy Achievement (OSELA), chief among them the skewness and nonequal interval nature of the scores that are obtained on its six individual tasks. Such inadequacies prevented the individual task scores from being used for program evaluation, screening, and progress monitoring. To mitigate these OSELA limitations, the authors employed Rasch analysis to create a scale that can be used to track a student's literacy achievement based on the combination of OSELA task scores. Dimensionality analyses revealed that the OSELA measures one factor, which supported the decision to combine the individual tasks to compute one total score. The equal‐interval total score was normally distributed at the beginning, middle, and end of first grade. Further, the authors conducted a predictive validation study of the total score to identify a range of cut scores that can be used in the fall of first grade to predict reading failure by year end. The authors maintain that the total score provides a more precise and efficient means of screening young students for reading failure and evaluating their progress over time. Implications for using the total score to make screening decisions and measure early reading progress are discussed.",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rrq.181"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s11159-015-9470-4",
+   "openalex_id": "https://openalex.org/W1997769029",
+   "title": "Assessing reading fluency in Kenya: Oral or silent assessment?",
+   "date": "2015-03-07",
+   "abstract": "In recent years, the Education for All movement has focused more intensely on the quality of education, rather than simply provision. Many recent and current education quality interventions focus on literacy, which is the core skill required for further academic success. Despite this focus on the quality of literacy instruction in developing countries, little rigorous research has been conducted on critical issues of assessment. This analysis, which uses data from the Primary Math and Reading Initiative (PRIMR) in Kenya, aims to begin filling this gap by addressing a key assessment issue – should literacy assessments in Kenya be administered orally or silently? The authors compared second-grade students’ scores on oral and silent reading tasks of the Early Grade Reading Assessment (EGRA) in Kiswahili and English, and found no statistically significant differences in either language. They did, however, find oral reading rates to be more strongly related to reading comprehension scores. Oral assessment has another benefit for programme evaluators – it allows for the collection of data on student errors, and therefore the calculation of words read correctly per minute, as opposed to simply words read per minute. The authors therefore recommend that, in Kenya and in similar contexts, student reading fluency be assessed via oral rather than silent assessment.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11159-015-9470-4.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1177/0022219412466703",
+   "openalex_id": "https://openalex.org/W2131160304",
+   "title": "Examining the Predictive Validity of a Dynamic Assessment of Decoding to Forecast Response to Tier 2 Intervention",
+   "date": "2012-12-04",
+   "abstract": "The purpose of this study was to examine the role of a dynamic assessment (DA) of decoding in predicting responsiveness to Tier 2 small-group tutoring in a response-to-intervention model. First grade students (n = 134) who did not show adequate progress in Tier 1 based on 6 weeks of progress monitoring received Tier 2 small-group tutoring in reading for 14 weeks. Student responsiveness to Tier 2 was assessed weekly with word identification fluency (WIF). A series of conditional individual growth curve analyses were completed that modeled the correlates of WIF growth (final level of performance and growth). Its purpose was to examine the predictive validity of DA in the presence of three sets of variables: static decoding measures, Tier 1 responsiveness indicators, and prereading variables (phonemic awareness, rapid letter naming, oral vocabulary, and IQ). DA was a significant predictor of final level and growth, uniquely explaining 3% to 13% of the variance in Tier 2 responsiveness depending on the competing predictors in the model and WIF outcome (final level of performance or growth). Although the additional variances explained uniquely by DA were relatively small, results indicate the potential of DA in identifying Tier 2 nonresponders.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://openalex.org/W2173419260",
+   "openalex_id": "https://openalex.org/W2173419260",
+   "title": "Paving a Path to Best Practices in Washington State: How Changing School Discipline Policies Can Curb Disproportionality and close the Achievement Gap",
+   "date": "2013-01-01",
+   "abstract": "Washington State is one of a handful of states in the nation with a growing achievement gap between students of color and White students. These gaps are apparent when measured by differences in graduation rates and assessment proficiency rates. In 2011, White students in Washington graduated from high school at a rate of roughly 15 percentage points higher than that of African-American, Latino, and Pacific Islander students, and nearly 25 percentage points higher than that of Native American students (Office of the Superintendent of Public Instruction [OSPI], 2012). That same year, low-income third graders in Washington passed the state reading assessment at a rate of 20 percentage points lower than their more affluent peers (OSPI, 2011c). On the seventh grade math assessment, White students in Washington passed the exam at a rate of 25 to 30 percentage points higher than that of their African-American, Latino, Native American, and Pacific Islander peers (OSPI, 2011c). As unacceptable as these statistics are, they are but a few examples. Washington has no shortage of challenges to address in the next several years if we are to make headway and alter the reality for students in our public school system.",
+   "pdf_urls": [
+    "https://cedar.wwu.edu/cgi/viewcontent.cgi?article=1181&context=jec"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1002/pits.70038",
+   "openalex_id": "https://openalex.org/W4412407330",
+   "title": "Instructional Coaching to Support Students With Reading Difficulties: A Review of Implementation Components, Methodology, and Outcomes",
+   "date": "2025-07-14",
+   "abstract": "The present study is the first systematic review of instructional coaching components, methodologies, and outcomes reported in experimental and quasi‐experimental group design studies examining the impact of coaching for school personnel supporting elementary‐grade students with reading difficulties. Published and unpublished investigations (n = 30) from 2000 to 2023, which included 1863 teachers and interventionists and 21,133 kindergarten through 5‐grade students with reading difficulties, were reviewed. All studies were reviewed using a structured review coding system with four dimensions (i.e., sample characteristics, coaching model elements, methodologies used, and outcomes reported; n = 77 variables). Strengths of reviewed coaching studies were the inclusion of multicomponent professional development with implementation training, diversity in student samples, and the use of statistical testing and reporting of effect sizes. Overall, 27 studies (90%) reported positive improvements in student reading performance at post‐intervention. However, details reported for implementer and student characteristics, professional development components, and reading interventions implemented varied. Weaknesses of the literature were a lack of the following: participant inclusion and exclusion criteria, utilization of coaching in the use of reading screening and diagnostic measures to identify student skill‐specific needs, implementation fidelity measurement, and follow‐up data collection. Implications for research and practice are offered.",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pits.70038"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s11145-019-09949-4",
+   "openalex_id": "https://openalex.org/W2945356614",
+   "title": "Can educational technology effectively differentiate instruction for reader profiles?",
+   "date": "2019-05-14",
+   "abstract": "Teachers are responsible for identifying and instructing an increasingly diverse population of student readers. Advances in educational technology may facilitate differentiated instruction. Using data from a large, population-based sample of third-grade students, we investigated what works for whom in technology-based literacy instruction. We classified 594 students into four reader subgroups or profiles based on two scores from a readily-available, commonly-used progress monitoring tool (aimsweb©). Using this simple and accessible method, we identified profiles of readers that resemble the poor decoder, poor comprehender, mixed deficit, and typical reader subgroups found in past studies that used extensive test batteries or advanced statistics. We then employed nonparametric analyses to examine both proximal and distal outcomes across one academic year. First, we compared the relative progress of reader profiles on a technology-based reading program (Lexia® Core5® Reading). Second, we determined whether each reader profile made gains on aimsweb at the end of the year. We found that Core5 effectively differentiated online instruction and contributed to improved aimsweb performance for most reader profiles. The findings from this study help inform educational best practices for efficient identification of and effective intervention for all students.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11145-019-09949-4.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1097/aud.0b013e3181fa41fa",
+   "openalex_id": "https://openalex.org/W1981974461",
+   "title": "Reading, Writing, and Phonological Processing Skills of Adolescents With 10 or More Years of Cochlear Implant Experience",
+   "date": "2010-12-27",
+   "abstract": "In Brief Objectives: This study had three goals: (1) to document the literacy skills of deaf adolescents who received cochlear implants (CIs) as preschoolers; (2) to examine reading growth from elementary grades to high school; (3) to assess the contribution of early literacy levels and phonological processing skills, among other factors, to literacy levels in high school. Design: A battery of reading, spelling, expository writing, and phonological processing assessments were administered to 112 high school (CI-HS) students, ages 15.5 to 18.5 yrs, who had participated in a reading assessment battery in early elementary grades (CI-E), ages 8.0 to 9.9 yrs. The CI-HS students' performance was compared with either a control group of hearing peers (N = 46) or hearing norms provided by the assessment developer. Results: Many of the CI-HS students (47 to 66%) performed within or above the average range for hearing peers on reading tests. When compared with their CI-E performance, good early readers were also good readers in high school. Importantly, the majority of CI-HS students maintained their reading levels over time compared with hearing peers, indicating that the gap in performance was, at the very least, not widening for most students. Written expression and phonological processing tasks posed a great deal of difficulty for the CI-HS students. They were poorer spellers, poorer expository writers, and displayed poorer phonological knowledge than hearing age-mates. Phonological processing skills were a critical predictor of high school literacy skills (reading, spelling, and expository writing), accounting for 39% of variance remaining after controlling for child, family, and implant characteristics. Conclusions: Many children who receive CIs as preschoolers achieve age-appropriate literacy levels as adolescents. However, significant delays in spelling and written expression are evident compared with hearing peers. For children with CIs, the development of phonological processing skills is not just important for early reading skills, such as decoding, but is critical for later literacy success as well. A battery of reading, writing, and phonological processing tests was completed by 112 high school students who received a cochlear implant in preschool. Reading scores were comparable with hearing age-mates for at least half of the sample, but fewer students achieved age-appropriate levels in writing, spelling, and phonological processing. Comparison of high school reading scores with those obtained from the same subjects in elementary grades indicated that they maintained consistent standing in relation to hearing norms. Phonological processing skills were a critical predictor of literacy after child, family, and implant characteristics were controlled.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1002/rrq.70117",
+   "openalex_id": "https://openalex.org/W7154704604",
+   "title": "Promoting Reading Accuracy and Fluency Outcomes With Complex Texts: A Grade 3 Intervention Comparison",
+   "date": "2026-04-01",
+   "abstract": "This study examined whether third‐grade readers identified for intervention could achieve better outcomes with challenging, content‐rich texts supported by explicit multisyllabic word instruction compared to a more traditional intervention. Using a matched‐sample quasi‐experimental design, 110 third‐grade students scoring below the 40th percentile on reading assessments were assigned to either the Read Like Us intervention (n = 55) or an active control condition using Corrective Reading curriculum (n = 55). The Read Like Us condition featured informational texts from 12 coherent topic areas at Grades 4–5 complexity levels, with systematic pre‐teaching of multisyllabic vocabulary using a “peel‐off” strategy. The active control used narrative texts with controlled vocabulary following a traditional scope‐and‐sequence approach. Both interventions lasted 60 instructional sessions. Comprehensive text complexity analyses were conducted using psycholinguistic databases and Coh‐Metrix tools. Reading outcomes were assessed using Acadience Grade 3 measures. Despite encountering texts with substantially higher complexity (effect sizes exceeding d = 1.50 on most measures), Read Like Us students achieved significantly greater reading accuracy gains (g = 0.47, p = 0.04) and were 2.79 times more likely to reach the critical 98% accuracy threshold. Notably, students with the lowest initial accuracy showed the greatest gains in the challenging text condition, reversing the typical Matthew effect pattern. ORF outcomes were equivalent between conditions (g = 0.03, p = 0.90). These findings challenge conventional practices of placing striving readers in simplified texts, demonstrating that appropriately scaffolded complex texts can accelerate rather than hinder foundational skill development while also enriching students' exposure to academic language and disciplinary knowledge.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.58948/2834-8257.1025",
+   "openalex_id": "https://openalex.org/W4387334703",
+   "title": "Avoiding the Summer Slide: Tier One and Two Supports Targeting Early Readers",
+   "date": "2023-10-03",
+   "abstract": "For more than 100 years, the “summer slide,” or the learning losses by students following a long summer break have been well documented. On average, a typical student loses a little more than one month’s worth of skill across each academic area (e.g., language arts and mathematics) throughout the summer months. Research has also demonstrated that the “summer slide” has a particularly harmful impact on reading achievement of students from low-socioeconomic status (SES) backgrounds. The purpose of the present study was to investigate the effectiveness of a tiered system of support for oral reading fluency in early elementary school aged students a summer day camp program to mitigate some of the academic loss that typically occurs. All students attending the summer day camp completed a survey-level assessment (SLA) process using AIMSweb materials to determine their instructional level with reading. Following the assessment, students were placed in tiered groups where they received intervention up to three times a week for 30 minutes and were progressed monitored weekly. Results were mixed across participants; however, nine of the 11 participants made gains by the end of the summer, and four of 11 participants performed above the predicted summer slide for the grade level they had completed in the spring. Limitations and future directions for research are also discussed for furthering supports in this area.",
+   "pdf_urls": [
+    "https://digitalcommons.pace.edu/cgi/viewcontent.cgi?article=1025&context=perspectives"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1177/00222194231157722",
+   "openalex_id": "https://openalex.org/W4327902079",
+   "title": "Sequence Processing in Music Predicts Reading Skills in Young Readers: A Longitudinal Study",
+   "date": "2023-03-20",
+   "abstract": "Musical abilities, both in the pitch and temporal dimension, have been shown to be positively associated with phonological awareness and reading abilities in both children and adults. There is increasing evidence that the relationship between music and language relies primarily on the temporal dimension, including both meter and rhythm. It remains unclear to what extent skill level in these temporal aspects of music may uniquely contribute to the prediction of reading outcomes. A longitudinal design was used to test a group-administered musical sequence transcription task (MSTT). This task was designed to preferentially engage sequence processing skills while controlling for fine-grained pitch discrimination and rhythm in terms of temporal grouping. Forty-five children, native speakers of Portuguese (Mage = 7.4 years), completed the MSTT and a cognitive-linguistic protocol that included visual and auditory working memory tasks, as well as phonological awareness and reading tasks in second grade. Participants then completed reading assessments in third and fifth grades. Longitudinal regression models showed that MSTT and phonological awareness had comparable power to predict reading. The MSTT showed an overall classification accuracy for identifying low-achievement readers in Grades 2, 3, and 5 that was analogous to a comprehensive model including core predictors of reading disability. In addition, MSTT was the variable with the highest loading and the most discriminatory indicator of a phonological factor. These findings carry implications for the role of temporal sequence processing in contributing to the relationship between music and language and the potential use of MSTT as a language-independent, time- and cost-effective tool for the early identification of children at risk of reading disability.",
+   "pdf_urls": [
+    "https://research.gold.ac.uk/id/eprint/33299/7/JLD-08-22-129.R3_Proof_hi.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.7821/naer.2.1.3-11",
+   "openalex_id": "https://openalex.org/W2036188247",
+   "title": "Examining Oral Reading Fluency Trajectories Among English Language Learners and English Speaking Students",
+   "date": "2013-01-01",
+   "abstract": "Students’ oral reading fluency growth from first through fourth grade was used to predict their achievement on the Stanford Achievement Test (9th ed.; SAT-9 Reading) using a latent growth model. Two conditional variables related to student status were used to determine the effects on reading performance - English language learners (ELLs) with low socioeconomic status and low socioeconomic (SES) status alone. Results revealed that both types of student status variables reliably predicted low performance on initial first grade oral reading fluency, which later predicted fourth grade performance on the SAT-9. However, the reading fluency trajectories of the ELLs and monolingual English students were not significantly different. In addition, when both student status variables and letter naming fluency were used to predict initial oral reading fluency, letter naming fluency dominated the prediction equation, suggesting that an initial pre-reading skill, letter naming fluency, better explained fourth grade performance on the SAT-9 than either ELL with low SES or low SES alone. The discussion focuses on how to better enable these readers and how oral reading fluency progress monitoring can be used to assist school personnel in determining which students need additional instructional assistance.",
+   "pdf_urls": [
+    "https://naerjournal.ua.es/article/download/v2n1-1/51"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.55370/hsdialog.v16i4.121",
+   "openalex_id": "https://openalex.org/W2199139575",
+   "title": "Evaluation of the Effects of Read it Once Again across Two Groups of Students",
+   "date": "2013-09-04",
+   "abstract": "The purpose of this study was to evaluate the effectiveness of a preschool early literacy curriculum (Read It Once Again) across two groups of students.Participants were preschool children with disabilities in self-contained classrooms and children at risk for disabilities served in state funded prekindergarten programs.Teachers in the intervention classrooms implemented Read It Once Again instruction in small groups on a daily basis.Teachers in comparison classrooms implemented the ongoing preschool curriculum as a \"business-as-usual\" no-intervention condition.There were no pretest group differences on the Peabody Picture Vocabulary Test and the Preschool Language Scales for both groups of children; however, there were statistically significant effects on picture naming and rhyming progress-monitoring measures for preschoolers with disabilities who received the intervention.These results suggest that Read It Once Again may be effective for improving early literacy skills of preschool children with or at risk for significant early learning problems.Young children who have disabilities or at risk for disabilities are at increased chance for academic and social problems and may lack the prerequisite skills to be successful in kindergarten (Dennis & Horn, 2011;Hay & Fielding-Barnsley, 2009;Massetti & Bracken, 2010;Missall, McConnell, & Cadigan, 2006;Howes et al., 2008;Zill & West, 2001).There is sufficient evidence, however, that if early childhood educators support early language and literacy skills in the preschool years, young children are more likely to succeed in reading achievement in the later elementary-school years.(Mashburn, Justice, Downer, & Pianta (2009);Missall et al., 2006; National Early Literacy Panel, 2009).Strong oral language and emergent",
+   "pdf_urls": [
+    "https://journals.charlotte.edu/dialog/article/download/155/194"
+   ]
+  }
+ ]
+}

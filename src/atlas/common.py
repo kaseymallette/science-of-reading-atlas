@@ -147,5 +147,12 @@ def read_manifest() -> list[dict]:
     return _read_csv(MANIFEST)
 
 
+def write_manifest(rows: list[dict]) -> None:
+    with MANIFEST.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=MANIFEST_FIELDS)
+        writer.writeheader()
+        writer.writerows({k: r.get(k, "") for k in MANIFEST_FIELDS} for r in rows)
+
+
 def add_to_manifest(row: dict) -> None:
     _append_csv(MANIFEST, MANIFEST_FIELDS, row)
