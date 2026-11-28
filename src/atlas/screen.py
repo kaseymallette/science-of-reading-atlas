@@ -7,7 +7,8 @@ import os
 
 from openai import OpenAI
 
-MODEL = os.environ.get("OPENAI_MODEL", "gpt-5-mini")
+MODEL = os.environ.get("OPENAI_MODEL", "gpt-6.1-sol")
+REASONING_EFFORT = os.environ.get("OPENAI_REASONING_EFFORT", "medium")
 MAX_CHARS = 12000
 
 COMMON = """You are screening documents for a research study on K–3 reading in the United States.
@@ -53,15 +54,17 @@ def screen(corpus: str, title: str, text: str) -> dict:
         _client = OpenAI()
     system = COMMON.format(corpus_rule=CORPUS_RULES[corpus]) + "\n\n" + RESPONSE_FORMAT
     user = f"Title: {title}\n\nText:\n{text[:MAX_CHARS]}"
-    resp = _client.chat.completions.create(
+    resp = _client.responses.create(
         model=MODEL,
-        messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
-        response_format={"type": "json_object"},
+        instructions=system,
+        input=user,
+        reasoning={"effort": REASONING_EFFORT},
+        text={"format": {"type": "json_object"}},
     )
-    result = json.loads(resp.choices[0].message.content)
+    result = json.loads(resp.output_text)
     return {
         "eligible": bool(result.get("eligible")),
         "criterion": str(result.get("criterion", "")),
         "reason": str(result.get("reason", "")),
-        "model": MODEL,
+        "model": f"{MODEL} ({REASONING_EFFORT})",
     }

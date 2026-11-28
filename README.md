@@ -40,7 +40,8 @@ uv sync
 | Variable | Required | Purpose |
 |---|---|---|
 | `OPENAI_API_KEY` | Yes, for screening | OpenAI language-model screening (Section 1.6) |
-| `OPENAI_MODEL` | No | Screening model; defaults to `gpt-5-mini` |
+| `OPENAI_MODEL` | No | Screening model; defaults to `gpt-6.1-sol` |
+| `OPENAI_REASONING_EFFORT` | No | Screening reasoning effort; defaults to `medium` |
 | `OPENALEX_API_KEY` | No | Free key from [OpenAlex](https://openalex.org/settings/api) for a higher daily request limit |
 
 ```bash
@@ -144,7 +145,7 @@ Any state for which an eligible document cannot be obtained will be recorded. Do
 
 Criteria that can be verified from source metadata (document type, language, date, open-access status, enactment status, and state) are checked automatically.
 
-The remaining criteria (K–3 relevance, empirical versus review articles, and reported versus opinion articles) are screened by an OpenAI language model against the inclusion criteria in Section 1.3. A document concerns K–3 reading if it explicitly addresses kindergarten through grade 3 or beginning readers. Borderline documents are excluded.
+The remaining criteria (K–3 relevance, empirical versus review articles, and reported versus opinion articles) are screened by an OpenAI language model (`gpt-6.1-sol`, medium reasoning effort) against the inclusion criteria in Section 1.3. A document concerns K–3 reading if it explicitly addresses kindergarten through grade 3 or beginning readers. Borderline documents are excluded.
 
 Every screening decision and its reason are recorded in a screening log. A random sample of 20 decisions is reviewed by the researcher.
 
