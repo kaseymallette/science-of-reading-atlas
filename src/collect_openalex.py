@@ -33,7 +33,8 @@ MIN_TEXT_CHARS = 5000
 API = "https://api.openalex.org/works"
 GRADES = ('(kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary" '
           'OR elementary OR "K-3" OR "primary grades" OR "early grades" OR "early literacy" '
-          'OR "beginning readers" OR "young children")')
+          'OR "beginning readers" OR "young children" OR "struggling readers" '
+          'OR "reading intervention" OR "reading interventions")')
 FILTERS = (
     "type:article,language:en,from_publication_date:2000-01-01,is_oa:true,"
     "primary_location.source.type:journal,authorships.institutions.country_code:us"
