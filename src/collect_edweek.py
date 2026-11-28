@@ -193,6 +193,31 @@ def select(only_year: str | None = None, only_tier: str | None = None) -> None:
             print(f"{year} SHORTFALL: {have}/{PER_YEAR} after exhausting inventory", flush=True)
 
 
+def _opening(text: str) -> str:
+    """First 300 letters of the story body, ignoring any repost line."""
+    text = re.sub(r"^\s*Originally posted at[^.]*\.\s*", "", text)
+    return re.sub(r"[^a-z]", "", text.lower())[:300]
+
+
+def duplicate_exclusion(title: str, text: str) -> str | None:
+    """Free checks for reposts, roundup briefs, and stories already selected."""
+    if re.match(r"\s*Originally posted at", text):
+        return "Repost of a story published elsewhere on Education Week."
+    if title.lower().startswith("research report"):
+        return "Roundup brief of several short research items."
+    opening = _opening(text)
+    for row in read_manifest():
+        if row["corpus"] != CORPUS:
+            continue
+        path = ROOT / row["file"]
+        if not path.exists():
+            continue
+        other = trafilatura.extract(path.read_bytes().decode("utf-8", "replace")) or ""
+        if _opening(other) == opening:
+            return f"Same story as {row['doc_id']}."
+    return None
+
+
 def screen_candidate(screen, rec: dict, rank: int, year: str, next_id: int) -> dict | None:
     """Check, fetch, and screen one candidate; return its manifest row if selected."""
     url = rec["source_url"]
@@ -218,6 +243,11 @@ def screen_candidate(screen, rec: dict, rank: int, year: str, next_id: int) -> d
     title = (meta.title if meta and meta.title else base["title"])
     date = rec["month"]  # publication month from the article URL
     base["title"] = title
+    if reason := duplicate_exclusion(title, text):
+        log_decision({**base, "decision": "exclude", "criterion": "duplicate",
+                      "reason": reason, "model": ""})
+        print(f"       exclude: {reason}", flush=True)
+        return None
     result = screen(CORPUS, title, text)
     decision = "include" if result["eligible"] else "exclude"
     log_decision({**base, "decision": decision, "criterion": result["criterion"],
