@@ -60,7 +60,7 @@ The legislative and educational agency corpora will cover all 50 U.S. states, wi
 
 ### 2.2 Temporal Scope
 
-Documents published or enacted from January 1, 2000, onward. Popular press is limited to 2016 through 2025.
+Documents published or enacted from January 1, 2000, onward. Scholarly research and popular press are limited to 2016 through 2025.
 
 ### 2.3 Inclusion Criteria
 
@@ -82,26 +82,11 @@ Corpus-specific inclusion and exclusion criteria:
 
 ### 2.4 Search Strategy
 
-Popular press, state legislation, and state educational agency documents will be identified through broad searches concerning reading development and instruction, rather than searches for individual subject areas.
-
-Scholarly research articles will be identified through 10 search groups, one for each of the 10 subject areas in Section 1.2.
+Scholarly research and popular press are searched the same way, in two tiers: (1) reading: `"reading"` or `"science of reading"`; (2) the ten subject areas in Section 1.2. Each document belongs to the first tier it matches. State legislation and state educational agency documents are identified through each state's listings.
 
 All searches are run once, and the search date is recorded.
 
-**Scholarly research (OpenAlex).** Each search group matches its term against titles and abstracts, combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary"`. Results are filtered to English-language, open-access journal articles published on or after January 1, 2000, with at least one author affiliated with a U.S. institution.
-
-| Search Group | Search Term |
-|---|---|
-| Phonemic awareness | `"phonemic awareness"` |
-| Phonics | `"phonics"` |
-| Fluency | `"reading fluency"` |
-| Vocabulary | `"vocabulary instruction"` |
-| Reading comprehension | `"reading comprehension"` |
-| Oral language | `"oral language"` |
-| Motivation and engagement | `"reading motivation" OR "reading engagement"` |
-| Bilingual and English language learners | `"English learners" OR "English language learners" OR "dual language learners" OR bilingual` |
-| Assessment | `"reading assessment" OR "reading screening" OR "progress monitoring"` |
-| Writing and spelling | `"writing instruction" OR "spelling instruction" OR spelling` |
+**Scholarly research (OpenAlex).** Searches match titles and abstracts for each publication year from 2016 through 2025, combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary"`. The first tier is `"reading" OR "science of reading"`. The second tier is the same subject-area terms used for popular press, excluding articles that match the first tier: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Results are filtered to English-language, open-access journal articles with at least one author affiliated with a U.S. institution.
 
 **Popular press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against two tiers, and each headline belongs to the first tier it matches: (1) reading: `"reading"` or `"science of reading"`; (2) the ten subject areas: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Subject phrases that contain "reading" also match the first tier, which takes precedence. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
 
@@ -115,9 +100,9 @@ States are not randomly selected. Randomization applies only to scholarly resear
 
 Before sorting, source URLs are normalized: scholarly articles use their DOI URL (`https://doi.org/...`); all other URLs use `https`, a lowercase host, no trailing slash, no fragment, and no tracking parameters. Duplicate URLs are removed.
 
-Each search group (scholarly research) and each popular press year and tier is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Each state's inventory (state legislation and state educational agencies) is sorted from most recent to oldest by enactment or publication date. Documents with the same year are ordered by sorting on normalized source URL and shuffling with `random.Random(42)`. Candidates are screened against the inclusion criteria in that order, without replacement, until the quota is filled:
+Each year and tier (scholarly research and popular press) is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Each state's inventory (state legislation and state educational agencies) is sorted from most recent to oldest by enactment or publication date. Documents with the same year are ordered by sorting on normalized source URL and shuffling with `random.Random(42)`. Candidates are screened against the inclusion criteria in that order, without replacement, until the quota is filled:
 
-- Scholarly research: 5 eligible articles from each search group, for a total of 50. Search groups are processed in the order listed in Section 2.4. An article already screened in an earlier search group is not screened again; its earlier decision applies. Articles found by the bilingual and English language learners search are assigned only to that search group.
+- Scholarly research: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, all first-tier (reading) candidates are screened in seeded order before any second-tier (subject area) candidates.
 - Popular press: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, all first-tier (reading) candidates are screened in seeded order before any second-tier (subject area) candidates.
 - State legislation: the most recent eligible enacted legislative document per state.
 - State educational agencies: the most recent eligible official educational agency document per state.
@@ -359,13 +344,7 @@ uv run src/collect_openalex.py inventory
 uv run src/collect_openalex.py select
 ```
 
-`inventory` runs the 10 OpenAlex searches and saves them to `data/inventory/scholarly/`. `select` screens candidates in seed-42 order and writes `data/manifest.csv`, `data/screening_log.csv`, and full-text PDFs to `data/raw/scholarly/`. Raw files are not committed to the repository.
-
-Scholarly articles retrieved through institutional access are listed in `data/manual_retrieval_list.csv`. Save each PDF to `data/manual/scholarly/` under its `save_as` name, then run:
-
-```bash
-uv run src/collect_openalex.py manual-ingest
-```
+`inventory` runs the OpenAlex searches for each year and tier and saves `data/inventory/scholarly/openalex.json`. `select` screens 5 articles per year, tier by tier in seed-42 order, and writes `data/manifest.csv`, `data/screening_log.csv`, and full-text PDFs to `data/raw/scholarly/`. `select 2016 reading` screens one year and one tier only. Raw files are not committed to the repository.
 
 Popular press corpus:
 
