@@ -31,7 +31,9 @@ YEARS = [str(y) for y in range(2016, 2026)]
 PER_YEAR = 5
 MIN_TEXT_CHARS = 5000
 API = "https://api.openalex.org/works"
-GRADES = '(kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary")'
+GRADES = ('(kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary" '
+          'OR elementary OR "K-3" OR "primary grades" OR "early grades" OR "early literacy" '
+          'OR "beginning readers" OR "young children")')
 FILTERS = (
     "type:article,language:en,from_publication_date:2000-01-01,is_oa:true,"
     "primary_location.source.type:journal,authorships.institutions.country_code:us"
@@ -40,10 +42,13 @@ FILTERS = (
 # OpenAlex cannot OR across fields, so each search runs once per list and is merged.
 PEER_REVIEW = ["primary_location.source.is_in_doaj:true", "primary_location.source.is_core:true"]
 
-# README 2.4-2.5: same design as the popular press corpus. Within each year, the reading
-# tier is screened first, then the subject-area tier (same words as collect_edweek.py).
+# README 2.4-2.5: within each year, "science of reading" articles are screened first, then
+# "reading", "early literacy", or teacher education, then the subject areas (same words as collect_edweek.py).
 # Each article belongs to the first tier it matches.
-READING = '("reading" OR "science of reading")'
+SOR = '"science of reading"'
+TEACHER_ED = ["teacher preparation", "teacher education", "teacher knowledge",
+              "professional development"]
+READING = "(" + " OR ".join(f'"{t}"' for t in ["reading", "early literacy", *TEACHER_ED]) + ")"
 SUBJECT_TERMS = [
     "phonemic awareness", "phonics", "fluency", "reading fluency", "vocabulary",
     "vocabulary instruction", "comprehension", "reading comprehension", "oral language",
@@ -54,8 +59,10 @@ SUBJECT_TERMS = [
 ]
 SUBJECTS = "(" + " OR ".join(f'"{t}"' for t in SUBJECT_TERMS) + ")"
 TIERS = [
-    ("reading", f"{READING} AND {GRADES}"),
-    ("subjects", f"{SUBJECTS} AND {GRADES} NOT {READING}"),
+    # "science of reading" papers rarely name grades; K-3 is enforced at screening.
+    ("science_of_reading", SOR),
+    ("reading", f"{READING} AND {GRADES} NOT {SOR}"),
+    ("subjects", f"{SUBJECTS} AND {GRADES} NOT {READING} NOT {SOR}"),
 ]
 INVENTORY = INVENTORY_DIR / CORPUS / "openalex.json"
 

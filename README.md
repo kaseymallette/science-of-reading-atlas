@@ -75,20 +75,20 @@ Corpus-specific inclusion and exclusion criteria:
 
 | Corpus | Include | Exclude |
 |---|---|---|
-| Scholarly research | Peer-reviewed empirical journal articles mainly about reading instruction or reading development in school or classroom settings | Editorials, dissertations, literature reviews; studies mainly about developmental psychology, cognition, or general child development in which reading is one outcome among others |
-| Popular press | Reported articles mainly about reading development or instruction in the early or elementary grades (specific grades need not be named) | Opinion pieces, advertisements; articles mainly about middle or high school, adult literacy, or education politics |
+| Scholarly research | Peer-reviewed empirical journal articles mainly about reading instruction or reading development in school or classroom settings, including studies of teacher preparation, knowledge, or professional development for teaching K–3 reading | Editorials, dissertations, literature reviews; studies mainly about developmental psychology, cognition, or general child development in which reading is one outcome among others |
+| Popular press | Reported articles mainly about reading development or instruction in the early or elementary grades, including the preparation or professional development of the teachers who teach them (specific grades need not be named) | Opinion pieces, advertisements; articles mainly about middle or high school, adult literacy, or education politics |
 | State legislation | Enacted bills whose primary purpose is reading or literacy (including dyslexia bills), or that contain a named or substantive reading act or part (such as a "Reads Act"), even within a larger bill; reading provisions must apply to K–3 | Failed or pending bills; budget and appropriations bills that only fund programs; bills whose reading provisions are incidental |
 | State educational agencies | Official instructional standards, regulations, and literacy guidance | Unofficial third-party summaries |
 
 ### 2.4 Search Strategy
 
-Scholarly research and popular press are searched the same way, in two tiers: (1) reading: `"reading"` or `"science of reading"`; (2) the ten subject areas in Section 1.2. Each document belongs to the first tier it matches. State legislation and state educational agency documents are identified through each state's listings.
+Scholarly research and popular press are searched the same way, in three tiers: (1) science of reading: `"science of reading"`; (2) reading: `"reading"`, `"early literacy"`, or teacher education (`"teacher preparation"`, `"teacher education"`, `"teacher knowledge"`, `"professional development"`); (3) the ten subject areas in Section 1.2. Each document belongs to the first tier it matches. State legislation and state educational agency documents are identified through each state's listings.
 
 All searches are run once, and the search date is recorded.
 
-**Scholarly research (OpenAlex).** Searches match titles and abstracts for each publication year from 2016 through 2025, combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary"`. The first tier is `"reading" OR "science of reading"`. The second tier is the same subject-area terms used for popular press, excluding articles that match the first tier: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Results are filtered to English-language, open-access journal articles with at least one author affiliated with a U.S. institution. Peer review is established from the journal: it must be listed in the Directory of Open Access Journals (DOAJ) or be an OpenAlex core source (journals meeting the CWTS Leiden criteria for peer-reviewed scholarly journals).
+**Scholarly research (OpenAlex).** Searches match titles and abstracts for each publication year from 2016 through 2025. The first tier is `"science of reading"`, with no grade terms, because these articles rarely name grades; K–3 relevance is enforced at screening. The second and third tiers are combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary" OR elementary OR "K-3" OR "primary grades" OR "early grades" OR "early literacy" OR "beginning readers" OR "young children"`. The second tier is `"reading"`, `"early literacy"`, or `"teacher preparation"`, `"teacher education"`, `"teacher knowledge"`, `"professional development"`. The third tier is the same subject-area terms used for popular press: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Results are filtered to English-language, open-access journal articles with at least one author affiliated with a U.S. institution. Peer review is established from the journal: it must be listed in the Directory of Open Access Journals (DOAJ) or be an OpenAlex core source (journals meeting the CWTS Leiden criteria for peer-reviewed scholarly journals).
 
-**Popular press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against two tiers, and each headline belongs to the first tier it matches: (1) reading: `"reading"` or `"science of reading"`; (2) the ten subject areas: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Subject phrases that contain "reading" also match the first tier, which takes precedence. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
+**Popular press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against three tiers, and each headline belongs to the first tier it matches: (1) science of reading: `"science of reading"`; (2) reading: `"reading"`, `"early literacy"`, `"teacher preparation"`, `"teacher prep"`, `"teacher education"`, `"teacher knowledge"`, or `"professional development"`; (3) the ten subject areas: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Subject phrases that contain "reading" also match the first tier, which takes precedence. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
 
 **State legislation (Shanker Institute).** Each state's inventory consists of the enacted laws listed for that state in the Albert Shanker Institute's Survey of State Reading Legislation, retrieved from its "State View" sheet on Tableau Public with requests spaced 10 seconds apart per Tableau Public's crawl delay. The bill text used is the PDF linked for each law in the Shanker database.
 
@@ -102,40 +102,40 @@ Before sorting, source URLs are normalized: scholarly articles use their DOI URL
 
 Each year and tier (scholarly research and popular press) is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Each state's inventory (state legislation and state educational agencies) is sorted from most recent to oldest by enactment or publication date. Documents with the same year are ordered by sorting on normalized source URL and shuffling with `random.Random(42)`. Candidates are screened against the inclusion criteria in that order, without replacement, until the quota is filled:
 
-- Scholarly research: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, all first-tier (reading) candidates are screened in seeded order before any second-tier (subject area) candidates.
-- Popular press: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, all first-tier (reading) candidates are screened in seeded order before any second-tier (subject area) candidates.
+- Scholarly research: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates.
+- Popular press: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates.
 - State legislation: the most recent eligible enacted legislative document per state.
 - State educational agencies: the most recent eligible official educational agency document per state.
 
 Scholarly research candidates per year and tier:
 
-| Year | Reading | Subject areas | Articles |
-|---|---|---|---|
-| 2016 | 68 | 58 | 5 |
-| 2017 | 58 | 53 | 5 |
-| 2018 | 66 | 59 | 5 |
-| 2019 | 65 | 64 | 5 |
-| 2020 | 54 | 58 | 5 |
-| 2021 | 57 | 81 | 5 |
-| 2022 | 58 | 84 | 5 |
-| 2023 | 58 | 94 | 5 |
-| 2024 | 62 | 81 | 5 |
-| 2025 | 70 | 99 | 5 |
+| Year | Science of reading | Reading | Subject areas | Articles |
+|---|---|---|---|---|
+| 2016 | 1 | 182 | 237 | 5 |
+| 2017 | 1 | 174 | 270 | 5 |
+| 2018 | 1 | 194 | 279 | 5 |
+| 2019 | 0 | 196 | 342 | 5 |
+| 2020 | 4 | 185 | 310 | 5 |
+| 2021 | 8 | 215 | 382 | 5 |
+| 2022 | 4 | 223 | 388 | 5 |
+| 2023 | 7 | 246 | 444 | 5 |
+| 2024 | 12 | 284 | 419 | 5 |
+| 2025 | 29 | 303 | 429 | 5 |
 
 Popular press candidates per year and tier (opinion pieces, videos, and sponsored content removed):
 
-| Year | Reading | Subject areas | Articles |
-|---|---|---|---|
-| 2016 | 36 | 69 | 5 |
-| 2017 | 38 | 49 | 5 |
-| 2018 | 19 | 47 | 5 |
-| 2019 | 29 | 40 | 5 |
-| 2020 | 26 | 26 | 5 |
-| 2021 | 10 | 5 | 5 |
-| 2022 | 29 | 14 | 5 |
-| 2023 | 48 | 53 | 5 |
-| 2024 | 42 | 36 | 5 |
-| 2025 | 40 | 28 | 5 |
+| Year | Science of reading | Reading | Subject areas | Articles |
+|---|---|---|---|---|
+| 2016 | 0 | 72 | 68 | 5 |
+| 2017 | 0 | 73 | 49 | 5 |
+| 2018 | 0 | 28 | 47 | 5 |
+| 2019 | 3 | 32 | 40 | 5 |
+| 2020 | 6 | 25 | 26 | 5 |
+| 2021 | 3 | 14 | 5 | 5 |
+| 2022 | 8 | 25 | 14 | 5 |
+| 2023 | 14 | 46 | 52 | 5 |
+| 2024 | 16 | 33 | 36 | 5 |
+| 2025 | 8 | 44 | 28 | 5 |
 
 State legislation selected for each state (47 of 50 states; no eligible law for Hawaii, Massachusetts, or Washington):
 

@@ -14,9 +14,17 @@
   "2025"
  ],
  "tiers": {
+  "science_of_reading": [
+   "science of reading"
+  ],
   "reading": [
    "reading",
-   "science of reading"
+   "early literacy",
+   "teacher preparation",
+   "teacher prep",
+   "teacher education",
+   "teacher knowledge",
+   "professional development"
   ],
   "subjects": [
    "phonemic awareness",
@@ -49,8 +57,28 @@
  },
  "match": "phrase as whole words in the headline slug; first matching tier",
  "search_date": "2026-11-28T09:14:47+00:00",
- "count": 1211,
+ "count": 1442,
  "records": [
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/tech-supports-for-early-literacy-highlighted-on-website/2016/01",
+   "slug": "tech-supports-for-early-literacy-highlighted-on-website",
+   "month": "2016-01",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "early literacy"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/nctq-study-textbooks-in-teacher-prep-programs-lack-necessary-information/2016/01",
+   "slug": "nctq-study-textbooks-in-teacher-prep-programs-lack-necessary-information",
+   "month": "2016-01",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
   {
    "source_url": "https://www.edweek.org/teaching-learning/what-happened-with-levar-burtons-reading-rainbow-kickstarter/2016/01",
    "slug": "what-happened-with-levar-burtons-reading-rainbow-kickstarter",
@@ -92,6 +120,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-professional-development-2-0/2016/01",
+   "slug": "opinion-professional-development-2-0",
+   "month": "2016-01",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-response-teaching-science-to-english-language-learners/2016/01",
    "slug": "opinion-response-teaching-science-to-english-language-learners",
    "month": "2016-01",
@@ -109,6 +147,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-professional-development-transformed/2016/01",
+   "slug": "opinion-professional-development-transformed",
+   "month": "2016-01",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -162,6 +210,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-professional-development-should-serve-teachers-roles/2016/01",
+   "slug": "opinion-professional-development-should-serve-teachers-roles",
+   "month": "2016-01",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/video-meeting-the-needs-of-english-language-learners-2016-leader-to-learn-from/2016/02",
    "slug": "video-meeting-the-needs-of-english-language-learners-2016-leader-to-learn-from",
    "month": "2016-02",
@@ -202,6 +260,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/stem-next-helps-out-of-school-programs-expand-through-professional-development/2016/02",
+   "slug": "stem-next-helps-out-of-school-programs-expand-through-professional-development",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/universal-autism-screening-lacks-evidence-of-benefit-medical-panel-finds/2016/02",
    "slug": "universal-autism-screening-lacks-evidence-of-benefit-medical-panel-finds",
    "month": "2016-02",
@@ -232,6 +300,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/professional-development/2016/02",
+   "slug": "professional-development",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/english-language-learners/2016/02",
    "slug": "english-language-learners",
    "month": "2016-02",
@@ -239,6 +317,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-preparation/2016/02",
+   "slug": "teacher-preparation",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -282,6 +370,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-high-performance-teacher-education-an-essential-component-of-the-new-system/2016/02",
+   "slug": "opinion-high-performance-teacher-education-an-essential-component-of-the-new-system",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher education"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-tossing-professional-development-new-ways-to-talk-about-teacher-learning/2016/02",
+   "slug": "opinion-tossing-professional-development-new-ways-to-talk-about-teacher-learning",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-questions-regarding-teacher-education-reform-in-response-to-marc-tucker/2016/02",
+   "slug": "opinion-questions-regarding-teacher-education-reform-in-response-to-marc-tucker",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher education"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-when-students-design-the-assessment-everyone-wins/2016/02",
    "slug": "opinion-when-students-design-the-assessment-everyone-wins",
    "month": "2016-02",
@@ -299,6 +417,26 @@
    "tier": "subjects",
    "matched": [
     "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-navigating-toward-personalized-professional-development/2016/02",
+   "slug": "opinion-navigating-toward-personalized-professional-development",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-teacher-prep-accountability-has-an-equity-problem/2016/02",
+   "slug": "opinion-teacher-prep-accountability-has-an-equity-problem",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -367,9 +505,9 @@
    "slug": "professional-development-boosts-student-argument-national-writing-project-finds",
    "month": "2016-03",
    "year": "2016",
-   "tier": "subjects",
+   "tier": "reading",
    "matched": [
-    "writing"
+    "professional development"
    ]
   },
   {
@@ -380,6 +518,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-preparation-enrollments-continue-to-fall-but-less-steeply/2016/03",
+   "slug": "teacher-preparation-enrollments-continue-to-fall-but-less-steeply",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -443,6 +591,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-preparation-regs-feds-seek-comment-on-how-to-judge-online-programs/2016/03",
+   "slug": "teacher-preparation-regs-feds-seek-comment-on-how-to-judge-online-programs",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/reading-achievement/2016/03",
    "slug": "reading-achievement",
    "month": "2016-03",
@@ -483,6 +641,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-prep-enrollment-continues-to-decline/2016/03",
+   "slug": "teacher-prep-enrollment-continues-to-decline",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-if-education-is-going-to-change-teacher-prep-needs-to-first/2016/03",
+   "slug": "opinion-if-education-is-going-to-change-teacher-prep-needs-to-first",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/technology/opinion-supporting-ell-students-with-automated-writing-feedback/2016/03",
    "slug": "opinion-supporting-ell-students-with-automated-writing-feedback",
    "month": "2016-03",
@@ -490,6 +668,16 @@
    "tier": "subjects",
    "matched": [
     "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-lets-end-professional-development-as-we-know-it/2016/03",
+   "slug": "opinion-lets-end-professional-development-as-we-know-it",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -530,6 +718,16 @@
    "tier": "subjects",
    "matched": [
     "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-generic-vs-coherent-teacher-prep/2016/03",
+   "slug": "opinion-generic-vs-coherent-teacher-prep",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -610,6 +808,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/education-dept-seeks-more-input-for-online-teacher-prep-program-regs/2016/04",
+   "slug": "education-dept-seeks-more-input-for-online-teacher-prep-program-regs",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -730,6 +938,16 @@
    "tier": "subjects",
    "matched": [
     "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-is-teacher-education-too-theoretical/2016/04",
+   "slug": "opinion-is-teacher-education-too-theoretical",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher education"
    ]
   },
   {
@@ -873,6 +1091,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/study-teacher-prep-programs-need-to-deepen-educators-racial-awareness/2016/05",
+   "slug": "study-teacher-prep-programs-need-to-deepen-educators-racial-awareness",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/congress-leaders-encourage-stakeholder-engagement-on-essa-plan/2016/05",
    "slug": "congress-leaders-encourage-stakeholder-engagement-on-essa-plan",
    "month": "2016-05",
@@ -973,6 +1201,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-dont-blame-teacher-education-programs-for-all-of-new-teachers-challenges/2016/05",
+   "slug": "opinion-dont-blame-teacher-education-programs-for-all-of-new-teachers-challenges",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher education"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-formulaic-freedom-get-students-to-abandon-writing-formulas/2016/05",
    "slug": "opinion-formulaic-freedom-get-students-to-abandon-writing-formulas",
    "month": "2016-05",
@@ -993,6 +1231,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-4-reasons-administrators-and-teachers-wont-attend-the-same-professional-development/2016/05",
+   "slug": "opinion-4-reasons-administrators-and-teachers-wont-attend-the-same-professional-development",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-response-culturally-sustaining-pedagogy-increases-student-engagement-learning/2016/05",
    "slug": "opinion-response-culturally-sustaining-pedagogy-increases-student-engagement-learning",
    "month": "2016-05",
@@ -1010,6 +1258,16 @@
    "tier": "subjects",
    "matched": [
     "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-beware-of-teacher-education-rankings/2016/05",
+   "slug": "opinion-beware-of-teacher-education-rankings",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher education"
    ]
   },
   {
@@ -1093,6 +1351,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-why-professional-development-should-be-more-like-masterchef/2016/05",
+   "slug": "opinion-why-professional-development-should-be-more-like-masterchef",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/policy-changes-could-solve-the-nations-bilingual-teacher-shortage-group-argues/2016/06",
    "slug": "policy-changes-could-solve-the-nations-bilingual-teacher-shortage-group-argues",
    "month": "2016-06",
@@ -1100,6 +1368,16 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/n-y-chief-suny-chancellor-team-up-to-overhaul-teacher-preparation/2016/06",
+   "slug": "n-y-chief-suny-chancellor-team-up-to-overhaul-teacher-preparation",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -1226,6 +1504,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-engaging-professional-development-one-districts-success-with-edcamps/2016/06",
+   "slug": "opinion-engaging-professional-development-one-districts-success-with-edcamps",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/opinion-engagement-of-every-student-is-shared-work/2016/06",
    "slug": "opinion-engagement-of-every-student-is-shared-work",
    "month": "2016-06",
@@ -1253,6 +1541,16 @@
    "tier": "subjects",
    "matched": [
     "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/opinion-trends-in-professional-development-for-globally-minded-educators/2016/06",
+   "slug": "opinion-trends-in-professional-development-for-globally-minded-educators",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -1366,6 +1664,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/study-give-weak-teachers-good-lesson-plans-not-professional-development/2016/07",
+   "slug": "study-give-weak-teachers-good-lesson-plans-not-professional-development",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/states-progressing-on-teacher-prep-accountability-but-big-gaps-remain/2016/07",
+   "slug": "states-progressing-on-teacher-prep-accountability-but-big-gaps-remain",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/how-one-school-district-hopes-to-keep-students-reading-all-summer-long/2016/07",
    "slug": "how-one-school-district-hopes-to-keep-students-reading-all-summer-long",
    "month": "2016-07",
@@ -1386,6 +1704,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/early-literacy-push-in-philadelphia-seeks-to-put-down-deep-diverse-roots/2016/07",
+   "slug": "early-literacy-push-in-philadelphia-seeks-to-put-down-deep-diverse-roots",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "early literacy"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/new-york-plans-family-engagement-grants-inspired-by-my-brothers-keeper/2016/07",
    "slug": "new-york-plans-family-engagement-grants-inspired-by-my-brothers-keeper",
    "month": "2016-07",
@@ -1403,6 +1731,26 @@
    "tier": "subjects",
    "matched": [
     "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-5-220-hours-of-teacher-professional-development-1-critical-objective/2016/07",
+   "slug": "opinion-5-220-hours-of-teacher-professional-development-1-critical-objective",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-professional-development-are-you-content-with-the-scenario/2016/07",
+   "slug": "opinion-professional-development-are-you-content-with-the-scenario",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -1464,6 +1812,16 @@
    "tier": "subjects",
    "matched": [
     "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-collaborative-professional-development-is-essential-to-teaching-students-with-disabilities/2016/07",
+   "slug": "opinion-collaborative-professional-development-is-essential-to-teaching-students-with-disabilities",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -1557,6 +1915,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/teacher-groups-to-ed-dept-we-need-guidance-on-professional-development/2016/08",
+   "slug": "teacher-groups-to-ed-dept-we-need-guidance-on-professional-development",
+   "month": "2016-08",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/u-s-ed-department-pushes-summer-reading-with-readwhereyouare/2016/08",
    "slug": "u-s-ed-department-pushes-summer-reading-with-readwhereyouare",
    "month": "2016-08",
@@ -1617,6 +1985,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-prep-accreditation-group-seeks-to-regain-traction/2016/08",
+   "slug": "teacher-prep-accreditation-group-seeks-to-regain-traction",
+   "month": "2016-08",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/dual-language-bilingual-ed-expanding-in-los-angeles/2016/08",
    "slug": "dual-language-bilingual-ed-expanding-in-los-angeles",
    "month": "2016-08",
@@ -1624,6 +2002,16 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-changing-professional-development-from-the-inside-out/2016/08",
+   "slug": "opinion-changing-professional-development-from-the-inside-out",
+   "month": "2016-08",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -1645,6 +2033,16 @@
    "matched": [
     "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-professional-development/2016/08",
+   "slug": "opinion-q-a-collections-professional-development",
+   "month": "2016-08",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -1718,6 +2116,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/professional-development/2016/09",
+   "slug": "professional-development",
+   "month": "2016-09",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/rating-materials-for-reading/2016/09",
    "slug": "rating-materials-for-reading",
    "month": "2016-09",
@@ -1735,6 +2143,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-raising-the-bar-on-professional-development/2016/09",
+   "slug": "opinion-raising-the-bar-on-professional-development",
+   "month": "2016-09",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-teacher-preparation-programs-need-overhaul/2016/09",
+   "slug": "opinion-teacher-preparation-programs-need-overhaul",
+   "month": "2016-09",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -1768,6 +2196,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-accrediting-teacher-prep-former-teac-and-ncate-leaders-weigh-in/2016/09",
+   "slug": "opinion-accrediting-teacher-prep-former-teac-and-ncate-leaders-weigh-in",
+   "month": "2016-09",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-teacher-prep-accreditation-appears-to-be-in-disarray/2016/09",
+   "slug": "opinion-teacher-prep-accreditation-appears-to-be-in-disarray",
+   "month": "2016-09",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/why-dont-the-common-core-standards-include-cursive-writing/2016/10",
    "slug": "why-dont-the-common-core-standards-include-cursive-writing",
    "month": "2016-10",
@@ -1795,6 +2243,36 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/final-u-s-teacher-prep-regs-allow-flexibility-on-student-outcome-measures/2016/10",
+   "slug": "final-u-s-teacher-prep-regs-allow-flexibility-on-student-outcome-measures",
+   "month": "2016-10",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/test-scores-get-less-emphasis-in-final-federal-teacher-preparation-rules/2016/10",
+   "slug": "test-scores-get-less-emphasis-in-final-federal-teacher-preparation-rules",
+   "month": "2016-10",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/new-federal-teacher-prep-rules-draw-praise-and-criticism/2016/10",
+   "slug": "new-federal-teacher-prep-rules-draw-praise-and-criticism",
+   "month": "2016-10",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -1838,6 +2316,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/universities-revamping-teacher-prep-to-provide-more-hands-on-training/2016/10",
+   "slug": "universities-revamping-teacher-prep-to-provide-more-hands-on-training",
+   "month": "2016-10",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/bilingual-education-poised-for-a-comeback-in-california-schools/2016/10",
    "slug": "bilingual-education-poised-for-a-comeback-in-california-schools",
    "month": "2016-10",
@@ -1845,6 +2333,26 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/final-u-s-teacher-prep-regs-create-data-demands/2016/10",
+   "slug": "final-u-s-teacher-prep-regs-create-data-demands",
+   "month": "2016-10",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-consultant-confidential-were-not-always-happy-after-professional-development-either/2016/10",
+   "slug": "opinion-consultant-confidential-were-not-always-happy-after-professional-development-either",
+   "month": "2016-10",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -1865,6 +2373,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-4-ways-to-maximize-the-roi-on-professional-development-spending/2016/10",
+   "slug": "opinion-4-ways-to-maximize-the-roi-on-professional-development-spending",
+   "month": "2016-10",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -1928,6 +2446,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/conn-gives-contested-teacher-prep-program-the-green-light/2016/11",
+   "slug": "conn-gives-contested-teacher-prep-program-the-green-light",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/bilingual-education-in-california-state-voters-to-decide-video/2016/11",
    "slug": "bilingual-education-in-california-state-voters-to-decide-video",
    "month": "2016-11",
@@ -1958,6 +2486,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/michigan-teacher-prep-initiative-gets-stem-teachers-into-high-needs-schools/2016/11",
+   "slug": "michigan-teacher-prep-initiative-gets-stem-teachers-into-high-needs-schools",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/act-offers-first-accommodations-for-english-language-learners/2016/11",
    "slug": "act-offers-first-accommodations-for-english-language-learners",
    "month": "2016-11",
@@ -1975,6 +2513,36 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/tougher-teacher-prep-admissions-standards-called-for-in-report/2016/11",
+   "slug": "tougher-teacher-prep-admissions-standards-called-for-in-report",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/study-points-to-need-for-diversity-training-in-teacher-prep/2016/11",
+   "slug": "study-points-to-need-for-diversity-training-in-teacher-prep",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/which-teacher-prep-programs-meet-tough-new-accreditation-standards/2016/11",
+   "slug": "which-teacher-prep-programs-meet-tough-new-accreditation-standards",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -2005,6 +2573,26 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/higher-standards-urged-for-teacher-prep-programs/2016/11",
+   "slug": "higher-standards-urged-for-teacher-prep-programs",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-preparation/2016/11",
+   "slug": "teacher-preparation",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -2068,6 +2656,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-teacher-prep-regulations-a-short-primer-for-educators/2016/11",
+   "slug": "opinion-teacher-prep-regulations-a-short-primer-for-educators",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/opinion-make-writing-classes-larger-and-other-heresies-of-connected-courses/2016/11",
    "slug": "opinion-make-writing-classes-larger-and-other-heresies-of-connected-courses",
    "month": "2016-11",
@@ -2075,6 +2673,16 @@
    "tier": "subjects",
    "matched": [
     "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-teacher-preparation-is-evolving/2016/11",
+   "slug": "opinion-teacher-preparation-is-evolving",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -2108,6 +2716,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/elementary-teacher-prep-programs-are-getting-better-according-to-study/2016/12",
+   "slug": "elementary-teacher-prep-programs-are-getting-better-according-to-study",
+   "month": "2016-12",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/gop-lawmakers-put-essa-accountability-teacher-prep-regulations-on-hit-list/2016/12",
+   "slug": "gop-lawmakers-put-essa-accountability-teacher-prep-regulations-on-hit-list",
+   "month": "2016-12",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-prep-programs-should-focus-on-tech-integration-ed-dept-says/2016/12",
+   "slug": "teacher-prep-programs-should-focus-on-tech-integration-ed-dept-says",
+   "month": "2016-12",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/a-year-end-look-at-our-most-read-blog-posts-on-english-language-learners/2016/12",
    "slug": "a-year-end-look-at-our-most-read-blog-posts-on-english-language-learners",
    "month": "2016-12",
@@ -2115,6 +2753,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/17-teacher-prep-programs-meet-tougher-standards/2016/12",
+   "slug": "17-teacher-prep-programs-meet-tougher-standards",
+   "month": "2016-12",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -2128,6 +2776,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-education/2016/12",
+   "slug": "teacher-education",
+   "month": "2016-12",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher education"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/english-language-learners/2016/12",
    "slug": "english-language-learners",
    "month": "2016-12",
@@ -2135,6 +2793,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/for-advice-on-teacher-preparation-states-turn-to-the-experts-teachers-themselves/2016/12",
+   "slug": "for-advice-on-teacher-preparation-states-turn-to-the-experts-teachers-themselves",
+   "month": "2016-12",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -2158,6 +2826,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-bad-moms-and-why-parents-need-professional-development-too/2016/12",
+   "slug": "opinion-bad-moms-and-why-parents-need-professional-development-too",
+   "month": "2016-12",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/opinion-warped-is-cursive-writing-a-thing-of-the-past/2016/12",
    "slug": "opinion-warped-is-cursive-writing-a-thing-of-the-past",
    "month": "2016-12",
@@ -2175,6 +2853,16 @@
    "tier": "subjects",
    "matched": [
     "fluency"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-four-ways-to-make-professional-development-work/2016/12",
+   "slug": "opinion-four-ways-to-make-professional-development-work",
+   "month": "2016-12",
+   "year": "2016",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -2245,6 +2933,16 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/teacher-preparation/2017/01",
+   "slug": "teacher-preparation",
+   "month": "2017-01",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -2348,6 +3046,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/house-republicans-move-to-scrap-rules-on-essa-teacher-preparation/2017/02",
+   "slug": "house-republicans-move-to-scrap-rules-on-essa-teacher-preparation",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/study-reveals-childrens-reading-habits/2017/02",
    "slug": "study-reveals-childrens-reading-habits",
    "month": "2017-02",
@@ -2355,6 +3063,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/house-votes-to-overturn-essa-accountability-teacher-prep-rules/2017/02",
+   "slug": "house-votes-to-overturn-essa-accountability-teacher-prep-rules",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/will-push-to-improve-schools-of-ed-continue-without-teacher-prep-regs/2017/02",
+   "slug": "will-push-to-improve-schools-of-ed-continue-without-teacher-prep-regs",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -2405,6 +3133,16 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-5-non-negotiables-of-project-based-learning-professional-development/2017/02",
+   "slug": "opinion-5-non-negotiables-of-project-based-learning-professional-development",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -2498,6 +3236,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/senator-introduces-resolution-to-repeal-obama-teacher-prep-rules/2017/03",
+   "slug": "senator-introduces-resolution-to-repeal-obama-teacher-prep-rules",
+   "month": "2017-03",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/tool-aims-to-help-schools-better-identify-english-language-learners/2017/03",
    "slug": "tool-aims-to-help-schools-better-identify-english-language-learners",
    "month": "2017-03",
@@ -2505,6 +3253,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/senate-votes-to-block-obama-teacher-preparation-rules/2017/03",
+   "slug": "senate-votes-to-block-obama-teacher-preparation-rules",
+   "month": "2017-03",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -2568,6 +3326,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/trump-signs-bill-scrapping-teacher-prep-rules/2017/03",
+   "slug": "trump-signs-bill-scrapping-teacher-prep-rules",
+   "month": "2017-03",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/can-you-spell-speekuzslm-teacher-pranks-kids-with-april-fools-spelling-test/2017/03",
    "slug": "can-you-spell-speekuzslm-teacher-pranks-kids-with-april-fools-spelling-test",
    "month": "2017-03",
@@ -2598,6 +3366,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/federal-lawmakers-block-teacher-preparation-rules/2017/03",
+   "slug": "federal-lawmakers-block-teacher-preparation-rules",
+   "month": "2017-03",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/opinion-spring-break-and-the-equinox-of-student-engagement/2017/03",
    "slug": "opinion-spring-break-and-the-equinox-of-student-engagement",
    "month": "2017-03",
@@ -2625,6 +3403,16 @@
    "tier": "subjects",
    "matched": [
     "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/video-what-are-your-worst-professional-development-stories/2017/04",
+   "slug": "video-what-are-your-worst-professional-development-stories",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -2708,6 +3496,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/teacher-prep-slow-to-embrace-social-emotional-learning/2017/04",
+   "slug": "teacher-prep-slow-to-embrace-social-emotional-learning",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/federal-teacher-prep-rules-on-effectiveness-dumped/2017/04",
+   "slug": "federal-teacher-prep-rules-on-effectiveness-dumped",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/audit-faults-ies-method-of-screening-contractors/2017/04",
    "slug": "audit-faults-ies-method-of-screening-contractors",
    "month": "2017-04",
@@ -2715,6 +3523,36 @@
    "tier": "subjects",
    "matched": [
     "screening"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/school-districts-update-professional-development/2017/04",
+   "slug": "school-districts-update-professional-development",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/teachers-customize-professional-development-through-microcredentials/2017/04",
+   "slug": "teachers-customize-professional-development-through-microcredentials",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/linking-professional-development-to-teacher-evaluations/2017/04",
+   "slug": "linking-professional-development-to-teacher-evaluations",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -2738,6 +3576,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/jobs/opinion-rethinking-child-care-teacher-preparation-in-louisiana/2017/04",
+   "slug": "opinion-rethinking-child-care-teacher-preparation-in-louisiana",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-the-role-of-assessment-in-education-for-african-americans/2017/04",
    "slug": "opinion-the-role-of-assessment-in-education-for-african-americans",
    "month": "2017-04",
@@ -2758,6 +3606,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-directors-perspective-improving-teacher-preparation-for-early-learning-centers/2017/04",
+   "slug": "opinion-directors-perspective-improving-teacher-preparation-for-early-learning-centers",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-author-interview-101-strategies-to-make-academic-vocabulary-stick/2017/04",
    "slug": "opinion-author-interview-101-strategies-to-make-academic-vocabulary-stick",
    "month": "2017-04",
@@ -2775,6 +3633,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-starting-something-new-taking-a-fresh-approach-to-child-care-teacher-preparation/2017/04",
+   "slug": "opinion-starting-something-new-taking-a-fresh-approach-to-child-care-teacher-preparation",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -2818,6 +3686,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/what-are-the-best-strategies-for-effective-teacher-professional-development/2017/05",
+   "slug": "what-are-the-best-strategies-for-effective-teacher-professional-development",
+   "month": "2017-05",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/new-york-set-to-revise-common-core-reading-and-math-standards/2017/05",
    "slug": "new-york-set-to-revise-common-core-reading-and-math-standards",
    "month": "2017-05",
@@ -2828,6 +3706,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/what-kinds-of-professional-development-are-teachers-doing/2017/05",
+   "slug": "what-kinds-of-professional-development-are-teachers-doing",
+   "month": "2017-05",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/what-are-your-worst-professional-development-stories-video/2017/05",
+   "slug": "what-are-your-worst-professional-development-stories-video",
+   "month": "2017-05",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/what-can-educators-do-to-increase-graduation-rates-for-english-learners/2017/05",
    "slug": "what-can-educators-do-to-increase-graduation-rates-for-english-learners",
    "month": "2017-05",
@@ -2835,6 +3733,26 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/teach-now-is-first-online-teacher-prep-program-to-meet-new-standards/2017/05",
+   "slug": "teach-now-is-first-online-teacher-prep-program-to-meet-new-standards",
+   "month": "2017-05",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-prep-for-high-school-science-and-social-studies-found-to-fall-short/2017/05",
+   "slug": "teacher-prep-for-high-school-science-and-social-studies-found-to-fall-short",
+   "month": "2017-05",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -2885,6 +3803,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/teacher-prep-accreditor-gives-nod-to-first-online-program/2017/05",
+   "slug": "teacher-prep-accreditor-gives-nod-to-first-online-program",
+   "month": "2017-05",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-preparation/2017/05",
+   "slug": "teacher-preparation",
+   "month": "2017-05",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -2969,6 +3907,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-the-five-ws-of-quality-professional-development/2017/05",
+   "slug": "opinion-the-five-ws-of-quality-professional-development",
+   "month": "2017-05",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/google-maps-a-spelling-bee-for-states/2017/06",
    "slug": "google-maps-a-spelling-bee-for-states",
    "month": "2017-06",
@@ -2986,6 +3934,16 @@
    "tier": "subjects",
    "matched": [
     "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/what-elements-make-teacher-professional-development-high-quality/2017/06",
+   "slug": "what-elements-make-teacher-professional-development-high-quality",
+   "month": "2017-06",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -3019,6 +3977,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/how-teacher-prep-programs-can-embrace-social-emotional-learning/2017/06",
+   "slug": "how-teacher-prep-programs-can-embrace-social-emotional-learning",
+   "month": "2017-06",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/technology/google-docs-fuels-shift-to-collaborative-classroom-writing/2017/06",
    "slug": "google-docs-fuels-shift-to-collaborative-classroom-writing",
    "month": "2017-06",
@@ -3039,6 +4007,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-how-teacher-preparation-programs-impact-student-stem-achievement/2017/06",
+   "slug": "opinion-how-teacher-preparation-programs-impact-student-stem-achievement",
+   "month": "2017-06",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-reading-and-math-scores-handle-with-care/2017/06",
    "slug": "opinion-reading-and-math-scores-handle-with-care",
    "month": "2017-06",
@@ -3046,6 +4024,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-humanizing-teacher-professional-development-lets-us-grow-together/2017/06",
+   "slug": "opinion-humanizing-teacher-professional-development-lets-us-grow-together",
+   "month": "2017-06",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -3079,6 +4067,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/how-teacher-prep-programs-can-help-teachers-teach-math-conceptually/2017/07",
+   "slug": "how-teacher-prep-programs-can-help-teachers-teach-math-conceptually",
+   "month": "2017-07",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/your-reading-recommendations-for-betsy-devos/2017/07",
    "slug": "your-reading-recommendations-for-betsy-devos",
    "month": "2017-07",
@@ -3106,6 +4104,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/rural-kentucky-eyes-microcredentials-as-a-professional-development-solution/2017/07",
+   "slug": "rural-kentucky-eyes-microcredentials-as-a-professional-development-solution",
+   "month": "2017-07",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -3240,6 +4248,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/the-next-generation-of-teacher-prep/2017/08",
+   "slug": "the-next-generation-of-teacher-prep",
+   "month": "2017-08",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/houston-teachers-reading-group-comforts-students-in-hurricane-aftermath/2017/08",
    "slug": "houston-teachers-reading-group-comforts-students-in-hurricane-aftermath",
    "month": "2017-08",
@@ -3351,6 +4369,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-un-professional-development/2017/08",
+   "slug": "opinion-un-professional-development",
+   "month": "2017-08",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-why-neuroscience-should-be-taught-in-teacher-preparation-programs/2017/08",
+   "slug": "opinion-why-neuroscience-should-be-taught-in-teacher-preparation-programs",
+   "month": "2017-08",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/opinion-student-blogger-encouraging-literacy-via-reading-for-pleasure/2017/08",
    "slug": "opinion-student-blogger-encouraging-literacy-via-reading-for-pleasure",
    "month": "2017-08",
@@ -3358,6 +4396,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-how-teacher-professional-development-changed-my-teaching-and-a-students-life/2017/08",
+   "slug": "opinion-how-teacher-professional-development-changed-my-teaching-and-a-students-life",
+   "month": "2017-08",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -3401,6 +4449,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/state-school-chiefs-offer-playbook-on-improving-teacher-preparation/2017/09",
+   "slug": "state-school-chiefs-offer-playbook-on-improving-teacher-preparation",
+   "month": "2017-09",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/reading-and-math-disabilities-two-sides-of-the-same-coin/2017/09",
    "slug": "reading-and-math-disabilities-two-sides-of-the-same-coin",
    "month": "2017-09",
@@ -3428,6 +4486,16 @@
    "tier": "subjects",
    "matched": [
     "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-professional-development/2017/09",
+   "slug": "opinion-q-a-collections-professional-development",
+   "month": "2017-09",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -3468,6 +4536,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/accreditation-for-teacher-prep-needs-a-makeover-say-former-ed-officials/2017/10",
+   "slug": "accreditation-for-teacher-prep-needs-a-makeover-say-former-ed-officials",
+   "month": "2017-10",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -3518,6 +4596,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/yet-another-group-sets-out-to-accredit-teacher-prep-programs/2017/10",
+   "slug": "yet-another-group-sets-out-to-accredit-teacher-prep-programs",
+   "month": "2017-10",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -3581,6 +4669,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-new-study-sheds-light-on-rural-teachers-professional-development-challenges/2017/10",
+   "slug": "opinion-new-study-sheds-light-on-rural-teachers-professional-development-challenges",
+   "month": "2017-10",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-research-findings-spur-efforts-to-improve-professional-development-for-rural-teachers/2017/10",
+   "slug": "opinion-research-findings-spur-efforts-to-improve-professional-development-for-rural-teachers",
+   "month": "2017-10",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-micro-credentials-radical-personalization-of-professional-development/2017/10",
+   "slug": "opinion-micro-credentials-radical-personalization-of-professional-development",
+   "month": "2017-10",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-response-writing-in-math-class-is-a-win-win-for-students-teachers/2017/10",
    "slug": "opinion-response-writing-in-math-class-is-a-win-win-for-students-teachers",
    "month": "2017-10",
@@ -3641,6 +4759,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-how-should-we-reform-teacher-education/2017/10",
+   "slug": "opinion-how-should-we-reform-teacher-education",
+   "month": "2017-10",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher education"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/rival-teacher-prep-accreditation-group-to-emphasize-multiple-approaches/2017/11",
+   "slug": "rival-teacher-prep-accreditation-group-to-emphasize-multiple-approaches",
+   "month": "2017-11",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/helping-newcomer-english-language-learners-earn-high-school-diplomas/2017/11",
    "slug": "helping-newcomer-english-language-learners-earn-high-school-diplomas",
    "month": "2017-11",
@@ -3658,6 +4796,26 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/tfa-alternative-programs-marginally-better-than-traditional-teacher-prep-study-finds/2017/11",
+   "slug": "tfa-alternative-programs-marginally-better-than-traditional-teacher-prep-study-finds",
+   "month": "2017-11",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/rival-teacher-prep-accreditation-group-to-allow-flexibility-in-setting-standards/2017/11",
+   "slug": "rival-teacher-prep-accreditation-group-to-allow-flexibility-in-setting-standards",
+   "month": "2017-11",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -3731,6 +4889,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/higher-ed-overhaul-would-change-fafsa-along-with-teacher-prep-oversight/2017/12",
+   "slug": "higher-ed-overhaul-would-change-fafsa-along-with-teacher-prep-oversight",
+   "month": "2017-12",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/whats-behind-rising-graduation-rates-for-english-learners-and-native-american-students/2017/12",
    "slug": "whats-behind-rising-graduation-rates-for-english-learners-and-native-american-students",
    "month": "2017-12",
@@ -3738,6 +4906,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/a-novel-way-to-improve-teacher-prep-give-teachers-better-curriculum/2017/12",
+   "slug": "a-novel-way-to-improve-teacher-prep-give-teachers-better-curriculum",
+   "month": "2017-12",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -3758,6 +4936,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-professional-development-many-choices-few-quality-checks/2017/12",
+   "slug": "teacher-professional-development-many-choices-few-quality-checks",
+   "month": "2017-12",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/proposed-higher-ed-revamp-could-shake-up-student-aid-teacher-prep/2017/12",
+   "slug": "proposed-higher-ed-revamp-could-shake-up-student-aid-teacher-prep",
+   "month": "2017-12",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -3808,6 +5006,16 @@
    "tier": "subjects",
    "matched": [
     "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-professional-development-reimagined-what-it-means-for-teaching-and-teachers/2017/12",
+   "slug": "opinion-professional-development-reimagined-what-it-means-for-teaching-and-teachers",
+   "month": "2017-12",
+   "year": "2017",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -3881,6 +5089,16 @@
    "matched": [
     "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-how-hands-on-professional-development-helps-educators-learn-to-teach-project-based-learning/2018/01",
+   "slug": "opinion-how-hands-on-professional-development-helps-educators-learn-to-teach-project-based-learning",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -3961,6 +5179,26 @@
    "tier": "subjects",
    "matched": [
     "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-why-professional-development-fails/2018/01",
+   "slug": "opinion-why-professional-development-fails",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-2018-top-teacher-preparation-programs-in-the-united-states/2018/01",
+   "slug": "opinion-2018-top-teacher-preparation-programs-in-the-united-states",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -4074,6 +5312,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-essential-professional-development-we-must-provide/2018/02",
+   "slug": "opinion-essential-professional-development-we-must-provide",
+   "month": "2018-02",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-exercising-choice-english-language-learners-and-school-choice/2018/02",
    "slug": "opinion-exercising-choice-english-language-learners-and-school-choice",
    "month": "2018-02",
@@ -4121,6 +5369,26 @@
    "tier": "subjects",
    "matched": [
     "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-teacher-preparation-and-the-diversity-validity-dilemma/2018/02",
+   "slug": "opinion-teacher-preparation-and-the-diversity-validity-dilemma",
+   "month": "2018-02",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/quiz-yourself-how-much-do-you-know-about-professional-development/2018/03",
+   "slug": "quiz-yourself-how-much-do-you-know-about-professional-development",
+   "month": "2018-03",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -4224,6 +5492,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/review-of-graduate-and-alternative-programs-finds-gaps-in-teacher-prep/2018/04",
+   "slug": "review-of-graduate-and-alternative-programs-finds-gaps-in-teacher-prep",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/how-canada-found-success-with-english-learners-video/2018/04",
    "slug": "how-canada-found-success-with-english-learners-video",
    "month": "2018-04",
@@ -4264,6 +5542,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/group-releases-redesigned-early-ed-professional-development-program/2018/04",
+   "slug": "group-releases-redesigned-early-ed-professional-development-program",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/english-language-learners/2018/04",
    "slug": "english-language-learners",
    "month": "2018-04",
@@ -4281,6 +5569,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-heres-what-works-best-in-teacher-professional-development/2018/04",
+   "slug": "opinion-heres-what-works-best-in-teacher-professional-development",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-effective-professional-development-creating-communities-of-adult-learners/2018/04",
+   "slug": "opinion-effective-professional-development-creating-communities-of-adult-learners",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -4315,6 +5623,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-the-importance-of-mentors-and-meaningful-professional-development/2018/04",
+   "slug": "opinion-the-importance-of-mentors-and-meaningful-professional-development",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-response-ways-to-integrate-writing-into-science-classes/2018/04",
    "slug": "opinion-response-ways-to-integrate-writing-into-science-classes",
    "month": "2018-04",
@@ -4332,6 +5650,16 @@
    "tier": "subjects",
    "matched": [
     "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-whats-the-best-professional-development-for-new-teachers/2018/04",
+   "slug": "opinion-whats-the-best-professional-development-for-new-teachers",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -4395,6 +5723,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-prep-rankings-that-use-student-test-scores-are-not-reliable-says-analysis/2018/05",
+   "slug": "teacher-prep-rankings-that-use-student-test-scores-are-not-reliable-says-analysis",
+   "month": "2018-05",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/is-betsy-devos-about-to-scrap-the-federal-office-for-english-language-learners/2018/05",
    "slug": "is-betsy-devos-about-to-scrap-the-federal-office-for-english-language-learners",
    "month": "2018-05",
@@ -4432,6 +5770,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-playing-games-in-teacher-education-how-do-preservice-teachers-respond-to-game-based-learning/2018/05",
+   "slug": "opinion-playing-games-in-teacher-education-how-do-preservice-teachers-respond-to-game-based-learning",
+   "month": "2018-05",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher education"
    ]
   },
   {
@@ -4492,6 +5840,16 @@
    "tier": "subjects",
    "matched": [
     "spelling"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/what-other-countries-can-teach-the-u-s-about-teacher-professional-development/2018/06",
+   "slug": "what-other-countries-can-teach-the-u-s-about-teacher-professional-development",
+   "month": "2018-06",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -4575,6 +5933,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-how-can-professional-development-be-fixed/2018/06",
+   "slug": "opinion-how-can-professional-development-be-fixed",
+   "month": "2018-06",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-helping-students-make-reading-predictions/2018/06",
    "slug": "opinion-helping-students-make-reading-predictions",
    "month": "2018-06",
@@ -4592,6 +5960,46 @@
    "tier": "subjects",
    "matched": [
     "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-response-do-professional-development-with-teachers-not-to-them/2018/06",
+   "slug": "opinion-response-do-professional-development-with-teachers-not-to-them",
+   "month": "2018-06",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-response-improve-professional-development-with-choice-debate-feedback/2018/06",
+   "slug": "opinion-response-improve-professional-development-with-choice-debate-feedback",
+   "month": "2018-06",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-response-professional-development-does-not-need-one-shot-wonders/2018/06",
+   "slug": "opinion-response-professional-development-does-not-need-one-shot-wonders",
+   "month": "2018-06",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-response-too-many-professional-development-horror-stories/2018/06",
+   "slug": "opinion-response-too-many-professional-development-horror-stories",
+   "month": "2018-06",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -4645,6 +6053,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/make-teacher-prep-programs-accountable-for-graduates-performance-teachers-say/2018/07",
+   "slug": "make-teacher-prep-programs-accountable-for-graduates-performance-teachers-say",
+   "month": "2018-07",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/will-every-state-offer-special-recognition-for-its-bilingual-graduates/2018/07",
    "slug": "will-every-state-offer-special-recognition-for-its-bilingual-graduates",
    "month": "2018-07",
@@ -4652,6 +6070,16 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-innovative-back-to-school-professional-development/2018/07",
+   "slug": "opinion-innovative-back-to-school-professional-development",
+   "month": "2018-07",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -4672,6 +6100,16 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-3-best-practices-for-giving-teachers-ownership-of-their-professional-development/2018/07",
+   "slug": "opinion-3-best-practices-for-giving-teachers-ownership-of-their-professional-development",
+   "month": "2018-07",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -4835,6 +6273,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/after-five-years-a-bold-set-of-teacher-prep-standards-still-faces-challenges/2018/08",
+   "slug": "after-five-years-a-bold-set-of-teacher-prep-standards-still-faces-challenges",
+   "month": "2018-08",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-is-leadership-coaching-the-ignored-professional-development/2018/08",
+   "slug": "opinion-is-leadership-coaching-the-ignored-professional-development",
+   "month": "2018-08",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/opinion-q-a-collections-writing-instruction/2018/08",
    "slug": "opinion-q-a-collections-writing-instruction",
    "month": "2018-08",
@@ -4843,6 +6301,16 @@
    "matched": [
     "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-playing-games-in-teacher-education-how-do-preservice-teachers-respond-to-game-based-learning-part-ii/2018/08",
+   "slug": "opinion-playing-games-in-teacher-education-how-do-preservice-teachers-respond-to-game-based-learning-part-ii",
+   "month": "2018-08",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher education"
    ]
   },
   {
@@ -4886,6 +6354,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-professional-development/2018/08",
+   "slug": "opinion-q-a-collections-professional-development",
+   "month": "2018-08",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-helping-principals-support-english-learners/2018/08",
    "slug": "opinion-helping-principals-support-english-learners",
    "month": "2018-08",
@@ -4903,6 +6381,26 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-innovation-pathways-a-personalized-professional-development-approach/2018/08",
+   "slug": "opinion-innovation-pathways-a-personalized-professional-development-approach",
+   "month": "2018-08",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-equalizing-professional-development-creating-a-community-of-leaders-of-color/2018/08",
+   "slug": "opinion-equalizing-professional-development-creating-a-community-of-leaders-of-color",
+   "month": "2018-08",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -5087,6 +6585,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-a-new-day-for-teacher-prep/2018/09",
+   "slug": "opinion-a-new-day-for-teacher-prep",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-a-new-model-for-teacher-prep/2018/09",
+   "slug": "opinion-a-new-model-for-teacher-prep",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/new-hampshire-gets-the-ok-to-participate-in-essas-innovative-assessment-pilot/2018/10",
    "slug": "new-hampshire-gets-the-ok-to-participate-in-essas-innovative-assessment-pilot",
    "month": "2018-10",
@@ -5167,6 +6685,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/parents-take-early-literacy-advice-from-doctors-to-heart-new-study-finds/2018/10",
+   "slug": "parents-take-early-literacy-advice-from-doctors-to-heart-new-study-finds",
+   "month": "2018-10",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "early literacy"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/english-learners-and-ed-tech-a-tool-kit-from-the-education-department/2018/10",
    "slug": "english-learners-and-ed-tech-a-tool-kit-from-the-education-department",
    "month": "2018-10",
@@ -5234,6 +6762,16 @@
    "tier": "subjects",
    "matched": [
     "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-when-top-down-professional-development-doesnt-work/2018/10",
+   "slug": "opinion-when-top-down-professional-development-doesnt-work",
+   "month": "2018-10",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -5377,6 +6915,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-criticism-of-teacher-prep-prompts-strong-reaction/2018/11",
+   "slug": "opinion-criticism-of-teacher-prep-prompts-strong-reaction",
+   "month": "2018-11",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/new-study-calls-for-more-research-into-early-childhood-teacher-preparation/2018/12",
+   "slug": "new-study-calls-for-more-research-into-early-childhood-teacher-preparation",
+   "month": "2018-12",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/your-holiday-edition-special-education-reading-list/2018/12",
    "slug": "your-holiday-edition-special-education-reading-list",
    "month": "2018-12",
@@ -5384,6 +6942,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-haves-and-have-nots-we-must-prioritize-outside-professional-development-for-all-teachers/2018/12",
+   "slug": "opinion-haves-and-have-nots-we-must-prioritize-outside-professional-development-for-all-teachers",
+   "month": "2018-12",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -5424,6 +6992,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-my-teacher-prep-was-not-weak/2018/12",
+   "slug": "opinion-my-teacher-prep-was-not-weak",
+   "month": "2018-12",
+   "year": "2018",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -5631,9 +7209,8 @@
    "slug": "video-what-teachers-should-know-about-the-science-of-reading",
    "month": "2019-03",
    "year": "2019",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -5648,13 +7225,22 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/teaching-learning/what-teachers-should-know-about-the-science-of-reading-video-and-transcript/2019/03",
-   "slug": "what-teachers-should-know-about-the-science-of-reading-video-and-transcript",
+   "source_url": "https://www.edweek.org/teaching-learning/let-minority-serving-colleges-be-a-model-for-teacher-prep-report-says/2019/03",
+   "slug": "let-minority-serving-colleges-be-a-model-for-teacher-prep-report-says",
    "month": "2019-03",
    "year": "2019",
    "tier": "reading",
    "matched": [
-    "reading",
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/what-teachers-should-know-about-the-science-of-reading-video-and-transcript/2019/03",
+   "slug": "what-teachers-should-know-about-the-science-of-reading-video-and-transcript",
+   "month": "2019-03",
+   "year": "2019",
+   "tier": "science_of_reading",
+   "matched": [
     "science of reading"
    ]
   },
@@ -5703,9 +7289,8 @@
    "slug": "video-college-of-education-now-prepares-teachers-in-the-science-of-reading",
    "month": "2019-04",
    "year": "2019",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -5960,6 +7545,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/what-do-teachers-really-want-from-professional-development-respect/2019/05",
+   "slug": "what-do-teachers-really-want-from-professional-development-respect",
+   "month": "2019-05",
+   "year": "2019",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/overlooked-how-teacher-training-falls-short-for-english-learners-and-students-with-ieps/2019/05",
    "slug": "overlooked-how-teacher-training-falls-short-for-english-learners-and-students-with-ieps",
    "month": "2019-05",
@@ -6067,6 +7662,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/arthur-levine-known-for-harsh-critiques-of-teacher-preparation-programs-to-step-down/2019/06",
+   "slug": "arthur-levine-known-for-harsh-critiques-of-teacher-preparation-programs-to-step-down",
+   "month": "2019-06",
+   "year": "2019",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -6207,6 +7812,16 @@
    "tier": "subjects",
    "matched": [
     "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/teacher-preparation-programs-again-have-a-choice-of-accreditors-but-should-they/2019/07",
+   "slug": "teacher-preparation-programs-again-have-a-choice-of-accreditors-but-should-they",
+   "month": "2019-07",
+   "year": "2019",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -6411,6 +8026,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-we-all-pay-the-price-for-bad-teacher-prep/2019/08",
+   "slug": "opinion-we-all-pay-the-price-for-bad-teacher-prep",
+   "month": "2019-08",
+   "year": "2019",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/concept-words-key-to-comprehension/2019/09",
    "slug": "concept-words-key-to-comprehension",
    "month": "2019-09",
@@ -6441,6 +8066,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-professional-development/2019/09",
+   "slug": "opinion-q-a-collections-professional-development",
+   "month": "2019-09",
+   "year": "2019",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-its-vital-to-focus-on-student-engagement/2019/09",
    "slug": "opinion-its-vital-to-focus-on-student-engagement",
    "month": "2019-09",
@@ -6458,6 +8093,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-teacher-education-needs-to-acknowledge-whiteness/2019/09",
+   "slug": "opinion-teacher-education-needs-to-acknowledge-whiteness",
+   "month": "2019-09",
+   "year": "2019",
+   "tier": "reading",
+   "matched": [
+    "teacher education"
    ]
   },
   {
@@ -6498,6 +8143,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/putting-the-professional-back-in-teacher-professional-development/2019/10",
+   "slug": "putting-the-professional-back-in-teacher-professional-development",
+   "month": "2019-10",
+   "year": "2019",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -6615,9 +8270,8 @@
    "slug": "schools-should-follow-the-science-of-reading-say-national-education-groups",
    "month": "2019-11",
    "year": "2019",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -6649,6 +8303,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-research-centers-leadership-professional-development-program-had-no-impact-why/2019/11",
+   "slug": "opinion-research-centers-leadership-professional-development-program-had-no-impact-why",
+   "month": "2019-11",
+   "year": "2019",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -6702,6 +8366,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/enrollment-in-teacher-preparation-programs-is-declining-fast-heres-what-the-data-show/2019/12",
+   "slug": "enrollment-in-teacher-preparation-programs-is-declining-fast-heres-what-the-data-show",
+   "month": "2019-12",
+   "year": "2019",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/data-how-reading-is-really-being-taught/2019/12",
    "slug": "data-how-reading-is-really-being-taught",
    "month": "2019-12",
@@ -6746,9 +8420,8 @@
    "slug": "will-the-science-of-reading-catch-on-in-teacher-prep",
    "month": "2019-12",
    "year": "2019",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -6808,9 +8481,8 @@
    "slug": "opinion-its-not-just-teachers-who-need-a-lesson-in-the-science-of-reading",
    "month": "2019-12",
    "year": "2019",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -6839,9 +8511,8 @@
    "slug": "quiz-yourself-how-much-do-you-know-about-the-science-of-reading",
    "month": "2020-01",
    "year": "2020",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -6870,9 +8541,8 @@
    "slug": "more-teacher-preparation-programs-are-teaching-the-science-of-reading-review-finds",
    "month": "2020-01",
    "year": "2020",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -6887,13 +8557,22 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/teaching-learning/state-chiefs-champion-science-of-reading-at-literacy-summit/2020/01",
-   "slug": "state-chiefs-champion-science-of-reading-at-literacy-summit",
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-prep-needs-more-focus-on-students-with-disabilities-report-says/2020/01",
+   "slug": "teacher-prep-needs-more-focus-on-students-with-disabilities-report-says",
    "month": "2020-01",
    "year": "2020",
    "tier": "reading",
    "matched": [
-    "reading",
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/state-chiefs-champion-science-of-reading-at-literacy-summit/2020/01",
+   "slug": "state-chiefs-champion-science-of-reading-at-literacy-summit",
+   "month": "2020-01",
+   "year": "2020",
+   "tier": "science_of_reading",
+   "matched": [
     "science of reading"
    ]
   },
@@ -6922,9 +8601,8 @@
    "slug": "teacher-preparation-programs-make-gains-in-the-science-of-reading-review-finds",
    "month": "2020-01",
    "year": "2020",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -7033,9 +8711,8 @@
    "slug": "tennessee-seeks-new-teacher-principal-requirements-in-science-of-reading",
    "month": "2020-02",
    "year": "2020",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -7164,9 +8841,8 @@
    "slug": "teachers-in-these-states-have-to-pass-a-rigorous-test-on-science-of-reading",
    "month": "2020-03",
    "year": "2020",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -7218,6 +8894,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/education-department-developing-vouchers-for-teacher-professional-development/2020/03",
+   "slug": "education-department-developing-vouchers-for-teacher-professional-development",
+   "month": "2020-03",
+   "year": "2020",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -7328,6 +9014,16 @@
    "tier": "subjects",
    "matched": [
     "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/khan-app-boosted-early-literacy-parent-teaching-in-small-trial/2020/05",
+   "slug": "khan-app-boosted-early-literacy-parent-teaching-in-small-trial",
+   "month": "2020-05",
+   "year": "2020",
+   "tier": "reading",
+   "matched": [
+    "early literacy"
    ]
   },
   {
@@ -7512,6 +9208,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-professional-development/2020/08",
+   "slug": "opinion-q-a-collections-professional-development",
+   "month": "2020-08",
+   "year": "2020",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/quiz-yourself-how-much-do-you-know-about-professional-development/2020/09",
+   "slug": "quiz-yourself-how-much-do-you-know-about-professional-development",
+   "month": "2020-09",
+   "year": "2020",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/technology/yet-another-online-learning-frustration-assessment-glitches/2020/09",
    "slug": "yet-another-online-learning-frustration-assessment-glitches",
    "month": "2020-09",
@@ -7572,6 +9288,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-before-we-can-have-anti-racist-classrooms-teacher-preparation-needs-an-overhaul/2020/09",
+   "slug": "opinion-before-we-can-have-anti-racist-classrooms-teacher-preparation-needs-an-overhaul",
+   "month": "2020-09",
+   "year": "2020",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/even-before-pandemic-national-test-finds-most-seniors-unready-for-college-reading-math/2020/10",
    "slug": "even-before-pandemic-national-test-finds-most-seniors-unready-for-college-reading-math",
    "month": "2020-10",
@@ -7609,6 +9335,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/what-do-principals-want-from-professional-development/2020/11",
+   "slug": "what-do-principals-want-from-professional-development",
+   "month": "2020-11",
+   "year": "2020",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -7816,10 +9552,29 @@
    "slug": "most-states-fail-to-measure-teachers-knowledge-of-the-science-of-reading-report-says",
    "month": "2021-03",
    "year": "2021",
+   "tier": "science_of_reading",
+   "matched": [
+    "science of reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/video-educators-wish-list-for-summer-professional-development/2021/04",
+   "slug": "video-educators-wish-list-for-summer-professional-development",
+   "month": "2021-04",
+   "year": "2021",
    "tier": "reading",
    "matched": [
-    "reading",
-    "science of reading"
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/professional-development-this-summer-what-teachers-and-principals-say-they-need/2021/04",
+   "slug": "professional-development-this-summer-what-teachers-and-principals-say-they-need",
+   "month": "2021-04",
+   "year": "2021",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -7834,13 +9589,32 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/teaching-learning/opinion-science-of-reading-advocates-have-a-messaging-problem/2021/05",
-   "slug": "opinion-science-of-reading-advocates-have-a-messaging-problem",
+   "source_url": "https://www.edweek.org/teaching-learning/remote-learning-is-changing-schools-teacher-preparation-programs-have-to-adjust/2021/05",
+   "slug": "remote-learning-is-changing-schools-teacher-preparation-programs-have-to-adjust",
    "month": "2021-05",
    "year": "2021",
    "tier": "reading",
    "matched": [
-    "reading",
+    "teacher preparation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/how-to-fix-7-fatal-flaws-in-tech-professional-development/2021/05",
+   "slug": "how-to-fix-7-fatal-flaws-in-tech-professional-development",
+   "month": "2021-05",
+   "year": "2021",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-science-of-reading-advocates-have-a-messaging-problem/2021/05",
+   "slug": "opinion-science-of-reading-advocates-have-a-messaging-problem",
+   "month": "2021-05",
+   "year": "2021",
+   "tier": "science_of_reading",
+   "matched": [
     "science of reading"
    ]
   },
@@ -7882,6 +9656,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/the-complicated-divisive-work-of-grading-teacher-preparation-programs/2021/06",
+   "slug": "the-complicated-divisive-work-of-grading-teacher-preparation-programs",
+   "month": "2021-06",
+   "year": "2021",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -8047,6 +9831,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-q-a-collections-professional-development/2021/08",
+   "slug": "opinion-q-a-collections-professional-development",
+   "month": "2021-08",
+   "year": "2021",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/video-students-and-school-boards-the-value-of-student-engagement/2021/09",
    "slug": "video-students-and-school-boards-the-value-of-student-engagement",
    "month": "2021-09",
@@ -8064,6 +9858,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/sel-for-principals-how-a-professional-development-program-serves-their-high-stress-needs/2021/09",
+   "slug": "sel-for-principals-how-a-professional-development-program-serves-their-high-stress-needs",
+   "month": "2021-09",
+   "year": "2021",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -8091,9 +9895,8 @@
    "slug": "opinion-the-science-of-reading-should-make-room-for-skepticism-just-not-for-ignorance",
    "month": "2021-09",
    "year": "2021",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8102,9 +9905,8 @@
    "slug": "popular-literacy-materials-get-science-of-reading-overhaul-but-will-teaching-change",
    "month": "2021-10",
    "year": "2021",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8113,10 +9915,39 @@
    "slug": "more-states-are-making-the-science-of-reading-a-policy-priority",
    "month": "2021-10",
    "year": "2021",
+   "tier": "science_of_reading",
+   "matched": [
+    "science of reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/video-where-texas-school-leaders-can-find-comprehensive-professional-development/2021/11",
+   "slug": "video-where-texas-school-leaders-can-find-comprehensive-professional-development",
+   "month": "2021-11",
+   "year": "2021",
    "tier": "reading",
    "matched": [
-    "reading",
-    "science of reading"
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/5-ways-for-principals-to-turn-crisis-into-professional-development/2021/11",
+   "slug": "5-ways-for-principals-to-turn-crisis-into-professional-development",
+   "month": "2021-11",
+   "year": "2021",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/what-school-and-district-leaders-get-want-and-need-from-professional-development/2021/11",
+   "slug": "what-school-and-district-leaders-get-want-and-need-from-professional-development",
+   "month": "2021-11",
+   "year": "2021",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -8260,13 +10091,42 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-professional-development-doesnt-have-to-be-boring-and-painful/2022/03",
+   "slug": "opinion-professional-development-doesnt-have-to-be-boring-and-painful",
+   "month": "2022-03",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-the-importance-of-learner-centered-professional-development/2022/03",
+   "slug": "opinion-the-importance-of-learner-centered-professional-development",
+   "month": "2022-03",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-want-successful-professional-development-try-promoting-curiosity/2022/03",
+   "slug": "opinion-want-successful-professional-development-try-promoting-curiosity",
+   "month": "2022-03",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/what-the-science-of-reading-should-look-like-for-english-learners-its-not-settled/2022/04",
    "slug": "what-the-science-of-reading-should-look-like-for-english-learners-its-not-settled",
    "month": "2022-04",
    "year": "2022",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8275,9 +10135,8 @@
    "slug": "the-science-of-reading-and-english-language-learners-what-the-research-says",
    "month": "2022-04",
    "year": "2022",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8312,6 +10171,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-teacher-prep-should-include-classroom-culture-training/2022/05",
+   "slug": "opinion-teacher-prep-should-include-classroom-culture-training",
+   "month": "2022-05",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-make-teacher-prep-practical-not-theoretical/2022/05",
+   "slug": "opinion-make-teacher-prep-practical-not-theoretical",
+   "month": "2022-05",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-reading-recovery-debate-is-polarizing/2022/05",
    "slug": "opinion-reading-recovery-debate-is-polarizing",
    "month": "2022-05",
@@ -8339,6 +10218,26 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/how-teacher-prep-programs-should-help-future-educators-adapt-to-crisis-and-change/2022/06",
+   "slug": "how-teacher-prep-programs-should-help-future-educators-adapt-to-crisis-and-change",
+   "month": "2022-06",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-how-to-build-your-own-professional-development/2022/06",
+   "slug": "opinion-how-to-build-your-own-professional-development",
+   "month": "2022-06",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -8386,9 +10285,8 @@
    "slug": "video-what-is-letrs-how-one-pd-program-is-dominating-science-of-reading-efforts",
    "month": "2022-07",
    "year": "2022",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8397,9 +10295,8 @@
    "slug": "which-states-have-passed-science-of-reading-laws-whats-in-them",
    "month": "2022-07",
    "year": "2022",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8408,9 +10305,8 @@
    "slug": "why-putting-the-science-of-reading-into-practice-is-so-challenging",
    "month": "2022-07",
    "year": "2022",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8449,9 +10345,8 @@
    "slug": "5-insights-on-getting-the-science-of-reading-into-classrooms",
    "month": "2022-07",
    "year": "2022",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8520,9 +10415,8 @@
    "slug": "opinion-when-the-science-of-reading-goes-too-far",
    "month": "2022-07",
    "year": "2022",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8547,6 +10441,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-6-myths-about-teacher-professional-development/2022/08",
+   "slug": "opinion-6-myths-about-teacher-professional-development",
+   "month": "2022-08",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/students-math-and-reading-plummet-erasing-years-of-gains-national-assessment-finds/2022/09",
    "slug": "students-math-and-reading-plummet-erasing-years-of-gains-national-assessment-finds",
    "month": "2022-09",
@@ -8561,9 +10465,8 @@
    "slug": "listen-a-principal-reflects-on-shifting-to-the-science-of-reading",
    "month": "2022-09",
    "year": "2022",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8575,6 +10478,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/education-professional-development-superpower-iste-and-ascd-set-to-merge/2022/09",
+   "slug": "education-professional-development-superpower-iste-and-ascd-set-to-merge",
+   "month": "2022-09",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-whats-the-best-professional-development-advice-teachers-and-students-have-their-say/2022/09",
+   "slug": "opinion-whats-the-best-professional-development-advice-teachers-and-students-have-their-say",
+   "month": "2022-09",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -8623,9 +10546,8 @@
    "slug": "states-should-recommend-better-science-of-reading-content-report-says",
    "month": "2022-10",
    "year": "2022",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8637,6 +10559,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/apprenticeships-are-the-new-frontier-of-teacher-preparation-heres-how-they-work/2022/10",
+   "slug": "apprenticeships-are-the-new-frontier-of-teacher-preparation-heres-how-they-work",
+   "month": "2022-10",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -8700,6 +10632,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/as-charter-schools-rise-teacher-prep-enrollment-falls-why/2022/10",
+   "slug": "as-charter-schools-rise-teacher-prep-enrollment-falls-why",
+   "month": "2022-10",
+   "year": "2022",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-rebooting-assessment-and-accountability-post-pandemic-what-now/2022/10",
    "slug": "opinion-rebooting-assessment-and-accountability-post-pandemic-what-now",
    "month": "2022-10",
@@ -8714,9 +10656,8 @@
    "slug": "nations-second-largest-school-system-plans-to-embrace-the-science-of-reading",
    "month": "2022-11",
    "year": "2022",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8845,9 +10786,8 @@
    "slug": "opinion-the-heavy-cost-of-ignoring-the-science-of-reading-for-teachers-and-students",
    "month": "2022-12",
    "year": "2022",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8866,9 +10806,8 @@
    "slug": "how-does-writing-fit-into-the-science-of-reading",
    "month": "2023-01",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8959,9 +10898,8 @@
    "slug": "what-is-background-knowledge-and-how-does-it-fit-into-the-science-of-reading",
    "month": "2023-01",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -8983,6 +10921,16 @@
    "tier": "subjects",
    "matched": [
     "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-prep-programs-miss-chances-to-build-teachers-content-knowledge-report-says/2023/02",
+   "slug": "teacher-prep-programs-miss-chances-to-build-teachers-content-knowledge-report-says",
+   "month": "2023-02",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -9026,13 +10974,23 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/students-early-literacy-skills-are-rebounding-see-what-the-data-show/2023/02",
+   "slug": "students-early-literacy-skills-are-rebounding-see-what-the-data-show",
+   "month": "2023-02",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "early literacy"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/professional-development-tips-for-supporting-english-learners/2023/02",
    "slug": "professional-development-tips-for-supporting-english-learners",
    "month": "2023-02",
    "year": "2023",
-   "tier": "subjects",
+   "tier": "reading",
    "matched": [
-    "english learners"
+    "professional development"
    ]
   },
   {
@@ -9040,9 +10998,8 @@
    "slug": "the-science-of-reading-will-be-a-big-topic-at-sxsw-edu-get-prepped-with-3-things-to-know",
    "month": "2023-02",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -9111,9 +11068,8 @@
    "slug": "why-some-teachers-unions-oppose-science-of-reading-legislation",
    "month": "2023-03",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -9142,9 +11098,9 @@
    "slug": "opinion-give-teachers-agency-to-create-their-own-professional-development-and-see-engagement-grow",
    "month": "2023-03",
    "year": "2023",
-   "tier": "subjects",
+   "tier": "reading",
    "matched": [
-    "engagement"
+    "professional development"
    ]
   },
   {
@@ -9162,9 +11118,8 @@
    "slug": "opinion-how-to-make-the-science-of-reading-work-for-teachers",
    "month": "2023-03",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -9289,6 +11244,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/early-literacy-laws-some-seem-to-work-better-than-others/2023/04",
+   "slug": "early-literacy-laws-some-seem-to-work-better-than-others",
+   "month": "2023-04",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "early literacy"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/3rd-grade-reading-retention-three-recent-developments/2023/04",
    "slug": "3rd-grade-reading-retention-three-recent-developments",
    "month": "2023-04",
@@ -9363,9 +11328,8 @@
    "slug": "4-more-states-pass-science-of-reading-mandates",
    "month": "2023-05",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -9500,6 +11464,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/where-teachers-say-professional-development-falls-short/2023/06",
+   "slug": "where-teachers-say-professional-development-falls-short",
+   "month": "2023-06",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/tiktok-teacher-prep-preservice-teachers-are-getting-inspiration-from-the-platform/2023/06",
+   "slug": "tiktok-teacher-prep-preservice-teachers-are-getting-inspiration-from-the-platform",
+   "month": "2023-06",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/technology/how-this-teacher-tapped-virtual-reality-to-pump-up-student-engagement/2023/06",
    "slug": "how-this-teacher-tapped-virtual-reality-to-pump-up-student-engagement",
    "month": "2023-06",
@@ -9590,13 +11574,22 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/teaching-learning/what-science-of-reading-laws-emphasize-and-what-they-omit/2023/07",
-   "slug": "what-science-of-reading-laws-emphasize-and-what-they-omit",
+   "source_url": "https://www.edweek.org/leadership/from-college-advising-to-teacher-preparation-affirmative-action-ruling-may-reshape-k-12/2023/07",
+   "slug": "from-college-advising-to-teacher-preparation-affirmative-action-ruling-may-reshape-k-12",
    "month": "2023-07",
    "year": "2023",
    "tier": "reading",
    "matched": [
-    "reading",
+    "teacher preparation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/what-science-of-reading-laws-emphasize-and-what-they-omit/2023/07",
+   "slug": "what-science-of-reading-laws-emphasize-and-what-they-omit",
+   "month": "2023-07",
+   "year": "2023",
+   "tier": "science_of_reading",
+   "matched": [
     "science of reading"
    ]
   },
@@ -9608,6 +11601,16 @@
    "tier": "subjects",
    "matched": [
     "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/teacher-professional-development-explained/2023/07",
+   "slug": "teacher-professional-development-explained",
+   "month": "2023-07",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -9635,9 +11638,8 @@
    "slug": "opinion-what-people-are-getting-wrong-about-the-science-of-reading",
    "month": "2023-07",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -9669,6 +11671,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/professional-development-that-matters-what-teachers-say-they-want/2023/08",
+   "slug": "professional-development-that-matters-what-teachers-say-they-want",
+   "month": "2023-08",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/what-teacher-preparation-enrollment-looks-like-in-charts/2023/08",
+   "slug": "what-teacher-preparation-enrollment-looks-like-in-charts",
+   "month": "2023-08",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
    ]
   },
   {
@@ -9769,6 +11791,16 @@
    "tier": "subjects",
    "matched": [
     "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/theres-still-no-consensus-on-accountability-for-teacher-prep/2023/09",
+   "slug": "theres-still-no-consensus-on-accountability-for-teacher-prep",
+   "month": "2023-09",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -9886,9 +11918,8 @@
    "slug": "with-moms-for-liberty-endorsement-science-of-reading-faces-more-political-controversy",
    "month": "2023-10",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -9897,9 +11928,8 @@
    "slug": "we-asked-educators-how-they-define-the-science-of-reading-heres-what-they-said",
    "month": "2023-10",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -9954,6 +11984,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/a-virtual-tutoring-program-boosted-early-literacy-skills-new-research-shows-how/2023/10",
+   "slug": "a-virtual-tutoring-program-boosted-early-literacy-skills-new-research-shows-how",
+   "month": "2023-10",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "early literacy"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-the-best-ways-to-make-content-more-accessible-to-english-learners/2023/10",
    "slug": "opinion-the-best-ways-to-make-content-more-accessible-to-english-learners",
    "month": "2023-10",
@@ -9971,6 +12011,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-what-do-educators-want-from-professional-development/2023/10",
+   "slug": "opinion-what-do-educators-want-from-professional-development",
+   "month": "2023-10",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -10014,6 +12064,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-teacher-prep-often-treats-classroom-management-as-an-afterthought-thats-a-huge-problem/2023/10",
+   "slug": "opinion-teacher-prep-often-treats-classroom-management-as-an-afterthought-thats-a-huge-problem",
+   "month": "2023-10",
+   "year": "2023",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/new-tool-to-evaluate-reading-programs-for-knowledge-building/2023/11",
    "slug": "new-tool-to-evaluate-reading-programs-for-knowledge-building",
    "month": "2023-11",
@@ -10028,9 +12088,8 @@
    "slug": "science-of-reading-and-english-learner-advocates-reach-common-ground",
    "month": "2023-11",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10039,9 +12098,8 @@
    "slug": "most-licensure-tests-are-weak-measures-of-teachers-science-of-reading-knowledge",
    "month": "2023-11",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10131,9 +12189,8 @@
    "slug": "science-of-reading-reforms-show-student-gains-in-california-study-finds",
    "month": "2023-12",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10172,9 +12229,8 @@
    "slug": "a-missing-link-in-the-science-of-reading-conversation",
    "month": "2023-12",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10223,9 +12279,8 @@
    "slug": "the-science-of-reading-in-2023-4-important-developments",
    "month": "2023-12",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10234,9 +12289,8 @@
    "slug": "reading-aloud-to-students-shouldnt-get-lost-in-shift-to-science-of-reading-teachers-say",
    "month": "2023-12",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10255,9 +12309,8 @@
    "slug": "opinion-is-the-science-of-reading-becoming-too-much-of-a-good-thing",
    "month": "2023-12",
    "year": "2023",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10362,6 +12415,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/teacher-preparation-explained-alternative-routes-enrollment-trends-and-more/2024/01",
+   "slug": "teacher-preparation-explained-alternative-routes-enrollment-trends-and-more",
+   "month": "2024-01",
+   "year": "2024",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/what-makes-a-strong-early-reading-law-not-everyone-agrees/2024/01",
    "slug": "what-makes-a-strong-early-reading-law-not-everyone-agrees",
    "month": "2024-01",
@@ -10406,9 +12469,8 @@
    "slug": "new-york-joins-the-science-of-reading-movement-offering-guidance-not-mandates",
    "month": "2024-01",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10417,9 +12479,8 @@
    "slug": "what-will-it-take-to-align-teacher-prep-to-the-science-of-reading-california-offers-clues",
    "month": "2024-01",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10438,9 +12499,8 @@
    "slug": "the-science-of-reading-in-2024-5-state-initiatives-to-watch",
    "month": "2024-01",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10489,9 +12549,8 @@
    "slug": "few-teachers-learn-about-science-of-reading-in-their-prep-programs-some-colleges-are-working-on-that",
    "month": "2024-02",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10500,9 +12559,8 @@
    "slug": "applying-the-science-of-reading-3-state-leaders-on-putting-policy-into-practice",
    "month": "2024-02",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10577,13 +12635,22 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/teaching-learning/the-science-of-reading-and-english-learners-3-takeaways-for-policy-and-classroom-practice/2024/03",
-   "slug": "the-science-of-reading-and-english-learners-3-takeaways-for-policy-and-classroom-practice",
+   "source_url": "https://www.edweek.org/teaching-learning/ai-is-coming-to-teacher-prep-heres-what-that-looks-like/2024/03",
+   "slug": "ai-is-coming-to-teacher-prep-heres-what-that-looks-like",
    "month": "2024-03",
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading",
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/the-science-of-reading-and-english-learners-3-takeaways-for-policy-and-classroom-practice/2024/03",
+   "slug": "the-science-of-reading-and-english-learners-3-takeaways-for-policy-and-classroom-practice",
+   "month": "2024-03",
+   "year": "2024",
+   "tier": "science_of_reading",
+   "matched": [
     "science of reading"
    ]
   },
@@ -10642,9 +12709,8 @@
    "slug": "for-now-california-wont-mandate-science-of-reading-heres-what-happened",
    "month": "2024-04",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10723,9 +12789,8 @@
    "slug": "the-key-parts-of-a-science-of-reading-transformation-according-to-one-state-chief",
    "month": "2024-05",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10750,13 +12815,32 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/leadership/principals-have-a-lead-role-in-the-science-of-reading-are-they-ready/2024/05",
-   "slug": "principals-have-a-lead-role-in-the-science-of-reading-are-they-ready",
+   "source_url": "https://www.edweek.org/teaching-learning/teachers-unions-are-starting-teacher-prep-programs-heres-what-to-know/2024/05",
+   "slug": "teachers-unions-are-starting-teacher-prep-programs-heres-what-to-know",
    "month": "2024-05",
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading",
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/states-have-restricted-teaching-on-social-justice-is-teacher-preparation-next/2024/05",
+   "slug": "states-have-restricted-teaching-on-social-justice-is-teacher-preparation-next",
+   "month": "2024-05",
+   "year": "2024",
+   "tier": "reading",
+   "matched": [
+    "teacher preparation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/principals-have-a-lead-role-in-the-science-of-reading-are-they-ready/2024/05",
+   "slug": "principals-have-a-lead-role-in-the-science-of-reading-are-they-ready",
+   "month": "2024-05",
+   "year": "2024",
+   "tier": "science_of_reading",
+   "matched": [
     "science of reading"
    ]
   },
@@ -10795,9 +12879,8 @@
    "slug": "leading-on-the-science-of-reading-principals-share-what-theyve-learned",
    "month": "2024-05",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10832,6 +12915,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-in-staff-professional-development-less-is-more/2024/05",
+   "slug": "opinion-in-staff-professional-development-less-is-more",
+   "month": "2024-05",
+   "year": "2024",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/opinion-how-winning-the-national-spelling-bee-prepared-me-for-high-school/2024/05",
    "slug": "opinion-how-winning-the-national-spelling-bee-prepared-me-for-high-school",
    "month": "2024-05",
@@ -10856,9 +12949,8 @@
    "slug": "the-behind-the-scenes-work-of-implementing-the-science-of-reading",
    "month": "2024-06",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10867,9 +12959,8 @@
    "slug": "science-of-reading-learning-walks-4-things-for-principals-to-look-for",
    "month": "2024-06",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -10878,9 +12969,8 @@
    "slug": "who-trains-the-trainers-in-the-science-of-reading",
    "month": "2024-06",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -11025,13 +13115,22 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/teaching-learning/teachers-online-sound-off-on-the-science-of-reading/2024/09",
-   "slug": "teachers-online-sound-off-on-the-science-of-reading",
+   "source_url": "https://www.edweek.org/teaching-learning/democrats-and-republicans-agree-teacher-prep-needs-to-change-but-how/2024/09",
+   "slug": "democrats-and-republicans-agree-teacher-prep-needs-to-change-but-how",
    "month": "2024-09",
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading",
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/teachers-online-sound-off-on-the-science-of-reading/2024/09",
+   "slug": "teachers-online-sound-off-on-the-science-of-reading",
+   "month": "2024-09",
+   "year": "2024",
+   "tier": "science_of_reading",
+   "matched": [
     "science of reading"
    ]
   },
@@ -11040,9 +13139,8 @@
    "slug": "how-the-largest-school-district-is-adjusting-to-the-science-of-reading",
    "month": "2024-09",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -11097,6 +13195,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/4-things-to-know-about-the-messy-landscape-of-grow-your-own-teacher-prep/2024/10",
+   "slug": "4-things-to-know-about-the-messy-landscape-of-grow-your-own-teacher-prep",
+   "month": "2024-10",
+   "year": "2024",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/reading-interventions-for-older-students-may-be-missing-a-key-component/2024/10",
    "slug": "reading-interventions-for-older-students-may-be-missing-a-key-component",
    "month": "2024-10",
@@ -11114,6 +13222,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-it-takes-a-village-to-design-the-best-professional-development/2024/10",
+   "slug": "opinion-it-takes-a-village-to-design-the-best-professional-development",
+   "month": "2024-10",
+   "year": "2024",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -11141,9 +13259,8 @@
    "slug": "how-this-teacher-prep-program-and-district-aligned-on-the-science-of-reading",
    "month": "2024-11",
    "year": "2024",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -11248,6 +13365,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/some-teacher-prep-programs-will-prioritize-foundational-math-skills-what-it-looks-like/2024/12",
+   "slug": "some-teacher-prep-programs-will-prioritize-foundational-math-skills-what-it-looks-like",
+   "month": "2024-12",
+   "year": "2024",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/technology/can-ai-improve-literacy-outcomes-for-english-learners/2024/12",
    "slug": "can-ai-improve-literacy-outcomes-for-english-learners",
    "month": "2024-12",
@@ -11268,6 +13395,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-student-loan-debt-is-an-overlooked-crisis-in-teacher-education/2024/12",
+   "slug": "opinion-student-loan-debt-is-an-overlooked-crisis-in-teacher-education",
+   "month": "2024-12",
+   "year": "2024",
+   "tier": "reading",
+   "matched": [
+    "teacher education"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/video-what-the-dismal-nations-report-card-means-for-reading-and-math/2025/01",
    "slug": "video-what-the-dismal-nations-report-card-means-for-reading-and-math",
    "month": "2025-01",
@@ -11278,13 +13415,22 @@
    ]
   },
   {
-   "source_url": "https://www.edweek.org/teaching-learning/does-teaching-sight-words-contradict-the-science-of-reading/2025/01",
-   "slug": "does-teaching-sight-words-contradict-the-science-of-reading",
+   "source_url": "https://www.edweek.org/leadership/5-tips-on-ai-professional-development-for-teachers/2025/01",
+   "slug": "5-tips-on-ai-professional-development-for-teachers",
    "month": "2025-01",
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading",
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/does-teaching-sight-words-contradict-the-science-of-reading/2025/01",
+   "slug": "does-teaching-sight-words-contradict-the-science-of-reading",
+   "month": "2025-01",
+   "year": "2025",
+   "tier": "science_of_reading",
+   "matched": [
     "science of reading"
    ]
   },
@@ -11394,9 +13540,8 @@
    "slug": "opinion-dont-blame-science-of-reading-for-low-scores",
    "month": "2025-02",
    "year": "2025",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -11441,6 +13586,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/teacher-prep-programs-sue-trump-to-get-their-funding-restored/2025/03",
+   "slug": "teacher-prep-programs-sue-trump-to-get-their-funding-restored",
+   "month": "2025-03",
+   "year": "2025",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/a-teacher-prep-conference-warned-against-mentioning-dei-presenters-pulled-out/2025/03",
+   "slug": "a-teacher-prep-conference-warned-against-mentioning-dei-presenters-pulled-out",
+   "month": "2025-03",
+   "year": "2025",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/trumps-cuts-to-ed-spending-will-hit-efforts-to-improve-reading-and-math-heres-how/2025/03",
    "slug": "trumps-cuts-to-ed-spending-will-hit-efforts-to-improve-reading-and-math-heres-how",
    "month": "2025-03",
@@ -11448,6 +13613,36 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/trump-admin-ordered-to-temporarily-restore-teacher-prep-grants-in-8-states/2025/03",
+   "slug": "trump-admin-ordered-to-temporarily-restore-teacher-prep-grants-in-8-states",
+   "month": "2025-03",
+   "year": "2025",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/judge-orders-trump-admin-to-restore-teacher-prep-grants-it-slashed/2025/03",
+   "slug": "judge-orders-trump-admin-to-restore-teacher-prep-grants-it-slashed",
+   "month": "2025-03",
+   "year": "2025",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/icymi-judge-orders-teacher-prep-grants-restored-and-other-trending-news-this-week/2025/03",
+   "slug": "icymi-judge-orders-teacher-prep-grants-restored-and-other-trending-news-this-week",
+   "month": "2025-03",
+   "year": "2025",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
@@ -11491,6 +13686,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/supreme-court-allows-trump-admin-to-end-teacher-prep-grants/2025/04",
+   "slug": "supreme-court-allows-trump-admin-to-end-teacher-prep-grants",
+   "month": "2025-04",
+   "year": "2025",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/why-some-math-teachers-dont-want-professional-development-on-ai/2025/04",
+   "slug": "why-some-math-teachers-dont-want-professional-development-on-ai",
+   "month": "2025-04",
+   "year": "2025",
+   "tier": "reading",
+   "matched": [
+    "professional development"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/is-math-teacher-prep-not-teaching-enough-of-the-basics/2025/04",
+   "slug": "is-math-teacher-prep-not-teaching-enough-of-the-basics",
+   "month": "2025-04",
+   "year": "2025",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/more-states-are-taking-aim-at-a-controversial-early-reading-method/2025/04",
    "slug": "more-states-are-taking-aim-at-a-controversial-early-reading-method",
    "month": "2025-04",
@@ -11515,9 +13740,8 @@
    "slug": "science-of-reading-advocates-underscore-its-not-just-about-phonics",
    "month": "2025-04",
    "year": "2025",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -11536,9 +13760,8 @@
    "slug": "opinion-bringing-the-science-of-reading-to-your-school-remember-this-one-thing",
    "month": "2025-04",
    "year": "2025",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -11627,9 +13850,8 @@
    "slug": "california-is-poised-to-pass-a-science-of-reading-law-after-a-long-tense-debate",
    "month": "2025-06",
    "year": "2025",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -11668,9 +13890,8 @@
    "slug": "which-state-is-about-to-pass-a-science-of-reading-law-take-this-weekly-quiz",
    "month": "2025-06",
    "year": "2025",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -11759,9 +13980,8 @@
    "slug": "a-good-deal-of-nostalgia-new-yorks-uneven-embrace-of-the-science-of-reading",
    "month": "2025-07",
    "year": "2025",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -11780,9 +14000,8 @@
    "slug": "trump-school-funding-freeze-has-some-districts-scrambling-to-save-science-of-reading-pd",
    "month": "2025-07",
    "year": "2025",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -11861,9 +14080,8 @@
    "slug": "how-the-science-of-reading-can-support-english-learners",
    "month": "2025-09",
    "year": "2025",
-   "tier": "reading",
+   "tier": "science_of_reading",
    "matched": [
-    "reading",
     "science of reading"
    ]
   },
@@ -11935,6 +14153,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/how-professional-development-bolstered-a-dual-language-program/2025/10",
+   "slug": "how-professional-development-bolstered-a-dual-language-program",
+   "month": "2025-10",
+   "year": "2025",
+   "tier": "reading",
+   "matched": [
+    "professional development"
    ]
   },
   {
@@ -12013,10 +14241,19 @@
    "slug": "how-one-district-approaches-the-science-of-reading-with-english-learners",
    "month": "2025-10",
    "year": "2025",
+   "tier": "science_of_reading",
+   "matched": [
+    "science of reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/is-spending-on-professional-development-keeping-pace/2025/10",
+   "slug": "is-spending-on-professional-development-keeping-pace",
+   "month": "2025-10",
+   "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading",
-    "science of reading"
+    "professional development"
    ]
   },
   {
@@ -12107,6 +14344,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/a-new-twist-in-the-legal-battle-over-trumps-cancellation-of-teacher-prep-grants/2025/11",
+   "slug": "a-new-twist-in-the-legal-battle-over-trumps-cancellation-of-teacher-prep-grants",
+   "month": "2025-11",
+   "year": "2025",
+   "tier": "reading",
+   "matched": [
+    "teacher prep"
    ]
   },
   {
