@@ -27,7 +27,7 @@ from atlas.common import (
 )
 
 CORPUS = "press"
-# Sampled evenly across time: 10 articles from each period (README 1.5).
+# Sampled evenly across time: 10 articles from each period (README 2.5).
 PERIODS = [
     ("2000-2004", "2000-01", "2004-12"),
     ("2005-2009", "2005-01", "2009-12"),
@@ -40,7 +40,7 @@ MIN_TEXT_CHARS = 2000
 CRAWL_DELAY = 10
 SITEMAP_INDEX = "https://www.edweek.org/sitemap.xml"
 NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-# README 1.4 search phrases, matched against the headline slug in each article URL.
+# README 2.4 search phrases, matched against the headline slug in each article URL.
 PHRASES = [
     "reading instruction", "early literacy", "science of reading",
     # National Reading Panel components

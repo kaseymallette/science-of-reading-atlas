@@ -1,4 +1,4 @@
-"""Language-model screening of judgment-based inclusion criteria (README 1.6)."""
+"""Language-model screening of judgment-based inclusion criteria (README 2.6)."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Shared helpers for document collection (README Section 1)."""
+"""Shared helpers for document collection (README Section 2)."""
 
 from __future__ import annotations
 
@@ -41,7 +41,7 @@ def now_iso() -> str:
 
 
 def normalize_url(url: str) -> str:
-    """Normalize a URL per README 1.5: https, lowercase host, no trailing slash,
+    """Normalize a URL per README 2.5: https, lowercase host, no trailing slash,
     no fragment, no tracking parameters."""
     url = url.strip()
     if url.lower().startswith("doi:"):

@@ -5,7 +5,7 @@ Usage:
     uv run src/collect_openalex.py inventory english_learners   # rebuild one group only
     uv run src/collect_openalex.py select      # screen in seeded order until 5 per group
 
-Implements README Sections 1.4-1.7 for the scholarly research corpus.
+Implements README Sections 2.4-2.7 for the scholarly research corpus.
 Optional env: OPENALEX_API_KEY. Required for `select`: OPENAI_API_KEY.
 """
 
@@ -35,7 +35,7 @@ FILTERS = (
     "primary_location.source.type:journal,authorships.institutions.country_code:us"
 )
 
-# Processed in this order (README 1.4 / 1.5).
+# Processed in this order (README 2.4 / 2.5).
 GROUPS = [
     ("phonemic_awareness", '"phonemic awareness"'),
     ("phonics", '"phonics"'),

@@ -6,84 +6,45 @@ A computational comparative analysis of the semantic representation of the scien
 
 How does the semantic representation of the major subject areas of the science of reading vary across different sources of information?
 
-## Setup
+## 1. Subject Areas
 
-### Requirements
+### 1.1 Theoretical Framework
 
-- Python 3.14
-- [uv](https://docs.astral.sh/uv/)
+The study uses a predefined taxonomy informed by two foundational research syntheses:
 
-On Apple Silicon Macs, use a native arm64 build of uv. An Intel (x86_64) build runs under Rosetta and installs packages for the wrong architecture. To check:
+- National Reading Panel (2000). [Teaching Children to Read](https://www.nichd.nih.gov/publications/pubs/nrp/Pages/report.aspx).
+- Duke and Cartwright (2021). [The Science of Reading Progresses: Communicating Advances Beyond the Simple View of Reading](https://doi.org/10.1002/rrq.411).
 
-```bash
-file "$(which uv)"
-```
+### 1.2 Subject Taxonomy
 
-To install uv:
+The taxonomy consists of 10 subject areas.
 
-```bash
-python3 -m pip install uv
-```
+| Subject Area | Category |
+|---|---|
+| Phonemic awareness | National Reading Panel |
+| Phonics | National Reading Panel |
+| Fluency | National Reading Panel |
+| Vocabulary | National Reading Panel |
+| Reading comprehension | National Reading Panel |
+| Oral language | Extended taxonomy |
+| Assessment | Extended taxonomy |
+| Motivation and engagement | Extended taxonomy |
+| Writing and spelling | Extended taxonomy |
+| Bilingual and English language learners | Extended taxonomy |
 
-### Installation
+### 1.3 Subject Representation
 
-```bash
-git clone https://github.com/kaseymallette/science-of-reading-atlas.git
-cd science-of-reading-atlas
-uv sync
-```
+Each subject area is represented by:
 
-`uv sync` creates `.venv` and installs the exact dependency versions pinned in `uv.lock`.
+- One subject name.
+- One domain-expert-authored definition.
+- Supporting scholarly references.
 
-### Environment Variables
+The subject definitions are established before semantic analysis.
 
-Copy the sample environment file and add your OpenAI API key:
+## 2. Data Collection
 
-```bash
-cp .env.example .env
-```
-
-`.env.example` lists the available settings. `.env` is gitignored, so keys are never committed.
-
-### Usage
-
-Scholarly research corpus:
-
-```bash
-uv run src/collect_openalex.py inventory
-uv run src/collect_openalex.py select
-```
-
-`inventory` runs the 10 OpenAlex searches and saves them to `data/inventory/scholarly/`. `select` screens candidates in seed-42 order and writes `data/manifest.csv`, `data/screening_log.csv`, and full-text PDFs to `data/raw/scholarly/`. Raw files are not committed to the repository.
-
-Scholarly articles retrieved through institutional access are listed in `data/manual_retrieval_list.csv`. Save each PDF to `data/manual/scholarly/` under its `save_as` name, then run:
-
-```bash
-uv run src/collect_openalex.py manual-ingest
-```
-
-Popular press corpus:
-
-```bash
-uv run src/collect_edweek.py sitemaps
-uv run src/collect_edweek.py inventory
-uv run src/collect_edweek.py select
-```
-
-`sitemaps` downloads Education Week's monthly sitemaps once (about 50 minutes, because of the 10-second crawl delay) and saves every article URL to `data/inventory/press/edweek_sitemap_urls.json`. `inventory` filters those URLs by headline phrase and saves `data/inventory/press/edweek.json`. `select` screens articles in seed-42 order and saves the original HTML to `data/raw/press/`.
-
-State legislation corpus:
-
-```bash
-uv run src/collect_legislation.py inventory
-uv run src/collect_legislation.py select
-```
-
-`inventory` downloads each state's enacted laws from the Shanker Institute database (about 9 minutes) and saves `data/inventory/legislation/shanker.json`. `select` screens each state's laws from most recent to oldest and saves the first eligible bill's PDF to `data/raw/legislation/`.
-
-## 1. Data Collection
-
-### 1.1 Corpora
+### 2.1 Corpora
 
 The study consists of four distinct document corpora, with 50 documents per corpus.
 
@@ -97,11 +58,11 @@ The study consists of four distinct document corpora, with 50 documents per corp
 
 The legislative and educational agency corpora will cover all 50 U.S. states, with one document per state per corpus. Washington, D.C., and U.S. territories are excluded.
 
-### 1.2 Temporal Scope
+### 2.2 Temporal Scope
 
 Documents published or enacted from January 1, 2000, onward.
 
-### 1.3 Inclusion Criteria
+### 2.3 Inclusion Criteria
 
 All documents must:
 
@@ -119,11 +80,11 @@ Corpus-specific inclusion and exclusion criteria:
 | State legislation | Enacted bills whose primary purpose is reading or literacy (including dyslexia bills), or that contain a named or substantive reading act or part (such as a "Reads Act"), even within a larger bill; reading provisions must apply to K–3 | Failed or pending bills; budget and appropriations bills that only fund programs; bills whose reading provisions are incidental |
 | State educational agencies | Official instructional standards, regulations, and literacy guidance | Unofficial third-party summaries |
 
-### 1.4 Search Strategy
+### 2.4 Search Strategy
 
 Popular press, state legislation, and state educational agency documents will be identified through broad searches concerning reading development and instruction, rather than searches for individual subject areas.
 
-Scholarly research articles will be identified through 10 search groups, one for each of the 10 subject areas in Section 2.2.
+Scholarly research articles will be identified through 10 search groups, one for each of the 10 subject areas in Section 1.2.
 
 All searches are run once, and the search date is recorded.
 
@@ -148,7 +109,7 @@ All searches are run once, and the search date is recorded.
 
 **State educational agencies (The Reading League Compass).** Each state's inventory consists of all documents listed for that state in The Reading League Compass.
 
-### 1.5 Document Selection
+### 2.5 Document Selection
 
 States are not randomly selected. Randomization applies only to scholarly research and popular press document selection.
 
@@ -156,14 +117,14 @@ Before sorting, source URLs are normalized: scholarly articles use their DOI URL
 
 Each search group (scholarly research) and each popular press period is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Each state's inventory (state legislation and state educational agencies) is sorted from most recent to oldest by enactment or publication date. Documents with the same year are ordered by sorting on normalized source URL and shuffling with `random.Random(42)`. Candidates are screened against the inclusion criteria in that order, without replacement, until the quota is filled:
 
-- Scholarly research: 5 eligible articles from each search group, for a total of 50. Search groups are processed in the order listed in Section 1.4. An article already screened in an earlier search group is not screened again; its earlier decision applies. Articles found by the bilingual and English language learners search are assigned only to that search group.
+- Scholarly research: 5 eligible articles from each search group, for a total of 50. Search groups are processed in the order listed in Section 2.4. An article already screened in an earlier search group is not screened again; its earlier decision applies. Articles found by the bilingual and English language learners search are assigned only to that search group.
 - Popular press: 10 eligible articles from each of five publication periods (2000–2004, 2005–2009, 2010–2014, 2015–2019, and 2020–2026), for a total of 50. Each period's inventory is sorted and shuffled separately.
 - State legislation: the most recent eligible enacted legislative document per state.
 - State educational agencies: the most recent eligible official educational agency document per state.
 
 Any state for which an eligible document cannot be obtained will be recorded. Documents from another state will not be substituted.
 
-### 1.6 Screening
+### 2.6 Screening
 
 Criteria that can be verified from source metadata (document type, language, date, open-access status, enactment status, and state) are checked automatically.
 
@@ -173,11 +134,11 @@ For popular press, accessible full text means the article page yields at least 2
 
 For state legislation, accessible full text means the bill text PDF linked in the Shanker database yields at least 1,000 characters of extractable text. Bills longer than 40,000 characters are screened on an excerpt: the first 4,000 characters plus every passage mentioning reading or literacy, each with six lines of context, capped at 40,000 characters.
 
-The remaining criteria (K–3 relevance, empirical versus review articles, and reported versus opinion articles) are screened by an OpenAI language model (`gpt-6.1-sol`, medium reasoning effort) against the inclusion criteria in Section 1.3. A document concerns K–3 reading if its primary focus is children in kindergarten through grade 3 or beginning readers. For empirical studies, participants and reading outcomes must be in prekindergarten through grade 3; studies that use early measures only to predict reading in grade 4 or later are excluded. Borderline documents are excluded.
+The remaining criteria (K–3 relevance, empirical versus review articles, and reported versus opinion articles) are screened by an OpenAI language model (`gpt-6.1-sol`, medium reasoning effort) against the inclusion criteria in Section 2.3. A document concerns K–3 reading if its primary focus is children in kindergarten through grade 3 or beginning readers. For empirical studies, participants and reading outcomes must be in prekindergarten through grade 3; studies that use early measures only to predict reading in grade 4 or later are excluded. Borderline documents are excluded.
 
 Every screening decision and its reason are recorded in a screening log. A random sample of 20 decisions is reviewed by the researcher.
 
-### 1.7 Metadata
+### 2.7 Metadata
 
 Each document will retain the following metadata:
 
@@ -190,42 +151,6 @@ Each document will retain the following metadata:
 - SHA-256 hash of the original downloaded file, calculated before preprocessing
 
 Downloaded source files are not redistributed in this repository. The SHA-256 hash identifies the exact file analyzed.
-
-## 2. Subject Areas
-
-### 2.1 Theoretical Framework
-
-The study uses a predefined taxonomy informed by two foundational research syntheses:
-
-- National Reading Panel (2000). [Teaching Children to Read](https://www.nichd.nih.gov/publications/pubs/nrp/Pages/report.aspx).
-- Duke and Cartwright (2021). [The Science of Reading Progresses: Communicating Advances Beyond the Simple View of Reading](https://doi.org/10.1002/rrq.411).
-
-### 2.2 Subject Taxonomy
-
-The taxonomy consists of 10 subject areas.
-
-| Subject Area | Category |
-|---|---|
-| Phonemic awareness | National Reading Panel |
-| Phonics | National Reading Panel |
-| Fluency | National Reading Panel |
-| Vocabulary | National Reading Panel |
-| Reading comprehension | National Reading Panel |
-| Oral language | Extended taxonomy |
-| Assessment | Extended taxonomy |
-| Motivation and engagement | Extended taxonomy |
-| Writing and spelling | Extended taxonomy |
-| Bilingual and English language learners | Extended taxonomy |
-
-### 2.3 Subject Representation
-
-Each subject area is represented by:
-
-- One subject name.
-- One domain-expert-authored definition.
-- Supporting scholarly references.
-
-The subject definitions are established before semantic analysis.
 
 ## 3. Text Processing
 
@@ -315,3 +240,78 @@ Cosine similarity measures semantic relatedness to the expert-defined subject ar
 ### 5.3 Output
 
 The pipeline produces a passage-level similarity matrix containing one row per passage and one similarity score per subject area, with passage identifiers linking each observation to its original document.
+
+## Setup
+
+### Requirements
+
+- Python 3.14
+- [uv](https://docs.astral.sh/uv/)
+
+On Apple Silicon Macs, use a native arm64 build of uv. An Intel (x86_64) build runs under Rosetta and installs packages for the wrong architecture. To check:
+
+```bash
+file "$(which uv)"
+```
+
+To install uv:
+
+```bash
+python3 -m pip install uv
+```
+
+### Installation
+
+```bash
+git clone https://github.com/kaseymallette/science-of-reading-atlas.git
+cd science-of-reading-atlas
+uv sync
+```
+
+`uv sync` creates `.venv` and installs the exact dependency versions pinned in `uv.lock`.
+
+### Environment Variables
+
+Copy the sample environment file and add your OpenAI API key:
+
+```bash
+cp .env.example .env
+```
+
+`.env.example` lists the available settings. `.env` is gitignored, so keys are never committed.
+
+### Usage
+
+Scholarly research corpus:
+
+```bash
+uv run src/collect_openalex.py inventory
+uv run src/collect_openalex.py select
+```
+
+`inventory` runs the 10 OpenAlex searches and saves them to `data/inventory/scholarly/`. `select` screens candidates in seed-42 order and writes `data/manifest.csv`, `data/screening_log.csv`, and full-text PDFs to `data/raw/scholarly/`. Raw files are not committed to the repository.
+
+Scholarly articles retrieved through institutional access are listed in `data/manual_retrieval_list.csv`. Save each PDF to `data/manual/scholarly/` under its `save_as` name, then run:
+
+```bash
+uv run src/collect_openalex.py manual-ingest
+```
+
+Popular press corpus:
+
+```bash
+uv run src/collect_edweek.py sitemaps
+uv run src/collect_edweek.py inventory
+uv run src/collect_edweek.py select
+```
+
+`sitemaps` downloads Education Week's monthly sitemaps once (about 50 minutes, because of the 10-second crawl delay) and saves every article URL to `data/inventory/press/edweek_sitemap_urls.json`. `inventory` filters those URLs by headline phrase and saves `data/inventory/press/edweek.json`. `select` screens articles in seed-42 order and saves the original HTML to `data/raw/press/`.
+
+State legislation corpus:
+
+```bash
+uv run src/collect_legislation.py inventory
+uv run src/collect_legislation.py select
+```
+
+`inventory` downloads each state's enacted laws from the Shanker Institute database (about 9 minutes) and saves `data/inventory/legislation/shanker.json`. `select` screens each state's laws from most recent to oldest and saves the first eligible bill's PDF to `data/raw/legislation/`.
