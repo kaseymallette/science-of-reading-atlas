@@ -112,7 +112,7 @@ def build_inventory() -> None:
     for urls in cache["months"].values():
         for url in urls:
             slug = slug_of(url)
-            matched = [p for p, s in patterns.items() if s in slug]
+            matched = [p for p, s in patterns.items() if f"-{s}-" in f"-{slug}-"]  # whole words
             if matched:
                 m = re.search(r"/(\d{4})/(\d{2})/?$", url)
                 records.append({
@@ -129,7 +129,7 @@ def build_inventory() -> None:
     INVENTORY.parent.mkdir(parents=True, exist_ok=True)
     INVENTORY.write_text(json.dumps({
         "corpus": CORPUS, "source": SITEMAP_INDEX, "phrases": PHRASES,
-        "match": "phrase in the headline slug of the article URL",
+        "match": "phrase as whole words in the headline slug of the article URL",
         "search_date": cache.get("fetched", now_iso()), "count": len(unique), "records": unique,
     }, indent=1))
     print(f"{len(unique)} articles in inventory")

@@ -30,7 +30,12 @@ CORPUS_RULES = {
     ),
     "press": (
         "It is a reported news article concerning reading instruction. Opinion pieces, "
-        "commentary, op-eds, letters, sponsored content, and advertisements are NOT eligible."
+        "commentary, op-eds, letters, sponsored content, and advertisements are NOT eligible. "
+        "For news articles, the K–3 condition is met if the article is mainly about reading "
+        "development or instruction in the early or elementary grades, or about beginning "
+        "readers; it need not name specific grades. Articles mainly about middle or high "
+        "school, adult literacy, or education politics without a focus on reading development "
+        "or instruction are NOT eligible."
     ),
     "legislation": (
         "It is an enacted bill that concerns reading or literacy. Enactment has already been "
