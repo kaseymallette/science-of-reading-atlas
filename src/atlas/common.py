@@ -151,7 +151,7 @@ def write_manifest(rows: list[dict]) -> None:
     with MANIFEST.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=MANIFEST_FIELDS)
         writer.writeheader()
-        writer.writerows({k: r.get(k, "") for k in MANIFEST_FIELDS} for r in rows)
+        writer.writerows({k: r.get(k, "") for k in MANIFEST_FIELDS} for r in sorted(rows, key=manifest_key))
 
 
 CORPUS_ORDER = {"LEG": 0, "SCH": 1, "PRS": 2, "AGY": 3}
@@ -165,4 +165,4 @@ def manifest_key(row: dict) -> tuple:
 def add_to_manifest(row: dict) -> None:
     """Add a row and keep the manifest grouped by corpus, in doc_id order."""
     rows = read_manifest() + [row]
-    write_manifest(sorted(rows, key=manifest_key))
+    write_manifest(rows)
