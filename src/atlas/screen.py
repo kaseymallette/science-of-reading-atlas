@@ -23,8 +23,9 @@ Borderline documents are NOT eligible. If you are unsure, answer not eligible.""
 CORPUS_RULES = {
     "scholarly": (
         "It is an empirical article (it reports original data collection or analysis). "
-        "Publication in a journal has already been verified from source metadata; do not "
-        "judge peer-review status. Editorials, dissertations, literature reviews, "
+        "Publication in a peer-reviewed journal (listed in the Directory of Open Access "
+        "Journals or as an OpenAlex core source) has already been verified from source metadata; do not judge peer-review "
+        "status from the text. Editorials, dissertations, literature reviews, "
         "meta-analyses, and conceptual or theoretical papers are NOT eligible. "
         "Studies conducted entirely outside the United States are NOT eligible. "
         "The study must be mainly about reading instruction or reading development in school "

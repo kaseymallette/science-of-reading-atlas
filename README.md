@@ -86,7 +86,7 @@ Scholarly research and popular press are searched the same way, in two tiers: (1
 
 All searches are run once, and the search date is recorded.
 
-**Scholarly research (OpenAlex).** Searches match titles and abstracts for each publication year from 2016 through 2025, combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary"`. The first tier is `"reading" OR "science of reading"`. The second tier is the same subject-area terms used for popular press, excluding articles that match the first tier: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Results are filtered to English-language, open-access journal articles with at least one author affiliated with a U.S. institution.
+**Scholarly research (OpenAlex).** Searches match titles and abstracts for each publication year from 2016 through 2025, combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary"`. The first tier is `"reading" OR "science of reading"`. The second tier is the same subject-area terms used for popular press, excluding articles that match the first tier: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Results are filtered to English-language, open-access journal articles with at least one author affiliated with a U.S. institution. Peer review is established from the journal: it must be listed in the Directory of Open Access Journals (DOAJ) or be an OpenAlex core source (journals meeting the CWTS Leiden criteria for peer-reviewed scholarly journals).
 
 **Popular press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against two tiers, and each headline belongs to the first tier it matches: (1) reading: `"reading"` or `"science of reading"`; (2) the ten subject areas: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Subject phrases that contain "reading" also match the first tier, which takes precedence. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
 
@@ -111,16 +111,16 @@ Scholarly research candidates per year and tier:
 
 | Year | Reading | Subject areas | Articles |
 |---|---|---|---|
-| 2016 | 69 | 58 | 5 |
-| 2017 | 59 | 55 | 5 |
-| 2018 | 68 | 62 | 5 |
-| 2019 | 72 | 69 | 5 |
-| 2020 | 55 | 59 | 5 |
-| 2021 | 60 | 81 | 5 |
-| 2022 | 60 | 95 | 5 |
-| 2023 | 59 | 99 | 5 |
-| 2024 | 66 | 83 | 5 |
-| 2025 | 78 | 107 | 5 |
+| 2016 | 68 | 58 | 5 |
+| 2017 | 58 | 53 | 5 |
+| 2018 | 66 | 59 | 5 |
+| 2019 | 65 | 64 | 5 |
+| 2020 | 54 | 58 | 5 |
+| 2021 | 57 | 81 | 5 |
+| 2022 | 58 | 84 | 5 |
+| 2023 | 58 | 94 | 5 |
+| 2024 | 62 | 81 | 5 |
+| 2025 | 70 | 99 | 5 |
 
 Popular press candidates per year and tier (opinion pieces, videos, and sponsored content removed):
 

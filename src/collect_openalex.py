@@ -36,6 +36,9 @@ FILTERS = (
     "type:article,language:en,from_publication_date:2000-01-01,is_oa:true,"
     "primary_location.source.type:journal,authorships.institutions.country_code:us"
 )
+# Peer review: the journal is listed in DOAJ or is an OpenAlex core source (CWTS).
+# OpenAlex cannot OR across fields, so each search runs once per list and is merged.
+PEER_REVIEW = ["primary_location.source.is_in_doaj:true", "primary_location.source.is_core:true"]
 
 # README 2.4-2.5: same design as the popular press corpus. Within each year, the reading
 # tier is screened first, then the subject-area tier (same words as collect_edweek.py).
@@ -77,8 +80,18 @@ def pdf_urls(work: dict) -> list[str]:
 
 
 def search(query: str, year: str) -> list[dict]:
+    works, seen = [], set()
+    for peer in PEER_REVIEW:
+        for w in _search(query, year, peer):
+            if w["id"] not in seen:
+                seen.add(w["id"])
+                works.append(w)
+    return works
+
+
+def _search(query: str, year: str, peer: str) -> list[dict]:
     params = {
-        "filter": f"title_and_abstract.search:{query},{FILTERS},publication_year:{year}",
+        "filter": f"title_and_abstract.search:{query},{FILTERS},{peer},publication_year:{year}",
         "per_page": 200,
         "page": 1,
         "select": SELECT_FIELDS,
@@ -124,6 +137,7 @@ def build_inventory() -> None:
     INVENTORY.parent.mkdir(parents=True, exist_ok=True)
     INVENTORY.write_text(json.dumps({
         "corpus": CORPUS, "years": YEARS, "tiers": dict(TIERS), "filters": FILTERS,
+        "peer_review": " OR ".join(PEER_REVIEW),
         "search_date": now_iso(), "count": len(records), "records": records,
     }, indent=1, ensure_ascii=False))
     print(f"{len(records)} records")
