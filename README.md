@@ -45,6 +45,42 @@ cp .env.example .env
 
 `.env.example` lists the available settings. `.env` is gitignored, so keys are never committed.
 
+### Usage
+
+Scholarly research corpus:
+
+```bash
+uv run src/collect_openalex.py inventory
+uv run src/collect_openalex.py select
+```
+
+`inventory` runs the 10 OpenAlex searches and saves them to `data/inventory/scholarly/`. `select` screens candidates in seed-42 order and writes `data/manifest.csv`, `data/screening_log.csv`, and full-text PDFs to `data/raw/scholarly/`. Raw files are not committed to the repository.
+
+Scholarly articles retrieved through institutional access are listed in `data/manual_retrieval_list.csv`. Save each PDF to `data/manual/scholarly/` under its `save_as` name, then run:
+
+```bash
+uv run src/collect_openalex.py manual-ingest
+```
+
+Popular press corpus:
+
+```bash
+uv run src/collect_edweek.py sitemaps
+uv run src/collect_edweek.py inventory
+uv run src/collect_edweek.py select
+```
+
+`sitemaps` downloads Education Week's monthly sitemaps once (about 50 minutes, because of the 10-second crawl delay) and saves every article URL to `data/inventory/press/edweek_sitemap_urls.json`. `inventory` filters those URLs by headline phrase and saves `data/inventory/press/edweek.json`. `select` screens articles in seed-42 order and saves the original HTML to `data/raw/press/`.
+
+State legislation corpus:
+
+```bash
+uv run src/collect_legislation.py inventory
+uv run src/collect_legislation.py select
+```
+
+`inventory` downloads each state's enacted laws from the Shanker Institute database (about 9 minutes) and saves `data/inventory/legislation/shanker.json`. `select` screens each state's laws from most recent to oldest and saves the first eligible bill's PDF to `data/raw/legislation/`.
+
 ## 1. Data Collection
 
 ### 1.1 Corpora
@@ -279,39 +315,3 @@ Cosine similarity measures semantic relatedness to the expert-defined subject ar
 ### 5.3 Output
 
 The pipeline produces a passage-level similarity matrix containing one row per passage and one similarity score per subject area, with passage identifiers linking each observation to its original document.
-
-## Usage
-
-Scholarly research corpus:
-
-```bash
-uv run src/collect_openalex.py inventory
-uv run src/collect_openalex.py select
-```
-
-`inventory` runs the 10 OpenAlex searches and saves them to `data/inventory/scholarly/`. `select` screens candidates in seed-42 order and writes `data/manifest.csv`, `data/screening_log.csv`, and full-text PDFs to `data/raw/scholarly/`. Raw files are not committed to the repository.
-
-Scholarly articles retrieved through institutional access are listed in `data/manual_retrieval_list.csv`. Save each PDF to `data/manual/scholarly/` under its `save_as` name, then run:
-
-```bash
-uv run src/collect_openalex.py manual-ingest
-```
-
-Popular press corpus:
-
-```bash
-uv run src/collect_edweek.py sitemaps
-uv run src/collect_edweek.py inventory
-uv run src/collect_edweek.py select
-```
-
-`sitemaps` downloads Education Week's monthly sitemaps once (about 50 minutes, because of the 10-second crawl delay) and saves every article URL to `data/inventory/press/edweek_sitemap_urls.json`. `inventory` filters those URLs by headline phrase and saves `data/inventory/press/edweek.json`. `select` screens articles in seed-42 order and saves the original HTML to `data/raw/press/`.
-
-State legislation corpus:
-
-```bash
-uv run src/collect_legislation.py inventory
-uv run src/collect_legislation.py select
-```
-
-`inventory` downloads each state's enacted laws from the Shanker Institute database (about 9 minutes) and saves `data/inventory/legislation/shanker.json`. `select` screens each state's laws from most recent to oldest and saves the first eligible bill's PDF to `data/raw/legislation/`.
