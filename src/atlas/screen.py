@@ -48,7 +48,8 @@ CORPUS_RULES = {
         "bilingual and English language learners. "
         "Studies mainly about developmental psychology, cognition, or "
         "general child development, in which reading is one outcome among others, are NOT "
-        "eligible."
+        "eligible. Neuroscience, brain-imaging, and genetics studies are NOT eligible, even "
+        "when reading is the main outcome."
     ),
     "press": (
         "It is a reported news article concerning reading instruction. Opinion pieces, "
