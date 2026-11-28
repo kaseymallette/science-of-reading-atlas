@@ -281,6 +281,129 @@ def reassign() -> None:
     write_manifest(out)
 
 
+MANUAL_DIR = RAW_DIR.parent / "manual" / CORPUS
+MANUAL_LIST = RAW_DIR.parent / "manual_retrieval_list.csv"
+SPARES = 2
+
+
+def manual_filename(url: str) -> str:
+    return re.sub(r"[^A-Za-z0-9.]+", "_", url.removeprefix("https://doi.org/")) + ".pdf"
+
+
+def manual_list() -> None:
+    """List articles for manual PDF retrieval: for each short group, candidates
+    excluded only for no retrievable PDF, in seed-42 order, whose title and
+    abstract pass screening. Lists the number missing plus SPARES per group."""
+    import csv
+    from atlas.screen import screen
+
+    log = [r for r in read_log() if r["corpus"] == CORPUS]
+    no_pdf = {(r["stratum"], r["source_url"]) for r in log
+              if r["criterion"] == "accessible full text" and not r["reason"].startswith("Reused")}
+    manifest = [r for r in read_manifest() if r["corpus"] == CORPUS]
+    selected = {r["source_url"] for r in manifest}
+    exclusive = exclusive_urls()
+    listed: set[str] = set()
+    rows = []
+    for slug, _ in GROUPS:
+        need = PER_GROUP - sum(1 for r in manifest if r["search_group"] == slug)
+        if need <= 0:
+            continue
+        inv = json.loads((INVENTORY_DIR / CORPUS / f"{slug}.json").read_text())
+        found = 0
+        for rank, rec in enumerate(seeded_order(inv["records"]), start=1):
+            if found >= need + SPARES:
+                break
+            url = rec["source_url"]
+            if (slug, url) not in no_pdf or url in selected or url in listed:
+                continue
+            if slug != EXCLUSIVE_GROUP and url in exclusive:
+                continue
+            if rec["abstract"]:
+                result = screen(CORPUS, rec["title"], "Abstract only:\n" + rec["abstract"])
+                if not result["eligible"]:
+                    print(f"{slug:24s} #{rank:<4d} skip (abstract): {result['criterion']}")
+                    continue
+                note = "abstract passed screening"
+            else:
+                note = "no abstract; not prescreened"
+            found += 1
+            listed.add(url)
+            rows.append({"group": slug, "needed": need, "order": found, "seed_rank": rank,
+                         "title": rec["title"], "link": url, "save_as": manual_filename(url),
+                         "note": note})
+            print(f"{slug:24s} #{rank:<4d} LIST {found}: {rec['title'][:60]}")
+        if found < need:
+            print(f"{slug:24s} only {found} listable for {need} needed")
+    with MANUAL_LIST.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["group", "needed", "order", "seed_rank", "title",
+                                          "link", "save_as", "note"])
+        w.writeheader()
+        w.writerows(rows)
+    MANUAL_DIR.mkdir(parents=True, exist_ok=True)
+    print(f"\n{len(rows)} articles -> {MANUAL_LIST.relative_to(ROOT)}; save PDFs to "
+          f"{MANUAL_DIR.relative_to(ROOT)}/")
+
+
+def manual_ingest() -> None:
+    """Screen manually retrieved PDFs (data/manual/scholarly/<save_as>) in list order
+    and select them until each group reaches PER_GROUP."""
+    import csv
+    from atlas.screen import screen
+
+    manifest = [r for r in read_manifest() if r["corpus"] == CORPUS]
+    selected = {r["source_url"] for r in manifest}
+    next_id = max((int(r["doc_id"].split("-")[1]) for r in manifest), default=0) + 1
+    records = {}
+    for slug, _ in GROUPS:
+        for rec in json.loads((INVENTORY_DIR / CORPUS / f"{slug}.json").read_text())["records"]:
+            records[(slug, rec["source_url"])] = rec
+    for item in csv.DictReader(MANUAL_LIST.open(encoding="utf-8")):
+        slug, url = item["group"], item["link"]
+        have = sum(1 for r in manifest if r["search_group"] == slug)
+        if have >= PER_GROUP or url in selected:
+            continue
+        path = MANUAL_DIR / item["save_as"]
+        if not path.exists():
+            print(f"{slug:24s} missing file: {item['save_as']}")
+            continue
+        content = path.read_bytes()
+        try:
+            with pymupdf.open(stream=content, filetype="pdf") as doc:
+                text = "\n".join(page.get_text() for page in doc)
+        except Exception:
+            text = ""
+        base = {"corpus": CORPUS, "stratum": slug, "rank": item["seed_rank"], "source_url": url,
+                "title": item["title"]}
+        if len(text.strip()) < MIN_TEXT_CHARS:
+            log_decision({**base, "decision": "exclude", "criterion": "accessible full text",
+                          "reason": "Institutional-access PDF has no extractable text.", "model": ""})
+            print(f"{slug:24s} exclude (no text): {item['title'][:55]}")
+            continue
+        rec = records.get((slug, url), {})
+        abstract = rec.get("abstract", "")
+        result = screen(CORPUS, item["title"], (abstract + "\n\n" + text) if abstract else text)
+        decision = "include" if result["eligible"] else "exclude"
+        log_decision({**base, "decision": decision, "criterion": result["criterion"],
+                      "reason": f"Institutional-access PDF. {result['reason']}",
+                      "model": result["model"]})
+        if not result["eligible"]:
+            print(f"{slug:24s} exclude: {result['criterion']}: {item['title'][:45]}")
+            continue
+        doc_id = f"SCH-{next_id:03d}"
+        dest = RAW_DIR / CORPUS / f"{doc_id}.pdf"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(content)
+        row = {"doc_id": doc_id, "title": item["title"], "corpus": CORPUS,
+               "date": rec.get("date", ""), "source_url": url, "state": "", "search_group": slug,
+               "file": str(dest.relative_to(ROOT)), "sha256": sha256_bytes(content)}
+        add_to_manifest(row)
+        manifest.append(row)
+        selected.add(url)
+        next_id += 1
+        print(f"{slug:24s} {have + 1}/{PER_GROUP}  {doc_id}  {item['title'][:55]}")
+
+
 def select() -> None:
     from atlas.screen import screen  # needs OPENAI_API_KEY
 
@@ -368,5 +491,9 @@ if __name__ == "__main__":
         select()
     elif cmd == "reassign":
         reassign()
+    elif cmd == "manual-list":
+        manual_list()
+    elif cmd == "manual-ingest":
+        manual_ingest()
     else:
         sys.exit(__doc__)
