@@ -154,5 +154,15 @@ def write_manifest(rows: list[dict]) -> None:
         writer.writerows({k: r.get(k, "") for k in MANIFEST_FIELDS} for r in rows)
 
 
+CORPUS_ORDER = {"SCH": 0, "PRS": 1, "LEG": 2, "AGY": 3}
+
+
+def manifest_key(row: dict) -> tuple:
+    prefix, _, num = row["doc_id"].partition("-")
+    return (CORPUS_ORDER.get(prefix, 9), prefix, int(num) if num.isdigit() else 0)
+
+
 def add_to_manifest(row: dict) -> None:
-    _append_csv(MANIFEST, MANIFEST_FIELDS, row)
+    """Add a row and keep the manifest grouped by corpus, in doc_id order."""
+    rows = read_manifest() + [row]
+    write_manifest(sorted(rows, key=manifest_key))
