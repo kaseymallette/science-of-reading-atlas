@@ -32,7 +32,7 @@ PER_YEAR = 5
 MIN_TEXT_CHARS = 5000
 API = "https://api.openalex.org/works"
 GRADES = ('(kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary" '
-          'OR elementary OR "K-3" OR "primary grades" OR "early grades" OR "early literacy" '
+          'OR "K-3" OR "primary grades" OR "early grades" OR "early literacy" '
           'OR "beginning readers" OR "young children" OR "struggling readers" '
           'OR "reading intervention" OR "reading interventions")')
 FILTERS = (
@@ -49,7 +49,9 @@ PEER_REVIEW = ["primary_location.source.is_in_doaj:true", "primary_location.sour
 SOR = '"science of reading"'
 TEACHER_ED = ["teacher preparation", "teacher education", "teacher knowledge",
               "professional development"]
-READING = "(" + " OR ".join(f'"{t}"' for t in ["reading", "early literacy", *TEACHER_ED]) + ")"
+# Teacher education terms count only together with reading or literacy.
+READING = ('("reading" OR "early literacy" OR ((' + " OR ".join(f'"{t}"' for t in TEACHER_ED)
+           + ') AND ("reading" OR "literacy")))')
 SUBJECT_TERMS = [
     "phonemic awareness", "phonics", "fluency", "reading fluency", "vocabulary",
     "vocabulary instruction", "comprehension", "reading comprehension", "oral language",

@@ -86,7 +86,7 @@ Scholarly research and popular press are searched the same way, in three tiers: 
 
 All searches are run once, and the search date is recorded.
 
-**Scholarly research (OpenAlex).** Searches match titles and abstracts for each publication year from 2016 through 2025. The first tier is `"science of reading"`, with no grade terms, because these articles rarely name grades; K–3 relevance is enforced at screening. The second and third tiers are combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary" OR elementary OR "K-3" OR "primary grades" OR "early grades" OR "early literacy" OR "beginning readers" OR "young children" OR "struggling readers" OR "reading intervention" OR "reading interventions"`. The second tier is `"reading"`, `"early literacy"`, or `"teacher preparation"`, `"teacher education"`, `"teacher knowledge"`, `"professional development"`. The third tier is the same subject-area terms used for popular press: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Results are filtered to English-language, open-access journal articles with at least one author affiliated with a U.S. institution. Peer review is established from the journal: it must be listed in the Directory of Open Access Journals (DOAJ) or be an OpenAlex core source (journals meeting the CWTS Leiden criteria for peer-reviewed scholarly journals).
+**Scholarly research (OpenAlex).** Searches match titles and abstracts for each publication year from 2016 through 2025. The first tier is `"science of reading"`, with no grade terms, because these articles rarely name grades; K–3 relevance is enforced at screening. The second and third tiers are combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary" OR "K-3" OR "primary grades" OR "early grades" OR "early literacy" OR "beginning readers" OR "young children" OR "struggling readers" OR "reading intervention" OR "reading interventions"`. The second tier is `"reading"`, `"early literacy"`, or a teacher education term (`"teacher preparation"`, `"teacher education"`, `"teacher knowledge"`, `"professional development"`) together with `"reading"` or `"literacy"`. The third tier is the same subject-area terms used for popular press: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Results are filtered to English-language, open-access journal articles with at least one author affiliated with a U.S. institution. Peer review is established from the journal: it must be listed in the Directory of Open Access Journals (DOAJ) or be an OpenAlex core source (journals meeting the CWTS Leiden criteria for peer-reviewed scholarly journals).
 
 **Popular press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against three tiers, and each headline belongs to the first tier it matches: (1) science of reading: `"science of reading"`; (2) reading: `"reading"`, `"early literacy"`, `"teacher preparation"`, `"teacher prep"`, `"teacher education"`, `"teacher knowledge"`, or `"professional development"`; (3) the ten subject areas: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Subject phrases that contain "reading" also match the first tier, which takes precedence. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
 
@@ -111,16 +111,16 @@ Scholarly research candidates per year and tier:
 
 | Year | Science of reading | Reading | Subject areas | Articles |
 |---|---|---|---|---|
-| 2016 | 1 | 202 | 237 | 5 |
-| 2017 | 1 | 191 | 270 | 5 |
-| 2018 | 1 | 212 | 279 | 5 |
-| 2019 | 0 | 213 | 342 | 5 |
-| 2020 | 4 | 201 | 311 | 5 |
-| 2021 | 8 | 236 | 383 | 5 |
-| 2022 | 4 | 246 | 388 | 5 |
-| 2023 | 7 | 262 | 444 | 5 |
-| 2024 | 12 | 306 | 419 | 5 |
-| 2025 | 29 | 328 | 429 | 5 |
+| 2016 | 1 | 122 | 175 | 5 |
+| 2017 | 1 | 109 | 196 | 5 |
+| 2018 | 1 | 127 | 194 | 5 |
+| 2019 | 0 | 123 | 239 | 5 |
+| 2020 | 4 | 107 | 221 | 5 |
+| 2021 | 8 | 137 | 280 | 5 |
+| 2022 | 4 | 128 | 307 | 5 |
+| 2023 | 7 | 138 | 314 | 5 |
+| 2024 | 12 | 142 | 281 | 5 |
+| 2025 | 29 | 158 | 298 | 5 |
 
 Popular press candidates per year and tier (opinion pieces, videos, and sponsored content removed):
 
