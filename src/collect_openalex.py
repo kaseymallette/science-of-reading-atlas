@@ -30,6 +30,7 @@ CORPUS = "scholarly"
 YEARS = [str(y) for y in range(2016, 2026)]
 PER_YEAR = 5
 MIN_TEXT_CHARS = 5000
+MIN_PAGES = 8  # excludes brief reports and short notes
 API = "https://api.openalex.org/works"
 GRADES = ('(kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary" '
           'OR "K-3" OR "primary grades" OR "early grades" OR "early literacy" '
@@ -302,6 +303,14 @@ def select(only_year: str | None = None, only_tier: str | None = None) -> None:
                 print("       exclude: no PDF", flush=True)
                 continue
             text, content = fetched
+            with pymupdf.open(stream=content, filetype="pdf") as doc:
+                pages = doc.page_count
+            if pages < MIN_PAGES:
+                log_decision({**base, "decision": "exclude", "criterion": "length",
+                              "reason": f"Article PDF has {pages} pages (minimum {MIN_PAGES}).",
+                              "model": ""})
+                print(f"       exclude: {pages} pages", flush=True)
+                continue
             snippet = (rec["abstract"] + "\n\n" + text) if rec["abstract"] else text
             result = screen(CORPUS, rec["title"], snippet)
             decision = "include" if result["eligible"] else "exclude"
