@@ -1,8 +1,8 @@
 """Scholarly research corpus: OpenAlex search, inventory, and seeded selection.
 
 Usage:
-    python src/collect_openalex.py inventory   # run the 10 searches, save inventories
-    python src/collect_openalex.py select      # screen in seeded order until 5 per group
+    uv run src/collect_openalex.py inventory   # run the 10 searches, save inventories
+    uv run src/collect_openalex.py select      # screen in seeded order until 5 per group
 
 Implements README Sections 1.4-1.7 for the scholarly research corpus.
 Optional env: OPENALEX_API_KEY. Required for `select`: OPENAI_API_KEY.
