@@ -1,0 +1,913 @@
+{
+ "corpus": "scholarly",
+ "search_group": "writing",
+ "search_term": "\"writing instruction\"",
+ "query": "\"writing instruction\" AND (kindergarten OR \"first grade\" OR \"second grade\" OR \"third grade\" OR \"early elementary\")",
+ "filters": "type:article,language:en,from_publication_date:2000-01-01,is_oa:true,primary_location.source.type:journal",
+ "search_date": "2026-11-28T06:22:25+00:00",
+ "count": 92,
+ "records": [
+  {
+   "source_url": "https://doi.org/10.1007/s11145-021-10211-z",
+   "openalex_id": "https://openalex.org/W3201995276",
+   "title": "Response to Intervention in first-grade writing instruction: a large-scale feasibility study",
+   "date": "2021-09-30",
+   "abstract": "Early failure to learn writing skills might go unnoticed and unremedied unless teachers adopt specific strategies for identifying and supporting students who learn at a slower pace. We implemented a Response to Intervention (RTI) program for teaching narrative writing. Over 18 months from start of primary school, 161 Spanish children received instruction in strategies for planning text and training in handwriting and spelling, and completed very regular narrative writing tasks. Data from these tasks were analysed to identify students at risk of falling behind. These students then completed additional, parent-supervised training tasks. During this training the quality of these students’ texts improved more rapidly than those of their peers. The resulting decrease in difference relative to peers, as measured by both regular narrative tasks and by post and follow-up measures, was sustained after additional training ceased. Interviews and questionnaires found good parent and teacher buy-in, with some caveats. Findings therefore indicate the feasibility and potential value of a RTI approach to teaching writing in single-teacher, full-range, first-grade classes.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11145-021-10211-z.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s10643-026-02207-7",
+   "openalex_id": "https://openalex.org/W7154158652",
+   "title": "A Pilot Study of Sentence Writing Instruction for a First Grader with a Learning Disability",
+   "date": "2026-04-13",
+   "abstract": "Sentence writing is a critical early writing skill (Kim et al., 2014) but is often overlooked in empirical literature (McMaster et al., 2018). The current pilot study evaluated the effect of a set of explicit sentence writing lessons on a first grader’s writing and identified the types of errors made before and during instruction. The participant was a 6-year-old white male with a learning disability. An exploratory AB single case design was used to detect and describe participant writing during baseline, intervention, and maintenance phases. A series of 12 sentence writing lessons were administered three times per week for four weeks. Lessons focused on writing complete, simple sentences with correct mechanics and incorporated a sentence planning page and a self-checklist. Results indicate the participant improved his capitalization and punctuation (Tau- U = 0.50) but not his sentence length or complexity. He primarily made punctuation errors and wrote incomplete sentences at baseline, both of which improved significantly after lessons were completed. Implications for future research and practical implications are discussed.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s10643-026-02207-7.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s11145-013-9441-8",
+   "openalex_id": "https://openalex.org/W2035673994",
+   "title": "Exploring the amount and type of writing instruction during language arts instruction in kindergarten classrooms",
+   "date": "2013-03-28",
+   "abstract": "",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s11145-025-10654-8",
+   "openalex_id": "https://openalex.org/W4409438806",
+   "title": "Typical writing instruction and practice: contributions to writing skills in kindergarten",
+   "date": "2025-04-14",
+   "abstract": "The present study aims to examine whether the amount and type of writing instruction (basic skills and composing process) and children’s writing practice (copying and generative writing) predict children’s writing achievement. Additionally, it investigates whether the relationship between writing instruction and practice and writing achievement depends on children’s entering skills in writing. The study included 78 kindergarten teachers and 449 kindergarten children from three states in the United States. Teachers were videotaped three times during the academic year (fall, winter, and spring). Assessments of children’s letter writing, spelling, and composition were conducted in the fall and again in the spring. Multilevel models showed that composing process instruction significantly predicted children’s spring letter writing when controlling for their fall skills. Similarly, copying practice significantly predicted children’s spring letter writing skills after accounting for their fall scores. However, the impact of the amount and type of writing instruction and practice did not depend on children’s initial writing skills. These findings highlight the importance of composing process instruction and copying practice in enhancing children’s letter writing skills.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11145-025-10654-8.pdf"
+   ]
+  },
+  {
+   "source_url": "https://openalex.org/W7216968142",
+   "openalex_id": "https://openalex.org/W7216968142",
+   "title": "Application of Scaffolding Techniques by Teachers in Narrative Writing Instruction for Third-Grade Students with Learning Difficulties",
+   "date": "2025-12-10",
+   "abstract": "Students with learning difficulties frequently encounter significant obstacles in producing narrative texts, particularly at the elementary level where foundational literacy skills are established. This qualitative case study examined how classroom and special education teachers applied scaffolding techniques during narrative writing instruction for three third-grade students with learning difficulties at an inclusive public elementary school in Blitar City, East Java, Indonesia. Data were collected through classroom observations across fourteen instructional sessions, semi-structured interviews with two participating teachers, and documentary analysis of student writing samples and instructional records. Thematic analysis following Miles, Huberman, and Saldaña (2014) revealed four principal scaffolding patterns in teachers' practice, namely verbal modeling through think-aloud strategies, graphic organizer-based structural scaffolding, graduated writing prompts aligned with individual zones of proximal development, and peer-mediated collaborative scaffolding. Teachers demonstrated adaptive calibration of support levels in response to observed student progress, although systematic documentation of scaffolding procedures remained limited. The findings indicated that multimodal and adaptively delivered scaffolding substantially enhanced the writing engagement and narrative output quality of students with learning difficulties. The study contributes to the emerging body of inclusive literacy research in Indonesian elementary education and offers practical implications for the design of differentiated writing instruction within inclusive classroom settings.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s10643-025-01931-w",
+   "openalex_id": "https://openalex.org/W4410463212",
+   "title": "Guided Play in the Kindergarten Classroom: One Teacher’s Inquiry into Scaffolding Play-Based Writing Instruction",
+   "date": "2025-05-17",
+   "abstract": "Research abounds regarding the need for young children’s access to authentic play experiences. Yet, while play is considered the main method of learning for young children, mainstream curricula often omit this mode and further perpetuate the artificial divide of play or learning. Guided play is a pedagogical approach in which teachers integrate a balance of child-led exploration alongside intentional scaffolding and targeted guidance. This method allows educators to support children’s agency while facilitating their play towards specific learning outcomes. However, along with challenges related to limited time and support, teachers face a lack of clear guidance on how to implement guided play in their classrooms and scaffold children’s learning within these environments. Supported by current research, this paper provides methods for incorporating writing instruction through guided play in four kindergarten classroom spaces. Materials and scaffolding strategies are discussed, along with a brief list of resources for each learning area. Finally, this paper concludes with recommendations for teachers who are beginning to incorporate guided play into their early years kindergarten classrooms.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s10643-025-01931-w.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1002/sce.70050",
+   "openalex_id": "https://openalex.org/W7124549512",
+   "title": "Expanding Possibilities for the Use of Writing Genres in Early Elementary Science: Investigating First‐Graders’ Multimodal Sequential Explanations",
+   "date": "2026-01-17",
+   "abstract": "This study investigates the outcomes of the implementation of a first grade unit incorporating multiple modes of representation and genre‐based pedagogy to support writing instruction in the genre of sequential explanations. At the end of a 6‐day unit investigating the structure and functions of carnivorous plants, 47 first graders completed a multimodal final assessment—a scaffold with drawing alongside text—that asked students to create a sequential explanation to show how Venus flytraps captured their prey. First graders' final assessments were analyzed using cross‐comparative analysis methods to explore how their choices of representation of the phenomenon (drawing vs. writing) supported their communication of their content understanding, as well as their understanding of the genre of sequential explanation. Our analysis shows evidence of three main findings: (1) first graders were able to use the multimodal scaffold to demonstrate their conceptual understanding of VFT structure and function; (2) the first grade students produced genre‐appropriate sequential explanations; and (3) first graders communicated complex and accurate information about how VFT plants capture their prey within a sequential explanation using both drawing and writing, but did not necessarily use the drawing as a direct scaffold for their writing. Findings highlight the need for additional research into the use of the teaching and learning cycle as a writing support with various genres in science, as well as the potential for multimodal scaffolds to support early elementary students to convey their understanding of science content knowledge.",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sce.70050"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1037/edu0000232",
+   "openalex_id": "https://openalex.org/W2782347086",
+   "title": "The type of writing instruction and practice matters: The direct and indirect effects of writing instruction and student practice on reading achievement.",
+   "date": "2018-05-01",
+   "abstract": "Previous research has demonstrated that writing instruction can support reading achievement (Graham & Hebert, 2011); however much of this work involved carefully designed interventions. In this study, we evaluated a conceptual framework of the direct and indirect effects of typical writing instruction and student writing practice on reading achievement in first grade. Fall reading, vocabulary, and writing data were collected from 391 students, and classroom writing instruction and student writing practice were observed in 50 classrooms. The effects of writing instruction on spring reading achievement were evaluated using a 2-level, fixed effects structural equation model. In a multiple mediator model, the total indirect effect of composing writing instruction through student writing practice on spring reading achievement was positive and statistically significant (β = .17, p = .029), with a modest effect of composing writing instruction mediated by generative writing practice (β = .15, p = .024). The final model explained 86% and 59% of the variability in spring reading achievement at the student and classroom levels, respectively. These results suggest that generative writing practice mediates the relationship between composing instruction and spring reading achievement. The results also highlight some potentially positive effects of typical writing instruction and student writing practice after controlling for reading instruction and fall reading achievement. (PsycINFO Database Record (c) 2018 APA, all rights reserved)",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.23917/ppd.v11i3.8121",
+   "openalex_id": "https://openalex.org/W4409099846",
+   "title": "From Stress to Confidence: A Self-Efficacy Approach to Reading and Writing Instruction for Pre-Service Kindergarten and Primary Educators",
+   "date": "2024-12-31",
+   "abstract": "This study investigated the role of self-efficacy in shaping reading and writing competencies among pre-service kindergarten and primary educators, with implications for pedagogical strategies to address skill deficiencies. Focusing on second-semester students enrolled in an English for Academic Purposes course, a cohort of 146 participants was randomly selected from a population of 274. Employing a mixed-methods approach—integrating quantitative surveys and quasi-experimental pre-post tests—the intervention incorporated self-selected reading materials aligned with individual comprehension levels, resulting in a 22.6% to 38.4% increase in confidence and reading engagement. Schema- and table-based instructional tasks demonstrated significant improvements in comprehension and motivation. Furthermore, mandating the integration of 3–5 academic references in writing assignments transformed students’ perceptions of literacy tasks from stress-inducing to intellectually valuable, yielding a 37% rise in positive attitudes and a 38.6% enhancement in self-efficacy. When extended to third-semester cohorts, structured lecturer guidance utilizing tabular frameworks was highlighted as a distinctive pedagogical feature",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.5901/mjss.2014.v5n10p363",
+   "openalex_id": "https://openalex.org/W2007741616",
+   "title": "Reading and Writing Instructions in the Foundation Phase Classrooms",
+   "date": "2014-07-01",
+   "abstract": "It is no news that reading problems plague our country South Africa; the media have informed us of this over and over again, recent reports on the high matric failure rate show that most children still cannot read and write and this tends to drag down the overall matric performance (Department of Basic Education 2010:30) (DBE). Little, if any, has examined teacher’s perspectives on the methods used for reading instruction at primary schools in these grades. This study is qualitative in nature and examined first grade teachers’ perspectives on teaching beginning reading in Setswana using different approaches: the traditional method, sentence method, Breakthrough to Setswana programme and Curriculum and Assessment Policy Statement (CAPS) approach. Data for this paper was collected from 4 different foundation phase schools in Brits District of North West Province in South Africa. The findings suggest that teachers felt differently about the different approaches of teaching beginning reading. Finally, teachers should also be supported by the Department of Basic Education in conducting investigation on teaching and learning in their classrooms. DOI: 10.5901/mjss.2014.v5n10p363",
+   "pdf_urls": [
+    "https://www.richtmann.org/journal/index.php/mjss/article/download/2900/2862"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1177/14687984231213475",
+   "openalex_id": "https://openalex.org/W4388749566",
+   "title": "Patterns in naturally occurring interactions in early writing instruction",
+   "date": "2023-11-17",
+   "abstract": "This article examines what happens when first grade students (age six) interact and talk with each other while writing individual texts. The data for the study comprises observations and video-recordings from 26 writing lessons in two different first grade classrooms in Norway. The study builds on sociocultural theories of writing that argue that writing is an activity that unfolds within writing communities in which each writer’s knowledge and skills have the potential to become a shared resource for the participants. The analysis found that students’ interactions can be grouped into five categories: copying, unsolicited advice, subteaching, mutual commenting and ignored initiatives. Within these different patterns of interaction, students seemed to explore and practice writing in varying ways; so it is therefore useful for teachers to be aware of what type of interaction is occurring. The findings indicate that students’ interaction elicits many benefits, as students are found to practice spelling, handwriting, and composing; use and develop their writing metalanguage; and experience being writers in a writing community. At the same time, interaction can make students socially vulnerable, and advice from peers can be too focused on correctness and can be unwelcome.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1111/bjep.12251",
+   "openalex_id": "https://openalex.org/W2898124571",
+   "title": "Effects of teaching planning strategies to first‐grade writers",
+   "date": "2018-10-26",
+   "abstract": "BACKGROUND: Traditionally writing instruction at the start of school has focused on developing students' ability to spell and handwrite. Teaching children explicit self-regulatory strategies for developing content and structure for their text has proved effective for students in later grades of primary (elementary) education. AIMS: The present study aims to determine whether first-grade students benefit from learning higher-level self-regulating strategies for explicit planning of content and structure. SAMPLE: Five mixed-ability Spanish first-grade classes were randomly assigned either to an experimental condition that received strategy-focused instruction (three classes, N = 62), or to a practice-matched control condition (two classes, N = 39). METHOD: Over 10, 50-min sessions, the intervention taught strategies for writing stories. Writing performance was assessed prior to intervention, immediately after intervention and 7 weeks post-intervention, in terms of both text features associated with written narratives and by holistic quality ratings. RESULTS: Students who received the intervention subsequently produced texts with better structure, coherence, and quality, and a larger number of features associated with narrative texts. These effects remained at follow-up and were not present in the control condition. CONCLUSION: Our findings indicate that teaching explicit strategies for planning text content and structure benefits young writers even when spelling and handwriting skills are not yet well established.",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjep.12251",
+    "http://irep.ntu.ac.uk/id/eprint/34861/1/12384_Torrance.pdf"
+   ]
+  },
+  {
+   "source_url": "https://openalex.org/W7220028226",
+   "openalex_id": "https://openalex.org/W7220028226",
+   "title": "LEARNING LOSS IN ONLINE WRITING INSTRUCTIONAL PROCESS",
+   "date": "2024-09-03",
+   "abstract": "This qualitative study focused on reporting online teaching and learning English writing and identifying the reasons beyond learning loss in the pandemic. It focused on 50 third-grade students, 4 English teachers, and 5 parents at an upper secondary school level in Sukabumi. They were selected purposively. The instruments used were questionnaires, observations, and interviews. The results revealed that online learning significantly changed the teaching preparation and process. Teachers and students had to adapt to new pedagogical approaches, from face-to-face to online classes. Effective online English learning requires well-structured, scheduled, and coordinated learning activities to enhance effectiveness. The pandemic posed challenges to online learning, including technological issues, a lack of discipline, and creative activities. English learners faced difficulties such as collaborative planning, accessibility issues, and multimedia resource use, whereas parents and teachers faced difficulties in supervising and managing work schedules and providing support. Online education had a significant impact on English learning, enhancing interaction through complicated materials and addressing the lack of face-to-face interaction and internet connectivity.",
+   "pdf_urls": [
+    "https://ejournal.uika-bogor.ac.id/index.php/ENGLISH/article/download/17526/5693"
+   ]
+  },
+  {
+   "source_url": "https://openalex.org/W2979197615",
+   "openalex_id": "https://openalex.org/W2979197615",
+   "title": "The Impact of External Audience on Second Graders' Writing Quality.",
+   "date": "2019-10-01",
+   "abstract": "The overarching purpose of writing is to communicate; as such, the intended audience is a critical consideration for writers. However, elementary school writing instruction commonly neglects the role of the audience. Typically, children are asked to compose a piece of text without a specific audience that is usually evaluated by the classroom teacher. Previous studies have found a relationship between audience specification and higher quality writing among older children; this study examines the impact of audience specification on young children’s writing. Using a within-subjects design, the study compared writing quality when second-grade students wrote for internal versus external audiences and found that children are more likely to produce higher quality writing when writing for an external audience than when writing for their teacher.",
+   "pdf_urls": [
+    "https://scholarworks.wmich.edu/cgi/viewcontent.cgi?article=3515&context=reading_horizons"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1080/19404476.2019.1565508",
+   "openalex_id": "https://openalex.org/W2912115099",
+   "title": "What Do Middle Grades Preservice Teachers Believe about Writing and Writing Instruction?",
+   "date": "2019-02-07",
+   "abstract": "After third grade, students’ motivation and enjoyment of writing begins to wane, and this trend continues through most of their education. Middle grade students especially need high-quality writing instruction; however, many teachers report feeling inadequately prepared to teach writing. To combat these issues, teacher preparation programs should understand how their preservice teachers feel about writing and teaching writing. The present study surveyed 150 middle grade preservice teachers to determine their self-efficacy beliefs about writing and writing instruction. Results indicate that preservice teachers valued writing, but did not feel confident with many specific aspects of writing instruction.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://openalex.org/W2147276519",
+   "openalex_id": "https://openalex.org/W2147276519",
+   "title": "Guided Writing Lessons: Second-Grade Students' Development of Strategic Behavior.",
+   "date": "2008-01-01",
+   "abstract": "This study describes intra-individual change in strategic behavior of five second-grade students during three months of guided writing instruction for informational text. Data sources included sequential coding of writing behavior from videotaped writing events and analytic assessment of writing products. Students’ development of self-scaffolding supported orchestration of attention across word, sentence, and text levels while writing was studied. Participants encountered challenges in the following linguistic resources: textual organization, degree of explicitness, and presentation of details through appropriate sentence structures.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1016/j.ecresq.2013.01.001",
+   "openalex_id": "https://openalex.org/W2006151888",
+   "title": "Language, literacy, attentional behaviors, and instructional quality predictors of written composition for first graders",
+   "date": "2013-07-01",
+   "abstract": "",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1016/j.compedu.2023.104755",
+   "openalex_id": "https://openalex.org/W4319970192",
+   "title": "Writing by hand or digitally in first grade: Effects on rate of learning to compose text",
+   "date": "2023-02-10",
+   "abstract": "In a natural experiment we compared development of writing composition skill in five Norwegian first-grade classes in which children (N = 90) learned to compose text by handwriting on paper and in five classes in which children (N = 91) learned by typing on a digital tablet using software that additionally provided read-back via text-to-speech synthesis. Children completed narrative composition probe tasks at five timepoints over eight months, writing in the modality in which they were learning. Students’ narratives were evaluated in terms of a range of text features capturing both transcription accuracy (spelling, spacing, punctuation), and syntactic and compositional sophistication. Statistical analysis was by Bayesian modelling allowing for robust inference in the presence or absence of a modality effect. Children showed improvement in text length, syntactic accuracy and complexity, and narrative sophistication. However, rate of improvement was unaffected by modality. Spelling and spacing, which were directly supported by read-back functionality, improved just in the handwriting condition, with better performance but no improvement in the digital condition. Our findings provide evidence against claims that either learning to write by hand or learning to write digitally (typing supported by text-to-speech) are inherently better for students’ learning of written composition, at least across their first year of writing instruction.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.5539/jel.v9n3p123",
+   "openalex_id": "https://openalex.org/W3033698510",
+   "title": "Cognitive Apprenticeship Learning Approach in K-8 Writing Instruction: A Case Study",
+   "date": "2020-05-28",
+   "abstract": "This article explains a mixed methods study utilizing multiple cases in which answers to the question of how cognitive learning theory can influence instruction that maintains the central role that teachers have in the classroom, responding to students’ learning needs as they work on authentic tasks. The researcher investigated the responses of teachers to training around a model of instruction incorporating cognitive learning theory. What emerged from the inquiry was a model of instruction based on cognitive apprenticeship titled Cognitive Apprenticeship Learning Approach (CALA). This paper outlines the analysis of CALA based on the fidelity of teachers implementing carefully constructed instruction to apprentice students in writing based on teacher observations and data on student writing after attending targeted professional development. The data were collected from a group of 132 classroom teachers spanning the grades of transitional kindergarten through eighth grade. One consistent finding is that instruction based on a lesson design that focuses on cognitive apprenticeship increases students’ ability to write in the early grades. The cross-case analysis revealed that teachers wanted to collaborate with peers or a coach so that it would be easier to write the lessons, and they would know which lessons were stronger than others. The analysis also revealed that teachers felt the CALA training increased their ability to teach writing and that their students’ writing had improved overall.",
+   "pdf_urls": [
+    "https://ccsenet.org/journal/index.php/jel/article/download/0/0/42886/44837"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.30997/jtdik.v12i1.18939",
+   "openalex_id": "https://openalex.org/W7122862788",
+   "title": "A Preliminary Diagnostic Study on Narrative Writing Skills of Third Grade Students",
+   "date": "2025-04-30",
+   "abstract": "This study aims to analyze the narrative writing skills of third-grade elementary students using an initial diagnostic approach. A descriptive qualitative method was employed, with data collected from 25 students through a writing task titled \"An Enjoyable Vacation.\" The analysis revealed that most students had not yet mastered a complete narrative structure, with only 24% able to write a fully developed story. Common issues included limited vocabulary, punctuation errors, and underdeveloped or clichéd story ideas. This research underscores the importance of diagnostic evaluation in designing adaptive, needs-based writing instruction. The findings suggest the necessity of a process-based approach to writing, along with explicit training in both language use and story structure.",
+   "pdf_urls": [
+    "https://ojs.unida.info/index.php/jtdik/article/download/18939/6952"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.5014/ajot.2014.011585",
+   "openalex_id": "https://openalex.org/W2030382425",
+   "title": "Effects of a Classroom-Embedded Occupational Therapist–Teacher Handwriting Program for First-Grade Students",
+   "date": "2014-11-01",
+   "abstract": "This study examined the effectiveness of Write Start, a handwriting and writing program cotaught by teachers and occupational therapists for first-grade children. Four classrooms (n = 80) received the Write Start program, and four (n = 58) received standard handwriting and writing instruction. Two teachers and an occupational therapist implemented the 24-session manualized program, which included station teaching and individualized supports. The program emphasized practice in small groups in which the coteaching team provided students with frequent feedback, encouraged self-evaluation, and facilitated peer modeling and peer evaluation. Students who completed the Write Start program improved more in handwriting legibility and speed than the group receiving standard instruction. Writing fluency and written composition were no different between groups at posttest; however, writing fluency was significantly higher for Write Start students at 6-mo follow-up. Write Start students with low legibility at baseline made significant improvements, suggesting that the program may benefit students at risk for handwriting and writing problems.",
+   "pdf_urls": [
+    "https://research.aota.org/ajot/article-pdf/68/6/690/32912/690.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.3389/fpsyg.2026.1982553",
+   "openalex_id": "https://openalex.org/W7225824409",
+   "title": "An impact assessment of a reading and writing instruction method in a socially vulnerable context",
+   "date": "2026-11-11",
+   "abstract": "Introduction: Educational neuroscience has contributed to a deeper understanding of learning processes by incorporating the sociocultural contexts in which they occur. By using some of the principles that are derived from educational neuroscience, the present study evaluates the impact of an early literacy program in Spanish, the Sophia Method, on preschool and first-grade students from socioeconomically vulnerable backgrounds. Methods: The approach adopted integrates the explicit teaching of linguistic, metalinguistic, and graphomotor skills, along with systematic and progressive instruction in reading and writing. A longitudinal quasi-experimental design was employed, featuring an intervention and a comparison group, with two repeated measurements over time. The total sample consisted of 280 Uruguayan students, evenly distributed by sex and drawn from eight schools. The variables assessed are grouped into five dimensions: phonological awareness, alphabetic principle, vocabulary, visomotor skills, and word reading and writing. Results and Discussion: Mixed-effects linear models and cumulative-link mixed ordinal logistic models showed higher adjusted posttest performance in the intervention condition across all three educational levels. For some outcome variables, the gains made by students participating in the intervention were higher for those starting at lower pretest performance. The findings contribute to the debate on the role of educational neuroscience in the design of culturally situated early literacy practices aimed at effectively improving educational outcomes, with special emphasis on the effective development of early literacy skills in Spanish.",
+   "pdf_urls": [
+    "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1982553/pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.29221/jce.2016.19.2.107",
+   "openalex_id": "https://openalex.org/W2903069326",
+   "title": "A Study on First Graders’ Writing Ability for Expository Texts",
+   "date": "2016-05-01",
+   "abstract": "This study focused on the writing ability and development issues related to the elementary students in their first semester. 256 students in Seoul and Jeonju individually chose a topic that they knew well among four categories, such as objects, animals, sports, and food, and wrote expository texts for 20 minutes. These written texts were analyzed quantitatively(numbers of syllables, syntactic words, t-units, and sentences) and qualitatively(contents, organizations, and expressions). In addition, the results of early literacy inventories, including dictation, reading ability and attitude(NRI), and writing attitude, were analyzed to identify the levels of development in literacy, the relations among early literacy variables, and the characteristics of students’ expository texts. First graders, in this study, produced 49 syllables(3 sentences) on average. Among the three dimensions in writing quality, content scores were higher than others. Variables in quantitative and qualitative dimensions in writing were highly related to others. However, correlation coefficients between early literacy variables(dictation, reading ability/attitude, and writing attitude), and writing ability for expository text were all low. The development gap between female and male students was identified across early literacy variables. Students’ expository texts were generally short, simple, and information-listed about a fixed topic. Some implications were suggested for writing instruction for first graders and further research based on the findings of this study.",
+   "pdf_urls": [
+    "http://www.ejce.org/download/download_pdf?pid=jce-19-2-107"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1111/bjep.12390",
+   "openalex_id": "https://openalex.org/W3109661496",
+   "title": "Child‐level factors affecting rate of learning to write in first grade",
+   "date": "2020-11-24",
+   "abstract": "BACKGROUND: Written composition requires handwriting, spelling, and text planning skills, all largely learned through school instruction. Students' rate of learning to compose text in their first months at school will depend, in part, on their literacy-related abilities at school start. These effects have not previously been explored. AIM: We aimed to establish the effects of various literacy-related abilities on the learning trajectory of first-grade students as they are taught to write. SAMPLE: 179 Spanish first-grade students (94 female, mean age 6.1 years) writing 3,512 texts. METHOD: Students were assessed at start of school for spelling, transcription fluency, letter knowledge, phonological awareness, handwriting accuracy, word reading, and non-verbal reasoning. They were then taught under a curriculum that included researcher-designed instruction in handwriting, spelling, and ideation. Students' composition performance was probed at very regular intervals over their first 13 weeks at school. RESULTS: Controlling for age, overall performance was predicted by spelling, transcription fluency, handwriting accuracy, word reading, and non-verbal reasoning. Most students showed rapid initial improvement, but then much slower learning. Weak spellers (and to a lesser extent less fluent hand-writers) showed weaker initial performance, but then steady improvement across the study period. CONCLUSION: Transcription ability at school entry affects response to writing instruction.",
+   "pdf_urls": [
+    "https://bpspsychub.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjep.12390",
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjep.12390",
+    "http://irep.ntu.ac.uk/id/eprint/41963/1/1390438_a1378_Torrance.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.15858/engtea.67.3.201209.147",
+   "openalex_id": "https://openalex.org/W2329981971",
+   "title": "The Effectiveness of Genre-Based L2 Writing Instruction on Korean Middle School Students’ Writing Ability",
+   "date": "2012-09-01",
+   "abstract": "This study aims to examine the effectiveness of genre-based in-class L2 writing instruction on Korean middle school students’ writing ability and their perception change toward L2 writing. The research was conducted with 595 middle school students in the third grade from two co-ed schools in Gwangju Metropolitan City, Korea. Five sessions of writing instruction using a diary genre over five weeks were provided to an experimental group, while no explicit writing instruction was provided to a control group. The experimental group was exposed to 13 writing sample texts, analyzed and identified the characteristics of the target genre, and then constructed a diary text in collaboration with their peers. Following the treatment, both groups were required to write a diary entry in 40 minutes and the students’ writings were rated on content, organization, and language use. The results showed that only the experimental group, provided with explicit genre-based L2 writing instruction, showed statistically significant improvement in each category in the post-test. In addition, a set of questionnaires and interview data revealed that the participants’ attitudes and perceptions toward L2 writing were positively affected.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.14689/enad.31.1608",
+   "openalex_id": "https://openalex.org/W4284896009",
+   "title": "A Qualitative Study on Primary School First Grade Turkish Course Curriculum",
+   "date": "2022-06-10",
+   "abstract": "This study aims to identify the views of classroom teachers about primary school first-grade Turkish course curriculum implemented in the 2018-2019 education year and explore teachers' practices in the process of the instruction of first reading and writing. The interview part of the study included five teachers who taught first-grade students in Kayseri in the 2018-2019 education year. The observation part of the study had one classroom teacher who instructed first-grade students. Data were collected through semi-structured interviews and observation forms. The data were analyzed using content analysis methods. The analysis results of the interviews regarding the implementation of the curriculum indicated that the teachers found their knowledge about the curriculum insufficient, and they had difficulties in implementing the curriculum. Classroom observations showed that the Teacher performed reading and writing instruction through various activities related to letter, syllable, word, and sentence instruction. The Teacher was found to take individual differences into account while he approached students, managed the lesson, and instructed the course. Teachers should be provided with efficient and comprehensive training about the revised Turkish course curriculum.",
+   "pdf_urls": [
+    "https://enadonline.com/index.php/enad/article/download/1608/836"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s11145-021-10193-y",
+   "openalex_id": "https://openalex.org/W3186775886",
+   "title": "Exploring kindergarten teachers’ classroom practices and beliefs in writing",
+   "date": "2021-07-22",
+   "abstract": "",
+   "pdf_urls": [
+    "https://tigerprints.clemson.edu/cgi/viewcontent.cgi?article=1078&context=eugene_pubs"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.12928/fundadikdas.v8i3.14798",
+   "openalex_id": "https://openalex.org/W7218904037",
+   "title": "Mapping global trends in early literacy development research for third-grade primary school students: a bibliometric analysis",
+   "date": "2025-11-18",
+   "abstract": "This study aims to analyze the development and research trends of early reading and writing instruction for third-grade primary school students through a bibliometric approach. The research is grounded in the urgency to strengthen early literacy as the foundation of lifelong learning, as international assessments such as PIRLS 2021 show that Indonesian students’ reading comprehension remains below the global average. Using a quantitative descriptive design with bibliometric analysis, 141 relevant articles published between 2016 and 2025 were retrieved from the Scopus database. VOSviewer was used to visualize publication trends, author productivity, and keyword co-occurrence networks. The findings indicate a steady increase in research productivity since 2020, reflecting growing global attention to foundational literacy. Keyword mapping revealed four dominant thematic clusters: (1) basic literacy and reading–writing instruction; (2) instructional interventions and reading comprehension; (3) language development and phonological awareness; and (4) emerging empirical and evidence-based studies. These patterns signify a conceptual shift from descriptive studies toward more systematic, data-driven approaches. The scientific contribution of this study lies in providing the first comprehensive global mapping specifically focused on early reading and writing research for third-grade students, identifying thematic structures, revealing research gaps, and offering a replicable bibliometric framework for future literacy studies. Additionally, the findings provide evidence-based insights that can inform literacy policy development and strengthen instructional practices in Indonesia's primary education context.",
+   "pdf_urls": [
+    "http://journal2.uad.ac.id/index.php/fundadikdas/article/download/14798/6188"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s10212-010-0039-0",
+   "openalex_id": "https://openalex.org/W2064156082",
+   "title": "Phonological awareness in kindergarten: a field study in Luxembourgish schools",
+   "date": "2010-07-27",
+   "abstract": "",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s10643-025-02094-4",
+   "openalex_id": "https://openalex.org/W7125528841",
+   "title": "Understanding First Graders’ Agency during Writing through Student Self-Perceptions and Actions",
+   "date": "2026-01-23",
+   "abstract": "Learning to write is a critical aspect of early literacy learning, however, there is a need to better understand the complexities of writing instruction and growth in the early grades. Generative or compositional writing has been studied less frequently in early-grade research than transcriptional skills (i.e., handwriting, spelling, punctuation, grammar). The purpose of this study was to gain insight into possibilities for young writers’ development related to generative writing processes and to better understand student agency during writing in an early-grade context. Utilizing an instrumental case study approach, 10 observations were conducted during writing sessions in one first-grade classroom to examine students’ actions and generative writing opportunities. From a sociocultural perspective, five focal students’ actions and experiences were studied closely and used to elucidate student agency in the first-grade classroom context. Findings show that the teacher played a significant role in the agentic and generative writing opportunities (i.e., autonomous production of text) of their students and that the first graders were able to write generatively early in the school year. Descriptive scenarios reveal the students’ enactment of positional, motivational, and dispositional agency and the highly nuanced, idiosyncratic nature of agency. Our findings add to the existing literature by providing examples of first-grade students engaging in generative writing processes, making decisions about the physical environment, writing materials, and interactions with others, providing insight into how students might develop individual agentic dispositions and writer identities in the early grades.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s10643-025-02094-4.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.36526/sosioedukasi.v14i4.6564",
+   "openalex_id": "https://openalex.org/W7139123323",
+   "title": "EXPLORING TEACHERS’ EXPERIENCES IN IMPLEMENTING VISUAL LITERACY-BASED LEARNING MEDIA IN EARLY ELEMENTARY WRITING LESSON: A CASE STUDY",
+   "date": "2025-11-25",
+   "abstract": "This study explores teachers' experiences in implementing visual literacy-based learning media in early elementary writing lessons. The purpose is to examine the impact of these media on student motivation, writing engagement, and learning outcomes. Using a qualitative case study approach, the research was conducted in a second-grade classroom, where teachers integrated visual literacy into writing instruction. The findings indicate that visual literacy-based media significantly enhanced students’ motivation and engagement in writing activities. Teachers reported that the media facilitated active participation and improved students’ ability to organize ideas and express thoughts through writing. The study concludes that visual literacy-based learning media is an effective tool for fostering creativity, critical thinking, and communication skills, contributing to a more interactive and engaging writing experience for young learners.",
+   "pdf_urls": [
+    "https://ejournal.unibabwi.ac.id/index.php/sosioedukasi/article/download/6564/3983"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.4018/ijopcd.394331",
+   "openalex_id": "https://openalex.org/W4416581407",
+   "title": "Integration of Information Technology in Educational Practices: An Action-Narrative Study on Technology Use for Reading and Writing Instruction in Primary Education",
+   "date": "2025-11-24",
+   "abstract": "In this research, action-narrative inquiry was utilized to examine the integration of information technology within a primary educational setting. The study focused on the utilization of the Planets of Tomorrow educational platform by a teacher in her instructional practices. It examined the strategies employed to introduce students to the platform and the techniques used to enhance their reading and writing proficiencies. The study was conducted at an elementary school in northern Taiwan, with one teacher and 28 first-grade students. The educational environment was elucidated through four dialogue dimensions: internal dialogues, dialogues with the platform development team, dialogues with parents of students, and dialogues with the research team. Examination of the data revealed a three-phase process of technology integration and provided recommendations for future research efforts on integrating technology into Chinese language learning.",
+   "pdf_urls": [
+    "https://www.igi-global.com/ViewTitle.aspx?TitleId=394331&isxn=9798337316116"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.46244/jeulame.v1i2.3965",
+   "openalex_id": "https://openalex.org/W7238854112",
+   "title": "THE EFFECT OF THE DICTATION METHOD ON IMPROVING STUDENT LEARNING ACTIVENESS IN WRITING INSTRUCTION FOR GRADE 1 STUDENTS AT MI PUI HEGARMANAH",
+   "date": "2026-08-31",
+   "abstract": "The limited activity and beginning writing skills of Grade 1 students are often caused by the repetitive use of the same teaching methods. At MI PUI Hegarmanah, the main challenge arises from students' transition from kindergarten to elementary school, which requires motor stimulation and greater attention through interactive activities. This study aims to examine whether the use of the dictation (imlak) method has a significant effect on improving student learning activity in Indonesian language lessons, particularly in writing. The study applies a quantitative approach with a Pre-experimental Design in the form of a One-Group Pretest-Posttest Design. The research subjects comprised all Grade 1 students at MI PUI Hegarmanah. The data collection instruments consisted of a student activity observation sheet and a writing test. The data were analyzed using a t-test to assess the difference in means before and after the treatment. The analysis showed that the average score of student learning activeness increased from the \"Fair\" category to the \"Good\" or \"Very Good\" category after the dictation method was applied. The hypothesis test also yielded a significance value (2-tailed) of < 0.05, indicating that the dictation method has a significant positive impact on student participation. Students were more focused, more enthusiastic in responding to speech sounds, and quicker at transcribing speech sounds into written symbols. The modeling method proved effective in improving the learning activity and writing ability of Grade 1 students at MI PUI Hegarmanah. This approach is recommended to be applied with variations so that the early writing learning process becomes more engaging and enjoyable for students.",
+   "pdf_urls": [
+    "https://ejournal.bbg.ac.id/index.php/jeulame/article/download/3965/2083"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s10643-025-01950-7",
+   "openalex_id": "https://openalex.org/W4412924802",
+   "title": "Interactive Writing in a First Grade Classroom as a Venue for Teaching Early Concepts of Print and Expanding Oral Language",
+   "date": "2025-07-25",
+   "abstract": "The purpose of the current study was to determine the effects of interactive writing instruction on first grade students’ oral language, concepts about print knowledge, and phonemic awareness knowledge. We explored how the classroom teacher facilitated interactive writing lessons and how she perceived the instructional strategy. We employed a concurrent mixed methods study design, and by analyzing 16 children’s knowledge of early literacy concepts, interactive writing lesson videos and transcripts, and a teacher interview transcript, we addressed the research questions. The statistically significant difference in scores from pre- to post- interactive writing intervention showed the children were using more standard sentence structures, speaking in complete sentences, and engaging more in conversations. As indicated by the statistically significant difference in scores from the Concepts About Print pre- to post-test, students developed an understanding of directionality, simple punctuation, and word boundaries. Interactive writing is an instructional strategy that, when used regularly in primary grade classrooms, can be a powerful method of teaching foundational literacy skills.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s10643-025-01950-7.pdf"
+   ]
+  },
+  {
+   "source_url": "https://openalex.org/W2776700228",
+   "openalex_id": "https://openalex.org/W2776700228",
+   "title": "Self-Selected vs. Assigned Writing Topics: The Effects Topics Have on First Graders' Writing Performance",
+   "date": "2001-01-01",
+   "abstract": "When asked about early writing experiences in school, many adults have memories of writing papers on topics such as “What I Want to Learn in School This Year” or “My Favorite Trip.” The teacher probably thought that if the topic was of interest to her students, they would become motivated to write. In essence, the purpose for writing most often comes from the teacher, and not the students. Rarely are students allowed to choose their own topics for writing assignments. The focus of writing instruction is usually, therefore, is teacher-centered rather than child-centered. It has historically been the child's task to ascertain just what the teacher wants in a writing piece.",
+   "pdf_urls": [
+    "https://csuepress.columbusstate.edu/cgi/viewcontent.cgi?article=1087&context=pil"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.30605/cjpe.9.4.2026.9632",
+   "openalex_id": "https://openalex.org/W7220729984",
+   "title": "Development and Evaluation of a Visual Scaffolding-Based Pop-Up Book for Sentence-Writing Instruction among Lower-Grade Elementary School Students",
+   "date": "2026-10-05",
+   "abstract": "The urgency of this study lies in developing an engaging visual scaffolding-based pop-up book to support sentence-writing skills among lower-grade elementary school students. This study aimed to develop and evaluate a visual scaffolding-based Pop-Up Book to support sentence-writing instruction for second-grade elementary school students. The study employed a Research and Development approach using the ADDIE model, consisting of Analysis, Design, Development, Implementation, and Evaluation. Data were collected through observation, interviews, questionnaires, and documentation. The product integrated three-dimensional visual representations into a sequence of activities that guided students to observe objects or activities, identify information, generate ideas, select relevant vocabulary, and organize it into simple sentences. Product evaluation involved a media expert, a language expert, a practitioner, and 20 second-grade students at SD Negeri 2 Telaga as users. Validation results showed feasibility scores of 93.75% from the media expert and 79.16% from the language expert, with an average of 86.46%. The practitioner assessment reached 97.50%, while student responses reached 98.68%, indicating high feasibility and practicality. These findings indicate that the visual scaffolding-based Pop-Up Book is feasible and practical for supporting sentence-writing instruction in the context of this study. However, the study did not measure the effectiveness of the medium in improving writing ability. Future research should use experimental or quasi-experimental designs with writing performance as a direct outcome.",
+   "pdf_urls": [
+    "https://e-journal.my.id/cjpe/article/download/9632/6050"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.30587/jetlal.v3i2.2256",
+   "openalex_id": "https://openalex.org/W2971968590",
+   "title": "The Effectiveness of Interactive Writing Instruction toward Hearing Impaired Students’ Ability in Writing Skill at SMALB-B Kemala Bhayangkari 2 Gresik",
+   "date": "2021-02-04",
+   "abstract": "The positive relationship between literacy on writing and phonological toward hearing impaired students in which the use of phonological information writing is important to produce a good composition in writing that indicated as a problem of hearing impaired student. Based on the previous studies, interactive writing instruction can be used for teaching learning writing especially for hearing impaired students. Further, the study suggests that it will be more effective if the researcher provides visual aids such as flash card an access for phonological information in a visual form. This study was designed to investigate the significant effect of interactive writing instruction toward hearing impaired students’ ability in writing skill. The design of this study was pre experimental design in the form of one group pre-test and post-test design because only one subject was treated in this study. It means that, the study was done in one group only without other control group. The researcher chose students of first grade in SMALB-B Kemala Bhayangkari 2 Gresik. The data was collected by using test pre-test and post-test about announcement text. After getting the data, the researcher analyzed the data by using SPSS 16.00 and Wilcoxon Sign Rank test. The research finding showed that sign. (2-tailed) is .046. The sig. (2-tailed) was lower than 0.05 (0.04 < 0.05). Ho can be rejected because p value was above 0.05 that was 0.046 at 5% level. There was enough evidence to conclude that the use of interactive instruction on writing skill toward 5 hearing impaired students were significantly different. Therefore, the researcher suggests to English teacher for implementing of interactive writing instruction as an alternative strategy in English teaching. The researcher hopes for the further researcher to apply interactive writing instruction in other skills, and levels.",
+   "pdf_urls": [
+    "http://journal.umg.ac.id/index.php/jetlal/article/download/2256/1393"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.18261/njdl.20.2.4",
+   "openalex_id": "https://openalex.org/W4413296801",
+   "title": "Exploring the Influence of Digital Devices on First-Grade Teachers’ Selection of Writing Activities: A Comparison of Traditional Handwriting, Digital Writing, and Combined Approaches",
+   "date": "2025-08-18",
+   "abstract": "During the last decades, digital devices have been introduced as a new medium for writing instruction, even in first-grade classrooms. The introduction of digital devices might change what writing activities teachers choose to engage their students in. This study addresses the question: Is there a difference when comparing teacher-reported writing activities in handwriting classrooms to classrooms using a digital device and postponing handwriting and classrooms utilizing a combination of digital writing and handwriting? A teacher questionnaire was administered to 33 Norwegian first-grade teachers, representing three different conditions: traditional handwriting instruction, digital device and postponing handwriting, and a combination of handwriting and digital writing. The teachers report on the writing activities they engage their students in. Writing activities include letter learning, amount of handwriting and digital writing, and amount of meaningful writing. Results confirm that the three conditions vary in the extent to which teachers allow their students to use different writing mediums for writing and learning letters; there is a slight tendency for teachers from the digital condition postponing handwriting to devote more time to meaningful writing.",
+   "pdf_urls": [
+    "https://www.scup.com/doi/pdf/10.18261/njdl.20.2.4"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.20414/iek.v8i1.14807",
+   "openalex_id": "https://openalex.org/W7167840390",
+   "title": "IMPLEMENTATION OF LITERACY LEARNING FORCHILDREN AGED 5-6 YEARS AT THE STATE KINDERGARTEN MODEL MATARAM",
+   "date": "2026-06-13",
+   "abstract": "This study aims to Stages of implementing literacy learning for children aged 5-6 years in Mataram Model Kindergarten. The research approach used is a qualitative approach of the descriptive type. Data were collected through non-participant observation techniques, semi-structured interviews, and documentation. The research subjects were teachers, principals, and kindergarten B children. Meanwhile, the validity of the data was tested through source triangulation and technique triangulation. The results of the study show that the literacy learning strategy for children aged 5-6 years in the Mataram Model Kindergarten is carried out through several stages, namely: 1) Planning, including determining Learning Outcomes (CP), determining the type of literacy, making modules, and preparing literacy learning media. 2) Implementation, including: reading literacy through Reading For Pleasure (RfP), writing literacy by providing Skill-Based Writing Instruction, numeracy literacy focused on Basic Numerical Competencies, and listening literacy through various media. 3) Evaluation, using performance techniques to measure the learning outcomes of numerical literacy and writing, as well as interview techniques for reading, listening, and numerical literacy. This research encourages the optimization of literacy learning evaluation based on alternative assessment through direct observation of children's real activities in daily learning situations carried out with diverse and interesting checking for understanding techniques.",
+   "pdf_urls": [
+    "https://ftkjournal-uinmataram.id/index.php/IEK/article/download/14807/4122"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1002/trtr.2380",
+   "openalex_id": "https://openalex.org/W4406849730",
+   "title": "Playing With Story Workshop in the Literacy Classroom",
+   "date": "2025-01-26",
+   "abstract": "Making connections between children's existing means of expression (play, art, and movement) and the intricacies of print is a necessary and time‐honored approach to writing instruction in the early years of school, yet, after kindergarten, one that is easily overlooked. In this article, we examine an approach to writing instruction for first‐grade children that brings together play and written composition. Story Workshop can be a highly accessible, scaffolded means for developing young children's writing practices and skills. However, it is not an approach that is widely adopted in first‐grade classrooms. The authors consider why this might be by examining the structure of Story Workshop as set out by the Opal School and offering examples of two classroom educators who have fruitfully adapted the approach for their first‐grade learners.",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/trtr.2380"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.25148/lpr.009639",
+   "openalex_id": "https://openalex.org/W3196632062",
+   "title": "Writing for Comprehension: How does Writing Influence Informational Reading Comprehension in the Elementary Classroom?",
+   "date": "2021-08-24",
+   "abstract": "This quantitative study was conducted through a school and university partnership. Data from benchmark reading assessments and writing rubrics were gathered over five weeks in a third-grade classroom in the rural mountains of the southeastern United States. Results indicate student growth in reading comprehension and writing. Findings confirm the positive correlation between reading and writing, which suggests integrating explicit reading and writing instruction supports students’ reading comprehension. Based on these findings, we suggest ways teachers can improve reading comprehension skills, blend reading and writing instruction, and pique student interest through an informational writing unit.",
+   "pdf_urls": [
+    "https://digitalcommons.fiu.edu/cgi/viewcontent.cgi?article=1016&context=lpr"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.17239/jowr-2023.15.01.03",
+   "openalex_id": "https://openalex.org/W4367676478",
+   "title": "Advancing Civics-specific Disciplinary Writing in the Elementary Grades issue",
+   "date": "2023-06-01",
+   "abstract": "Students need support through intentional writing instruction to develop their discipline-specific writing skills outside of Language Arts. Yet, we argue not all writing instruction provides the same opportunities for student learning. In this study, with the support of professional development, teachers engaged students in civic perspective-taking through writing, focusing on locally relevant public issues. Drawing from disciplinary literacy and genre pedagogy, our research team conducted a descriptive study where thematic analysis was applied to examine second and third graders’ civics writing samples. Our findings indicate that students’ engagement with key civic concepts became more complex and purposeful as they practiced argumentative writing. Development continued from second to third grade in both the sophistication of their civic perspective-taking as well as their writing. Additionally, we found that student motivation to engage in argumentative writing increased in all classrooms across both grade levels when engaging with locally relevant public issues. This article provides details about the elementary civics writing curriculum and the students’ writing outcomes as well as includes the two graphic organizers used in the curriculum.",
+   "pdf_urls": [
+    "https://www.jowr.org/index.php/jowr/article/download/1025/924"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1037/edu0000380",
+   "openalex_id": "https://openalex.org/W2950927603",
+   "title": "At-scale, state-sponsored language and literacy professional development: Impacts on early childhood classroom practices and children’s outcomes.",
+   "date": "2020-02-01",
+   "abstract": "Professional development (PD) is a potentially important mechanism for enhancing classroom practices and children’s learning. In this large-scale randomized controlled trial, we examined the effectiveness of language and literacy PD, with and without coaching, offered at scale to early childhood educators (n = 546) across 1 state. Relative to the comparison condition, PD with coaching showed a small impact on the quantity of phonological awareness instruction, and PD with and without coaching impacted the quality of phonological awareness and writing instruction. PD did not impact children’s (n = 1,953, Mage = 4.53) emergent literacy skills, as measured by the research team, or kindergarten readiness, as measured by the state’s kindergarten readiness assessment which exclusively focused on language and literacy skills. Although we can only speculate as to why this at-scale, state-sponsored PD did not realize intended impacts, these findings, as coupled with those from the literature, raise critical questions concerning current understandings of PD and the ability to achieve desired effects when implemented at scale. (PsycINFO Database Record (c) 2020 APA, all rights reserved)",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.5296/jse.v2i1.1328",
+   "openalex_id": "https://openalex.org/W2109209062",
+   "title": "Model, Engage, Write, and Evaluate: A Model for Informative Writing",
+   "date": "2011-12-30",
+   "abstract": "Writing is regarded as a particularly demanding process involving complex higher level thinking processes combined with the demands of certain meta-cognitive skills. Since academic success may be predicted by the student’s level of reading comprehension and writing skills and with the recent adoption of the Common Core State Standards, it is an ideal time for conceptualizing how to improve writing instruction for elementary students. This mixed-methods study investigated the effects of process writing instruction on the development of second and third grade students’ writing abilities focusing on wide reading and inquiry, writing frames, technology netbooks, and grammar/mechanics. Results indicate that all students involved advanced at least two stages on Gunning’s scale of writing proficiency, increased in number of words written, addressed problems in writing mechanics, and improved selective language use. Findings are relevant to classroom teachers, specialists, and administrators alike.",
+   "pdf_urls": [
+    "http://www.macrothink.org/journal/index.php/jse/article/download/1328/1139"
+   ]
+  },
+  {
+   "source_url": "https://openalex.org/W3112928005",
+   "openalex_id": "https://openalex.org/W3112928005",
+   "title": "Using Pen Pals in the Classroom to Motivate Reluctant Writers",
+   "date": "2020-12-01",
+   "abstract": "This article showcases a study of focused interactive pen pals and the influence on writing abilities and behaviors in a third-grade classroom. This approach to incorporating pen pals during writing instruction provided students the opportunity to engage in authentic reading and writing. Implementation of the letter exchange shows students’ letters demonstrated (a) growth in writing ability with mirroring letter structures and increased length, (b) changes in attitude towards writing, and (c) progress in reading abilities. Overall, this study reports on how pen pals can be incorporated into the literacy classroom for engagement and motivational interest.",
+   "pdf_urls": [
+    "https://www.talejournal.com/index.php/TJLE/article/download/31/24"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1080/02568543.2019.1568328",
+   "openalex_id": "https://openalex.org/W2914937966",
+   "title": "Teacher-Implemented Self-Regulated Strategy Development for Story Writing With 6-Year-Olds in a Whole-Class Setting in New Zealand",
+   "date": "2019-02-14",
+   "abstract": "Self-regulating strategy development (SRSD) writing instruction is an evidence-based approach that has been shown to increase students’ writing performance and knowledge of writing. The purpose of this study was to investigate whether early elementary students’ story writing performance and knowledge of writing would change following 5 weeks of SRSD writing strategy instruction implemented by their classroom teacher during the second of four terms, in a whole-class setting. Students’ (N = 17) stories at preintervention and postintervention were assessed for essential story components. Students also completed a writing knowledge questionnaire at preintervention and postintervention. Results showed that students’ writing performance and knowledge of writing improved after the intervention. The present study contributes to SRSD writing research by focusing on teacher-implemented whole-class instruction with 6-year-old students in New Zealand.",
+   "pdf_urls": [
+    "https://scholarsphere.psu.edu/resources/23938e7f-74b8-464f-a208-c707729d90b6/downloads/27946"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1002/j.2333-8504.2008.tb02141.x",
+   "openalex_id": "https://openalex.org/W2028268707",
+   "title": "COGNITIVE MODELS OF WRITING: WRITING PROFICIENCY AS A COMPLEX INTEGRATED SKILL",
+   "date": "2008-12-01",
+   "abstract": "This paper undertakes a review of the literature on writing cognition, writing instruction, and writing assessment with the goal of developing a framework and competency model for a new approach to writing assessment. The model developed is part of the Cognitively Based Assessments of, for, and as Learning (CBAL) initiative, an ongoing research project at ETS intended to develop a new form of kindergarten through Grade 12 (K–12) assessment that is based on modern cognitive understandings; built around integrated, foundational, constructed‐response tasks that are equally useful for assessment and for instruction; and structured to allow multiple measurements over the course of the school year. The model that emerges from a review of the literature on writing places a strong emphasis on writing as an integrated, socially situated skill that cannot be assessed properly without taking into account the fact that most writing tasks involve management of a complex array of skills over the course of a writing project, including language and literacy skills, document‐creation and document‐management skills, and critical‐thinking skills. As such, the model makes strong connections with emerging conceptions of reading and literacy, suggesting an assessment approach in which writing is viewed as calling upon a broader construct than is usually tested in assessments that focus on relatively simple, on‐demand writing tasks.",
+   "pdf_urls": [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/j.2333-8504.2008.tb02141.x"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.5935/1980-6906/eptppa13791",
+   "openalex_id": "https://openalex.org/W3213022866",
+   "title": "Phonological awareness tasks: Accuracy in predicting reading and writing difficulties",
+   "date": "2021-01-01",
+   "abstract": "This study evaluated the accuracy of the at-risk/not-at-risk classifications of reading and writing difficulties of different measures of Phonological Awareness (PA). A total of 213 Brazilian children performed six PA tasks (varying in phonological unit and cognitive demand) when they were in kindergarten. One year later, 176 of those children performed a writing task and 174 performed a reading task. Receiver Operating Characteristic curves were constructed based on the scores of the reading and writing tasks. The results indicated that the full set of PA tasks presented the best area under the curve. However, two PA measures with fewer items, supra-phonemic awareness and phonemic awareness, also presented adequate sensitivity and specificity values for screening purposes. These results are encouraging since those measures could be used to detect children at risk of reading and writing difficulties in kindergarten (about one year before formal reading and writing instruction in Brazil).",
+   "pdf_urls": [
+    "http://editorarevistas.mackenzie.br/index.php/ptp/article/download/13791/11157"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.30560/ier.v9n3p1",
+   "openalex_id": "https://openalex.org/W7161579296",
+   "title": "A Study on the Current Status of Preschoolers' Pre-writing Skills and Teacher Support Behaviors in the Context of the Transition from Preschool to Primary School",
+   "date": "2026-05-18",
+   "abstract": "To explore the relationship between the development of pre-writing skills and teachers’ support behaviors during the critical period of the transition from preschool to primary school, this investigation conducted an empirical study involving 25 children in the senior class at Shenhua Kindergarten in Hangzhou: using observation and work analysis methods, the pre-writing performance and work of the 25 children were carefully assessed; interviews were conducted with five senior-class nursery teachers to explore their educational views on pre-writing, their support behaviors, and the challenges encountered in their practice. The results indicate that the pre-writing abilities of children in the senior kindergarten class were generally above average; while their graphic representation was relatively strong, their symbolic representation and awareness of Chinese characters were relatively weak, with uneven development and marked individual differences; Teachers’ support was predominantly cognitive, with emotional support playing an indirect role and insufficient autonomy support, exhibiting an imbalance characterised by an emphasis on skills, a neglect of interest, and a lack of autonomy; current pre-writing instruction also suffers from issues such as insufficient professional strategies among teachers, fragmented support, and a lack of home–school collaboration, making it difficult to meet the real needs of children’s pre-writing development. Based on this, the study identified core issues in current pre-writing instruction, including conceptual ambiguity, fragmented support strategies and insufficient home–school collaboration. It subsequently developed a teacher support system and a home–school co-education programme based on the principles of ‘gamification + daily-life-based learning + tiered support’. The research findings enrich the localised theory of pre-writing instruction and establish a three-pronged teacher support system, providing empirical evidence and practical guidance for the transition from preschool to primary school.",
+   "pdf_urls": [
+    "https://j.ideasspread.org/ier/article/download/1997/2197"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.47178/1e503r53",
+   "openalex_id": "https://openalex.org/W7214660381",
+   "title": "Pengembangan Media Kraja Untuk Meningkatkan Pemahaman Materi Bahasa Jawa Pada Siswa Kelas III Sekolah Dasar",
+   "date": "2025-12-19",
+   "abstract": "This research is motivated by the sub-optimal use of varied learning media in Javanese script writing instruction, which has led to difficulties in material comprehension among students. This study aims to explain the media development procedure and to analyze the validity and practicality of \"Kraja (Javanese Script Cards)\" media for Javanese script writing instruction in third-grade elementary school. This development research adapted the ADDIE model (Analysis, Design, Development, Implementation, Evaluation). Data collection instruments included validation sheets (material, language, and media validation) and practicality response questionnaires (teacher and student responses). Data were analyzed quantitatively and qualitatively using a Likert scale. Validation results showed percentages of 80% (feasible) for media validation, 88% (highly feasible) for material expert validation, and 93.3% (highly feasible) for language expert validation. The practicality level of Kraja media was very high, with 97.5% from teacher response questionnaires and 82.85% from student response questionnaires.",
+   "pdf_urls": [
+    "https://journals.ukitoraja.ac.id/index.php/ej/article/download/3244/2277"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.17239/l1esll-2020.20.03.04",
+   "openalex_id": "https://openalex.org/W3106807329",
+   "title": "The beliefs of primary education teachers regarding writing and grammar instruction",
+   "date": "2020-11-01",
+   "abstract": "This paper presents the results of a study on the beliefs of eight primary-education teachers in Catalonia (Spain) regarding writing instruction and its relationship with grammar instruction. The declared practices of four second-grade primary teachers and four fourth-grade primary teachers from six different educational centers of the Barcelona metropolitan area were analyzed through a semi-structured interview, which was analyzed following a mixed-method approach. The results of the analysis show that teachers' beliefs about teaching writing revolve around how to manage the writing tasks in the classroom and that their beliefs about the relationship between teaching writing and grammar are based on sentence grammar (as opposed to textual grammar). These beliefs are considered evidence of epistemological and methodological obstacles to teaching writing and grammar in an integrated way.",
+   "pdf_urls": [
+    "https://l1.publication-archive.com/download/1/7121",
+    "https://repositori.uvic-ucc.cat/bitstream/10854/8501/1/artconlli_a2020_casas_mariona_beliefs_primary.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s44217-023-00058-7",
+   "openalex_id": "https://openalex.org/W4386741425",
+   "title": "Observing effective classroom management in early instruction in primary school: rating instrument construction and its link to teacher knowledge",
+   "date": "2023-09-14",
+   "abstract": "This study presents a novel standardized rating instrument for observing and measuring effective classroom management (ECM) as part of the teaching and learning environments in primary school. The instrument comprises eight high-inferent items on organizational aspects (lack of disruptions/discipline problems, withitness, effective time use, clear rules, clear routines, appreciation) and instructional aspects (structuring, goal clarity). It was applied in second grade classrooms of German primary school teachers (n = 35) providing early reading and writing instruction. Pairs of trained raters (student teachers) observed one to three lessons in each classroom over 3–4 months, reaching acceptable interrater agreement. The instrument showed acceptable internal consistency. Factor analyses revealed structures with good to acceptable fit indices, with confirming the differentiation into organizational and instructional ECM aspects. Correlations between observed ECM and facets of teacher knowledge (that were directly assessed by using paper–pencil tests) provide divergent and convergent validity evidence: Whereas no significant correlations could be found between pedagogical content knowledge for early reading and writing instruction and ECM, findings show significant correlations between general pedagogical knowledge and the ECM. The added value of the study is therefore to provide a novel instrument that can be applied in future empirical research on primary school classroom management.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s44217-023-00058-7.pdf",
+    "https://kups.ub.uni-koeln.de/71947/1/s44217-023-00058-7.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s11145-021-10169-y",
+   "openalex_id": "https://openalex.org/W3167537690",
+   "title": "Handwriting versus keyboarding: Does writing modality affect quality of narratives written by beginning writers?",
+   "date": "2021-06-17",
+   "abstract": "To date, there is no clear evidence to support choosing handwriting over keyboarding or vice versa as the modality children should use when they first learn to write. 102 Norwegian first-grade children from classrooms that used both electronic touchscreen keyboard on a digital tablet and pencil-and-paper for writing instruction wrote narratives in both modalities three months after starting school and were assessed on several literacy-related skills. The students’ texts were then analysed for a range of text features, and were rated holistically. Data were analysed using Bayesian methods. These permitted evaluation both of evidence in favour of a difference between modalities and of evidence in favour of there being no difference. We found moderate to strong evidence in favour of no difference between modalities. We also found moderate to strong evidence against modality effects being moderated by students’ literacy ability. Findings may be specific to students who are just starting to write, but suggest that for children at this stage of development writing performance is independent of modality.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11145-021-10169-y.pdf",
+    "http://irep.ntu.ac.uk/id/eprint/43080/1/1445974_a1741_Roeser.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.23969/jp.v11i01.41081",
+   "openalex_id": "https://openalex.org/W7216028182",
+   "title": "STUDI KUALITATIF TENTANG STRATEGI GURU DALAM MENGEMBANGKAN KETERAMPILAN MENULIS MELALUI PENDEKATAN KONTEKSTUAL SISWA DI SEKOLAH DASAR.",
+   "date": "2026-01-27",
+   "abstract": "This study aims to identify teachers’ strategies in developing the writing skills of third-grade elementary school students through a contextual teaching and learning approach. The research employed a qualitative approach with a case study design. Data were collected through classroom observations, interviews with third-grade teachers, and documentation of students’ written work. Data analysis was conducted descriptively through the stages of data reduction, data display, and conclusion drawing, with data validity strengthened through source and technique triangulation. The results indicate that the contextual approach was implemented through individual teacher guidance, assistance in writing digraphs such as ng and ny, and correction of errors in letter and word writing. The application of these strategies helped students develop ideas based on real-life experiences, increase their motivation to write, and improve their ability to construct sentences and paragraphs coherently. Thus, the contextual approach makes writing instruction more meaningful and can be used as an alternative to strengthen basic literacy in elementary school students. Keywords: contextual approach, writing skills, teacher strategies.",
+   "pdf_urls": [
+    "https://journal.unpas.ac.id/index.php/pendas/article/download/41081/22213"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.5539/elt.v2n4p215",
+   "openalex_id": "https://openalex.org/W2133714132",
+   "title": "An Overview of English Writing Research in Taiwan",
+   "date": "2009-11-17",
+   "abstract": "This study systematically investigates the English writing research in Taiwan, over the span of time from 1989 to 2008, a 19-year time period. Data collection consisted of five major sources. Guided by Juzwik et al’s (2006) study, the data were analyzed based on the general problems under investigated, the age groups being researched, the methodologies being implemented, and types of research being conducted at different grade levels. Findings revealed that writing instruction, writing and technologies and peer evaluation were the most studied problems in writing research whereas collaborative writing, error analysis, and cultural influences were the least studied problems. The most studied populations were university and senior high school students while the least studied groups were kindergarteners and adults. Most studies were conducted by using qualitative methodology. Writing and technologies was the most studied type of research among elementary school students and university students, whereas writing instruction was frequently studied among senior high school students, graduate students and adult students. The implications and recommendations that emerge out of these results provide possible agendas for writing teachers, researchers and policy makers worldwide.",
+   "pdf_urls": [
+    "https://ccsenet.org/journal/index.php/elt/article/download/4624/3936"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.23887/ls.v18i1.16036",
+   "openalex_id": "https://openalex.org/W7218611479",
+   "title": "Language: Creating a Literate AEnvironment for Reading and Writing Development",
+   "date": "2018-11-15",
+   "abstract": "This writing provides some information about how to create a literate environment for reading and writing instruction. Hopefully, it will be useful for the general and special education teachers of kindergarten and primary level pupils. The inclusion is a discussion of those aspects of the preschooler’s rich literate environment which promote reading and writing development and specific suggestions for teacher modeling for organizing and managing the classroom, and for providing a range of meaningful reading and writing opportunities. Instruction which incorporates these suggestions is intended to extend and refine children’s written language skills acquired prior to school and to provide a transition from the informal instruction offered in the home environment to the formal instruction found in the school.",
+   "pdf_urls": [
+    "https://ejournal.undiksha.ac.id/index.php/JJBI/article/download/16036/13089"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.46773/ehskbr27",
+   "openalex_id": "https://openalex.org/W7233591648",
+   "title": "PENERAPAN MODEL COOPERATIVE INTEGRATED READING AND COMPOSITION DALAM PEMBELAJARAN MENULIS PARAGRAF SISWA KELAS III SD IT DAARUL FADHIL MANDAILING NATAL",
+   "date": "2026-10-01",
+   "abstract": "This study aimed to describe the implementation of the Cooperative Integrated Reading and Composition (CIRC) model in paragraph-writing instruction among third-grade students in Class III Aisyah at SD IT Daarul Fadhil, Mandailing Natal, Indonesia. This study employed a qualitative descriptive approach, with data collected through observations, interviews, and questionnaires involving 26 students. The data were analyzed through data condensation, data display, and conclusion drawing, while the questionnaire responses were summarized descriptively using percentages. The questionnaire results revealed that 92.3% of students responded positively to their interest in CIRC-based instruction, 88.5% perceived group discussions as helpful in generating ideas and revising their writing, and 80.8% reported that the model helped them organize sentences into coherent paragraphs. Observation and interview findings also indicated that peer interaction and teacher guidance contributed to creating a more participatory writing-learning environment. This study contributes to the development of Indonesian language instruction in elementary schools by highlighting the potential of CIRC as a collaborative approach that integrates reading and writing activities. The findings may inform teachers in designing contextualized and participatory paragraph-writing instruction that is appropriate to the learning characteristics of elementary school students.",
+   "pdf_urls": [
+    "https://jurnal.staim-probolinggo.ac.id/Al-Ibtidaiyah/article/download/4977/2942"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.53625/jirk.v5i4.11230",
+   "openalex_id": "https://openalex.org/W4415044116",
+   "title": "ANALISIS KEMAMPUAN MENYUSUN CERITA PENDEK PADA SISWA KELAS III SEKOLAH DASAR HKBP SEI MATI",
+   "date": "2025-09-02",
+   "abstract": "This study aims to analyze the short story writing skills of third-grade students at SD HKBP Sei Mati. A descriptive qualitative method was employed,involving 20 student-written short stories.the analysis focused on five aspects :originality,relevance of content to the title,text coherence,vocabulary choice,and grammar usage.The results indicated that students’weiting abilities ranged from good to very good,The highest scores were foud in content relevance,coherence,and grammar,while originality and vocabulary require further improvement.these findings highlight thr nrrd for more creative and interactive writing instruction to enhance studentd’idea development and vocabulary use.this research is expected to serve as a reference for teachers in improving the effectiveness of weiting lessons in elementary schools",
+   "pdf_urls": [
+    "https://bajangjournal.com/index.php/JIRK/article/download/11230/8854"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1080/20004508.2017.1380485",
+   "openalex_id": "https://openalex.org/W2765596114",
+   "title": "Teachers’ instructional practices during pupils’ individual seatwork in Norwegian Language arts",
+   "date": "2017-10-23",
+   "abstract": "This study examines teachers’ instructional practices during seatwork in primary Norwegian Language arts classrooms. Although seatwork is a common activity in classrooms, our knowledge about what teachers actually do during this activity is limited. In this qualitative study, six teachers in third grade primary school were videotaped while pupils worked individually. The study gives examples from writing instruction. An analytical framework was developed based on existing research and used for coding of the video data. The analyses reveal that the participating teachers utilised their time during seatwork very differently. Two of the six teachers spent a majority of the time on instructional support (for instance challenging pupils’ thinking), while the other four spent the majority of the time on organizational support (for instance practical help) or monitoring (for instance listening to pupil read). Emotional support was almost non-existent in these classrooms. Teachers’ use of challenging versus telling as a way of supporting pupils is a key difference among the observed teachers.",
+   "pdf_urls": [
+    "https://www.tandfonline.com/doi/pdf/10.1080/20004508.2017.1380485?needAccess=true"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.21831/jpe.v14i2.97077",
+   "openalex_id": "https://openalex.org/W7203723372",
+   "title": "Development of descriptive e-big book based on writing workshop model to improve writing skills",
+   "date": "2026-06-15",
+   "abstract": "Problems in writing instruction can be caused by the use of learning media or models that are not sufficiently relevant. Digital learning media such as the E-Big Book are considered to have the potential to increase student engagement because they combine text, images, and interactive activities. This study aims to develop the Descriptive E-Big Book media based on the Writing Workshop model, test the media’s validity, and assess its effectiveness in improving the simple sentence writing skills of second grade students at Imama Islamic Elementary School. This study employed a Research and Development (R&D) approach using the ADDIE model (Analysis, Design, Development, Implementation, Evaluation). The results showed that the Descriptive E-Big Book media, created using the Canva Pro application, received a content validity score of 96.875%, a linguistic validity score of 96.875%, and a media validity score of 93.75%. The average score of the 26 students was 88.11, which meeting the minimum passing score of 70. This indicates that the development and implementation of the Descriptive E-Big Book learning media based on the Writing Workshop model is effective in improving simple sentence writing skills among second-grade students in elementary school.",
+   "pdf_urls": [
+    "https://journal.uny.ac.id/index.php/jpe/article/download/97077/25890"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.15293/2658-6762.2501.07",
+   "openalex_id": "https://openalex.org/W4408057350",
+   "title": "Characteristics of difficulties in developing writing skills among Year 2 schoolchildren from different Russian regions",
+   "date": "2025-03-01",
+   "abstract": "Introduction. Studying the difficulties of developing writing skills, a basic school skill, is one of the urgent problems of modern education due to the increasing number of students experiencing these difficulties. The purpose of this study is to identify and describe the difficulties of writing skills formation in second graders. Materials and Methods. The research methodology is based on a comprehensive analysis of written works by second graders. The following methods were used: theoretical analysis, assessment, methods of mathematical statistics for processing empirical data. Results. Conducting a detailed analysis of written works allowed the authors to identify the most common errors and describe their nature. The authors reveal the main errors associated with poor assimilation of educational material (spelling errors) and the insufficient level of phonetic and phonemic perception (difficulties of sound-letter analysis). The paper provides examples of written works and describes possible causes. Summarizing the data obtained, the authors conclude that a detailed analysis of the nature of errors is necessary to reveal their causes and choose the appropriate approach to remedial work. Conclusions. The study concludes that it is necessary to identify and take into account the nature of difficulties in developing writing skills in order to effectively help students to overcome them. The characteristic features of difficulties described by the authors will allow primary school teachers to adjust their work and improve the effectiveness of writing instruction.",
+   "pdf_urls": [
+    "http://en.sciforedu.ru/system/files/articles/pdf/16_filippova_1-25_ru.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.23969/jp.v10i4.33636",
+   "openalex_id": "https://openalex.org/W7216302380",
+   "title": "ANALISIS KESALAHAN MENULIS PENGGUNAAN HURUF KAPITAL DAN TANDA BACA PADA SISWA KELAS II SDN KERONCONG 1",
+   "date": "2025-12-01",
+   "abstract": "This study was conducted to determine the types of errors frequently made by second-grade students of SDN Keroncong 1 in using capital letters and punctuation when writing. Based on initial observations, many students still write without paying attention to correct writing rules, such as capitalizing at the beginning of a sentence or in people's names, and frequently skipping punctuation marks such as periods and commas. This study used a descriptive qualitative approach with data collection techniques including written tests, observations, interviews, and documentation. The results showed that most students were inconsistent in their use of capital letters and punctuation, especially in simple sentences. Influencing factors included a lack of understanding of spelling rules, limited practice in correct writing, and suboptimal teaching strategies in the classroom. These findings are expected to assist teachers in evaluating writing instruction and placing greater emphasis on spelling and punctuation, so that students' writing skills gradually improve.",
+   "pdf_urls": [
+    "https://journal.unpas.ac.id/index.php/pendas/article/download/33636/20921"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.51276/edu.v6i2.1146",
+   "openalex_id": "https://openalex.org/W4408784573",
+   "title": "Improving Dysgraphia Writing Ability through Drill Method",
+   "date": "2025-03-24",
+   "abstract": "This study aims to examine the effectiveness of the drill method in improving the writing skills of first-grade students at SDN Duwet 01 Baki who experience dysgraphia. Dysgraphia is a writing disorder that affects motor skills, writing speed, neatness, and students' independence. The drill method was chosen due to its repetitive practice-based approach, which gradually helps students build their writing skills. This study employs a qualitative descriptive method with Johnny Saldana's data analysis model. The research subjects consisted of 20 first-grade students and a class teacher. Data collection techniques included observation, interviews, and documentation to understand the drill method's implementation in-depth. The findings indicate that the drill method significantly enhances students' writing abilities, particularly in motor coordination, writing speed, letter consistency, and independence in completing writing tasks. Furthermore, this method increases students' motivation and confidence in writing. The implications of this study highlight the importance of the drill method as an alternative intervention in writing instruction for students with learning difficulties such as dysgraphia. Additionally, this study recommends integrating technology into the drill method to enhance the effectiveness of writing exercises more innovatively and engagingly for students.",
+   "pdf_urls": [
+    "https://www.edunesia.org/edu/article/download/1146/511"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1177/00315125221075001",
+   "openalex_id": "https://openalex.org/W4210326038",
+   "title": "Preventing Children From Developing Dyslexia: A Premature Writing Hypothesis",
+   "date": "2022-03-02",
+   "abstract": "It has been argued that dyslexia may develop in strongly left eye dominant children through learning to write using ipsilateral, right hemisphere motor pathways. New light on this theory has been cast by recent findings of atypical enhanced corpus callosum white matter in children with dyslexia, reflecting right to left hemisphere communication that is resistant to intensive remedial reading intervention. Enhanced corpus callosum white matter is consistent with uninhibited right to left hemisphere ipsilateral mirror-motor innervation, manifested as frequent mirror-letter writing errors in children with dyslexia. Delaying writing instruction until 7-8 years of age may prevent these errors and as well as the development of dyslexia. During the 7-8-year age period, visual-proprioceptive integration enables a child to mentally map whole word visual images onto kinesthetic/proprioceptive letter engrams (memory representations). Hypothetically, this process is facilitated by anterior commissure activity involving interhemispheric transfer of ipsilateral mirror-to-non mirror-motor movement. This postulate, involving delayed writing instruction pending further maturation, also receives indirect support from the remarkable proficiency leap among second graders reading Hebrew as Hebrew involves a leftward orthography in which ipsilateral right to left hemisphere innervation is uninhibited. Additionally, and more directly, normal reading comprehension for learning English among children with agenesis of the corpus callosum suggests that letter-sound decoding is not the sole route to proficient reading comprehension. In this paper, I make recommendations for obtaining empirical evidence of premature writing as a cause of dyslexia.",
+   "pdf_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9198397/pdf/"
+   ]
+  },
+  {
+   "source_url": "https://openalex.org/W3002721243",
+   "openalex_id": "https://openalex.org/W3002721243",
+   "title": "Teacher Candidates as Writers: What is the Relationship Between Writing Experiences and Pedagogical Practice",
+   "date": "2020-01-01",
+   "abstract": "Both teacher candidates (TCs) and practicing teachers are asked to engage in personal writing experiences as means of learning about writing instruction. Yet, research on the relationship between writing and teaching writing provides variable, sometimes contradictory, results. This study investigated the relationship between TCs’ experiences writing a personal narrative in an undergraduate teacher education course and how they read and respond to a second grader’s personal narrative. Results indicate that, initially, many TCs did not draw on their writing experiences to inform how they analyzed, interpreted, and responded to the student’s composition. However, when specifically prompted to think about their writing experiences in the course, 89% were able to notice features in the child’s writing that they had learned to include in their own writing. The authors offer a theoretical framework to explain the results and argue that the framework could be used to guide writing teacher educators as they design writing experiences for teacher candidates. This study provides insights into teachers as writers and how writing experiences impact teachers candidates’ writing pedagogy.",
+   "pdf_urls": [
+    "https://scholarworks.wmich.edu/cgi/viewcontent.cgi?article=1206&context=wte"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.58578/yasin.v5i6.8185",
+   "openalex_id": "https://openalex.org/W4417013552",
+   "title": "Penerapan Media Puzzle Gambar Berseri Berbasis PjBL untuk Meningkatkan Keterampilan Menulis Teks Narasi pada Siswa",
+   "date": "2025-12-05",
+   "abstract": "The narrative writing skills of first-grade students at SDN Blerong 2 remain relatively low, as indicated by difficulties in organizing storylines, developing ideas, and coherently connecting pictures to sentences, thereby necessitating instructional innovations that actively and concretely engage learners. This study aims to describe the implementation of a sequential picture puzzle medium based on Project-Based Learning (PjBL) and to examine its effectiveness in improving first-grade students’ narrative text writing skills at SDN Blerong 2. A mixed-methods design combining quantitative and qualitative approaches was employed with 27 students, using narrative writing skill tests administered as pretests and posttests, alongside classroom observation of learning activities. The results show that at the pretest stage most students were in the “fair” category (55.6%), followed by the “poor” category (22.2%), and only 7.4% reached the “very good” category. Following the implementation of project-based learning using sequential picture puzzle media, posttest results improved significantly, with 74.1% of students in the “very good” category, 22.2% in the “good” category, and no students remaining in the “poor” category. These findings indicate that sequential picture puzzle media based on PjBL effectively support students in understanding storylines, linking images with words, and writing coherent and complete narratives. Accordingly, project-based learning using sequential picture puzzles is proven effective in enhancing first-grade students’ narrative writing skills and can serve as an innovative instructional strategy for elementary school teachers to improve the quality of active and meaningful writing instruction.",
+   "pdf_urls": [
+    "https://ejournal.yasin-alsys.org/yasin/article/download/8185/6053"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.58578/yasin.v5i6.7875",
+   "openalex_id": "https://openalex.org/W4416069686",
+   "title": "Penerapan Big Book Sintaksis Berbasis PBL untuk Meningkatkan Sikap Kritis dan Kemampuan Menulis Kalimat Sederhana Kelas Rendah",
+   "date": "2025-11-10",
+   "abstract": "Although writing instruction in elementary education has been the focus of numerous prior studies, research specifically exploring the integration of the Problem-Based Learning (PBL) model with Big Book media to enhance critical attitudes and improve capitalization and punctuation skills among lower-grade students remains limited. This study aims to describe the implementation of the PBL model supported by Big Book media, evaluate its effectiveness in fostering critical thinking, and analyze the improvement in writing skills among second-grade students at SDN Mangkang Wetan 03, Semarang. A mixed-methods approach with an embedded concurrent design was employed, involving 25 students selected through purposive sampling. Data were collected through observation, interviews, documentation, field notes, and written tests (pretest and posttest). Qualitative data were analyzed using the Miles and Huberman model, while quantitative data were processed using N-Gain analysis and descriptive statistics. The results indicate that most students achieved a \"Good\" category in critical attitude, with an average writing score increase of 22.04 points and an N-Gain score of 0.59, categorized as moderate. The percentage of students achieving learning mastery increased from 68% to 88%. These findings demonstrate that integrating the PBL model with Big Book media effectively enhances students’ active participation and mastery of basic writing conventions. The study concludes that contextual, problem-based instructional approaches supported by concrete visual media are essential for effective language instruction in lower elementary grades. Its implications contribute theoretically to the development of constructivist-based learning and offer practical guidance for teachers in addressing challenges in early writing instruction at the elementary level.",
+   "pdf_urls": [
+    "https://ejournal.yasin-alsys.org/yasin/article/download/7875/5847"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.9707/2168-149x.1109",
+   "openalex_id": "https://openalex.org/W1977779301",
+   "title": "Writing Buddies: Developing Peer Support to Differentiate Instruction",
+   "date": "2008-01-01",
+   "abstract": "A new school year had begun at King Elementary School in Ann Arbor and we discussed our concerns with each other about the writing curriculum.Specifically, we initiated conversations regarding our teaching styles and objectives for guiding our students to leam, particularly to develop as young writers (kindergarteners in Neha's class and fifth graders in Jeff's).As educators, we wondered how we could differentiate writing instruction more efficiently to meet the wide range of social and academic needs for our students, within and across grade levels.How could we engage our students as writers?How could we provide one-on-one or small-group, peer support for students who struggle, or who are consistently growing, or those who highly achieve?How could we promote community in our classrooms and strengthen social skills that would help students achieve academically?Contemplating these questions through discussions around the concept of peer support, we",
+   "pdf_urls": [
+    "https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1109&context=lajm"
+   ]
+  },
+  {
+   "source_url": "https://openalex.org/W7223598229",
+   "openalex_id": "https://openalex.org/W7223598229",
+   "title": "Penerapan CTL Berbantuan Kartu Kata Berbasis Kearifan Lokal Kudus untuk Meningkatkan Keterampilan Menulis Kalimat Sederhana",
+   "date": "2026-10-23",
+   "abstract": "This classroom action research aimed to improve the simple sentence writing skills of second-grade students at SD 2 Jati Wetan, Kudus Regency, through Contextual Teaching and Learning (CTL) assisted by word cards based on Kudus local wisdom. Ten students took part in two cycles of three meetings each. Data came from writing tests, observations, interviews, and documentation, and were analyzed descriptively. The class mean score rose from 55.6 in the pre-cycle to 74.53 in Cycle I and 84.84 in Cycle II, while classical mastery increased from 30% to 50% and then 100%. Writing quality shifted from mostly Unistructural to Relational levels of the SOLO taxonomy, student activity rose from 3.3 to 3.9, and teacher performance from 3.7 to 4.0 on a four-point scale. These findings suggest that color-coded word cards combined with local context are a promising strategy for early writing instruction, although the small sample calls for caution.",
+   "pdf_urls": [
+    "https://ejurnal.man4kotapekanbaru.sch.id/takuana/article/download/749/490"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s11145-023-10460-0",
+   "openalex_id": "https://openalex.org/W4380049939",
+   "title": "A longitudinal intervention study of the effects of increasing amount of meaningful writing across grades 1 and 2",
+   "date": "2023-06-08",
+   "abstract": "The current study examined the effectiveness of a writing is caught approach with young developing writers in Norway. This method is based on the premise that writing competence is acquired naturally through real use in meaningful contexts. Our longitudinal randomized control trial study tested this proposition by examining if increasing first grade students' opportunities to write in various genres for different purposes and for a range of audiences over a two-year time period improved the quality of their writing, handwriting fluency, and attitude towards writing. The study included data from 942 students (50.1% girls) in 26 schools randomly assigned to the experimental treatment, and 743 students (50.6% girls) in 25 schools randomly assigned to the business-as-usual (BAU) control condition. Across Grades 1 and 2, experimental teachers were asked to supplement their typical writing instruction by implementing 40 writing activities designed to increase students' purposeful writing. Increasing experimental students' writing over the two-year period did not result in statistically detectable differences in the writing quality, handwriting fluency, and attitude towards writing of students in the experimental and BAU control conditions. These findings did not provide support for the effectiveness of the writing is caught approach. Implications for theory, research, and practiced are discussed.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11145-023-10460-0.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10247340/pdf/11145_2023_Article_10460.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.36989/didaktik.v12i02.12413",
+   "openalex_id": "https://openalex.org/W7150776188",
+   "title": "ANALISIS KESULITAN SISWA DALAM MENULIS PENGALAMAN PRIBADI PADA TEMA KAWAN SEIRING KELAS III SDN 1 SIMPANG TIGA KABUPATEN BENER MERIAH",
+   "date": "2026-04-06",
+   "abstract": "This study was motivated by the difficulties experienced by elementary school students in writing personal experience texts, particularly in developing ideas and using appropriate language conventions. The purpose of this study was to analyze the level of students’ difficulties and identify the factors influencing these difficulties. This research employed a descriptive qualitative approach with data collection techniques including performance tests, observation, and interviews. The subjects of the study were third-grade students at SDN 1 Simpang Tiga, Bener Meriah Regency. The results showed that students’ writing ability was at a moderate level, with major difficulties found in idea development, completeness of text structure, and the use of spelling and punctuation, while neatness was relatively well achieved. These difficulties were influenced by internal factors such as low motivation, limited vocabulary, and lack of writing practice, as well as external factors including limited instructional time and differences in students’ abilities. In conclusion, improving students’ writing skills requires process-oriented instruction, continuous practice, and intensive guidance. The findings of this study provide practical implications for developing more effective writing instruction at the elementary school level.",
+   "pdf_urls": [
+    "http://journal.stkipsubang.ac.id/index.php/didaktik/article/download/12413/7479",
+    "https://journal.stkipsubang.ac.id/index.php/didaktik/article/download/12413/7479"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1353/sls.2024.a936335",
+   "openalex_id": "https://openalex.org/W4402315832",
+   "title": "Exploring Signed Literacy in Elementary Deaf Students Through Evidence-Based Instructional Methods",
+   "date": "2024-06-01",
+   "abstract": "This investigation aimed to explore the feasibility of implementing the strategic and interactive signing instruction (SISI) framework and its potential to enhance the signed composition skills of four deaf students in a first/second-grade classroom. SISI was adapted from the existing strategic and interactive writing instruction (SIWI) framework that centered on utilizing evidence-based approaches to teaching. A mixed-methods approach involving both qualitative and quantitative data was employed. Qualitative analysis revealed six themes regarding the implementation of SISI: (1) composition topics and genres, (2) target skills, (3) explicit instruction, (4) video technology, (5) idea holding, and (6) accommodating younger ages. Broadly, SISI was successfully implemented, and areas for further adaptation were identified. Quantitative data were collected from four students, involving responses to prompts across three genres-narrative, informative, and persuasive. Pre- and posttest scores showed improvements in discourse-specific traits across these genres. While the findings suggest the feasibility and promise of SISI in facilitating the development of signed literacy, further larger-scale studies involving controls are required to fully investigate SISI's efficacy.",
+   "pdf_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544016/pdf/nihms-2136788.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.32534/jike.v1i2.156",
+   "openalex_id": "https://openalex.org/W2893534856",
+   "title": "Whatsapp Messenger as a Mobile Media to Learn Writing for EFL Students",
+   "date": "2018-06-25",
+   "abstract": "The objective of this research is to find out the use of Whatsapp Messenger as a mobile media to learn writing in EFL classes.Several researchers have attempted to prove applicability of mobile learning as modern ways of teaching and learning (Naismith, 2004:115). Moreover, applying portable technologies have been demanded by most of the modern learners who oftentimes are forced to study anywhere, and anytime, for example, at work, in the bus or at weekends (Evans, 2008:115).The research was motivated by the studentsâ€™ difficulties in writing. The sample of this research was three classes of first grade students of English Department of Unswagati. The instrument of this research was questionnaire sheet. Data from questionnaire sheet was analyzed based on the frequency studentsâ€™ answers and then was calculated and interpreted into percentages. The result shows WhatsApp Messenger attracts the students interest and also the students have positive responses towards the using ofWhatsAppMessenger. In applying WhatsApp group, the writer concluded that, learning using WhatsApp group has effective to develop their creativity in writing skill. On the other hand, the result from the questionnaire sheet indicated that almost of students is active in learning to writing recount text. Students can learn out of the classroom. Beside WhatsApp can be used privately, it can be used for studentsâ€™ education. The students can use their gadget positively for their ability in learning English. The students can improve their knowledge in learning ICTs (Information and Communication Technologies). Keyword: WhatsApp Messenger,EFL writing, Instructional Media, ICTs (Information and Communication Technologies).",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.58258/xb42r669",
+   "openalex_id": "https://openalex.org/W7212629100",
+   "title": "Analysis Of Basic Writing Ability Through Pictured Word Cards In Grade II Students Of MI Miftahusuar Nw Loloan",
+   "date": "2026-09-14",
+   "abstract": "This study aims to analyze basic writing skills through picture word card media, identify the supporting and inhibiting factors in its use, and describe its impact on writing learning for second-grade students of MI Miftahusuar NW Loloan in the academic year 2025/2026. The research employed a descriptive qualitative approach with 21 second-grade students, classroom teachers, and the school principal as subjects. Data were collected through participatory observation, in-depth interviews, and documentation from May 25 to June 15, 2026. The data were then analyzed using the Miles and Huberman model (Data Reduction, Data Display, Conclusion Drawing) and validated through source, technique, and time triangulation. The findings reveal that the writing learning process using picture word card media proceeded systematically and in stages through seven phases: card preparation, image demonstration, writing words on the blackboard, student imitation, introduction to sentence construction, educational games, and individual guidance. The supporting factors include teacher creativity, student enthusiasm, availability of basic facilities, conducive learning environment, and principal support. The inhibiting factors include time constraints, differences in student cognitive and motor abilities, limited card numbers, and physical condition. The impact of using this media is highly positive and significant, including improved writing skills (neatness, correct letter formation, proper use of capital letters and punctuation), increased vocabulary, enhanced learning motivation and interest, increased self-confidence and active participation, as well as improved ability to compose simple sentences structurally. In conclusion, picture word card media is effective for basic writing instruction at the elementary level and is recommended for sustainable implementation.",
+   "pdf_urls": [
+    "https://ejournal.mandalanursa.org/index.php/JUPE/article/download/11256/8652"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.58578/yasin.v5i6.8112",
+   "openalex_id": "https://openalex.org/W4416827434",
+   "title": "Model Sinektik Berbantuan Lembar Main Huruf untuk Meningkatkan Sikap Kritis dan Menulis Permulaan Siswa Kelas I",
+   "date": "2025-11-30",
+   "abstract": "Although early writing instruction has been widely recognized as a crucial component of primary education, studies that specifically examine the integration of the Synectics model with Lembar Kerja Peserta Didik (LKPD) Main Huruf to enhance beginning writing skills and students’ critical reasoning remain limited. This study aimed to evaluate the effectiveness of implementing the Synectics model combined with the Main Huruf worksheet in improving first-grade students’ beginning writing skills and critical thinking dispositions. A mixed-methods approach with a convergent parallel design was employed, involving 18 first-grade students at SD Negeri Gisikdrono 02 selected through total sampling. Data were collected through classroom observations and pretest–posttest assessments and were analyzed using descriptive statistics and qualitative thematic analysis. The findings showed a significant improvement in beginning writing skills, indicated by an increase in the mean score from 66.5 to 79 and an N-Gain value of 0.37 (medium category). Indicators of critical thinking, including analysis, explanation, and drawing conclusions, also improved, with 67–72% of students demonstrating stronger reasoning abilities. These results contribute to the reinforcement of constructivist learning theory by demonstrating that analogy-based and manipulative activities can deepen students’ cognitive engagement. The study concludes that the Synectics model assisted by the LKPD Main Huruf is effective in developing early-grade students’ linguistic and cognitive abilities and recommends that teachers integrate analogy-based and interactive activities into literacy instruction. Further research is advised to develop digital media and employ longitudinal designs to examine the sustainability of literacy development.",
+   "pdf_urls": [
+    "https://ejournal.yasin-alsys.org/yasin/article/download/8112/6013"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.23887/jet.v9i2.99411",
+   "openalex_id": "https://openalex.org/W4413696243",
+   "title": "The Influence of YouTube Media Use on the Ability to Write Narratives About My Vacation in 3rd Grade Elementary School Students",
+   "date": "2025-05-25",
+   "abstract": "The narrative writing skills of elementary school students remain a significant challenge, as evidenced by difficulties in developing ideas, limited vocabulary, and a low interest in writing activities. This condition negatively affects the quality of students’ written work, particularly in terms of structure, language use, and paragraph coherence. This study aims to analyze the effect of using YouTube media on narrative writing skills with the theme “My Holiday” among third-grade elementary school students. The research employed a quasi-experimental method with a pretest-posttest control group design. The subjects involved 27 students divided into experimental and control groups. Data were collected through narrative writing tests administered before and after the treatment, using a narrative writing test sheet as the instrument. Data analysis was conducted using paired sample t-tests and Cohen's d effect size calculation. The results indicated a significant improvement in students' narrative writing abilities after learning with YouTube media, with a significance value of p = 0.000 and a large effect size (Cohen’s d = -1.564). Conceptually, YouTube media proved effective in enhancing students' ability to develop ideas, enrich vocabulary, and improve narrative structure. These findings recommend YouTube media as an alternative, relevant, and contextual literacy tool for writing instruction in elementary schools.",
+   "pdf_urls": []
+  },
+  {
+   "source_url": "https://doi.org/10.30739/dej.v5i2.4427",
+   "openalex_id": "https://openalex.org/W7223391481",
+   "title": "Enhancing Students’ Achievement in Writing Text Using Group Investigation Method",
+   "date": "2025-12-29",
+   "abstract": "Group Investigation (GI) is an organizational approach that allows a class to work actively and collaboratively in small groups and enables students to take an active role in determining their own learning goals and processes.This study is aimed to investigate the implementation of GI to enhance the students’ writing ability. This study was conducted by using classroom action research that has two cycles within. The subject of the research was first grade students of English Department UNP Kediri. The instruments of collecting data were quantitative (writing test) and qualitative data (observation sheet, and field notes). Based on the writing test scores, the students’ score kept improving in every test. In the pre-liminary study, there was only 43% of the students who passed the minimum standard score. After giving treatment to the students using GI, 91% of the students passed the test in cycle 1 and 100% of the students passed the test in cycle 2. The students can be more active in group work and they can follow the process of writing well-ordered by implemented the steps of GI. The result of the research showed that GI method could enhance students’ achievement in writing instruction text.",
+   "pdf_urls": [
+    "https://ejournal.uimsya.ac.id/index.php/dej/article/download/4427/2208"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.57218/jupeis.vol5.iss1.2367",
+   "openalex_id": "https://openalex.org/W7124242742",
+   "title": "Enhancing Students’ Achievement In Writing Text Using Group Investigation Method",
+   "date": "2026-01-10",
+   "abstract": "Group Investigation (GI) is an organizational approach that allows a class to work actively and collaboratively in small groups and enables students to take an active role in determining their own learning goals and processes. This study is aimed at investigating the implementation of GI to enhance the students’ writing ability. This study was conducted by using classroom action research that has two cycles within. The subject of the research was first grade students of English Department UNP Kediri. The instruments of collecting data were quantitative (writing test) and qualitative data (observation sheet, and field notes). Based on the writing test scores, the students’ score kept improving in every test. In the pre-liminary study, there were only 43% of the students who passed the minimum standard score. After giving treatment to the students using GI, 91% of the students passed the test in cycle 1 and 100% of the students passed the test in cycle 2. The students can be more active in group work, and they can follow the process of writing well-ordered by implementing the steps of GI. The result of the research showed that GI method could enhance students’ achievement in writing instruction text.",
+   "pdf_urls": [
+    "https://jurnal.jomparnd.com/index.php/jp/article/download/2367/1611"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.58578/yasin.v5i6.8123",
+   "openalex_id": "https://openalex.org/W4416888498",
+   "title": "Pengembangan Bahan Ajar Berbasis Digital Flipbook melalui Heyzine Flipbook untuk Kelas I SD",
+   "date": "2025-12-01",
+   "abstract": "Although the use of digital media in teaching and learning has received considerable attention in previous studies, research that specifically examines the development of teaching materials based on Heyzine Flipbook to improve beginning writing skills and digital literacy among first-grade elementary school students remains limited. This study aimed to develop and evaluate the effectiveness of digital flipbook-based teaching materials as an interactive instructional medium for lower-grade students. A research and development (R&D) approach using the ADDIE model was employed, involving 17 first-grade students at SD Negeri Boyolali selected through purposive sampling based on learning needs. Data were collected using questionnaires, interviews, and observations, and were analyzed through thematic analysis and descriptive percentage techniques. The results show that the developed digital teaching materials obtained validity scores of 92–95% from material and media experts, which fall into the “very good” category, while student responses reached 99.46%, indicating that the medium is highly effective in increasing learning interest, material comprehension, and student engagement during beginning writing instruction. These findings contribute to the development of theory related to interactive digital learning media and broaden understanding of flipbook implementation in basic literacy instruction. The study concludes that visual–interactive, technology-based teaching materials are crucial in lower-grade learning and recommends that educators integrate flipbooks as supportive media for early literacy instruction, while also opening avenues for further research on the development of advanced features, expansion of sample coverage, and long-term evaluation of media effectiveness.",
+   "pdf_urls": [
+    "https://ejournal.yasin-alsys.org/yasin/article/download/8123/6021"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1007/s11145-025-10675-3",
+   "openalex_id": "https://openalex.org/W4411553744",
+   "title": "Functions of Spanish-use during writing interactions: experiences of newcomer elementary students in an English-medium classroom",
+   "date": "2025-06-24",
+   "abstract": "Classrooms in the United States increasingly serve students from linguistically diverse backgrounds, including newcomer students who enter U.S. schools for the first time and are new speakers of English. Historically, newcomers have been subject to deficit narratives and positioned as primarily needing English-language intervention. However, in classrooms that support translanguaging, newcomers are supported to use all their language resources when speaking, reading, and writing. This paper draws on positioning theory to explore the experiences of newcomers during writing workshop in one second-grade classroom. Specifically, we ask: What were the social and academic functions of Spanish use during writing interactions by/with newcomers? How did this Spanish use position newcomers and the peers and teachers with whom they interacted? Using qualitative methods of data collection and analysis, findings illustrate academic functions of Spanish use, including (1) giving/clarifying writing directions, (2) discussing writing content, and (3) learning lexical items, as well as social functions, including (1) playing and (2) sharing about self. Additionally, findings show how this Spanish use positioned newcomers as learners, experts, and peers. Interactional potential of flexible language use with newcomers during writing instruction is discussed.",
+   "pdf_urls": [
+    "https://link.springer.com/content/pdf/10.1007/s11145-025-10675-3.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.24114/icp.v6i1.70344",
+   "openalex_id": "https://openalex.org/W7118185785",
+   "title": "Experimental Study on Positive Reinforcement Using Picture Cards to Improve Elementary School Students' Writing Skills",
+   "date": "2025-12-13",
+   "abstract": "Writing is a fundamental literacy skill that remains a major challenge for elementary school students in Indonesia. Many students experience difficulties in organizing ideas, constructing sentences, and maintaining writing motivation, which negatively affects their literacy development. This study aimed to examine the effectiveness of positive reinforcement using picture card in improving elementary school students’ writing skills. The research employed a experimen approach with a One Group Pretest–Posttest Design. The participants were 20 third-grade students from UPT SDN 26 Gresik, selected based on initial screening results. Data were collected using a validated writing skill assessment covering aspects of letter formation, sentence construction, spelling accuracy, and writing neatness, and were analyzed using the Wilcoxon Signed Rank Test. The results indicated a significant improvement in students’ writing performance, with the mean score increasing from 25.00 in the pretest to 36.50 in the posttest, representing a 57% improvement. Statistical analysis showed a significant difference between pretest and posttest scores p = 0.001 (p < 0.05), with all participants demonstrating positive score gains. These findings confirm that positive reinforcement supported by picture card media is effective in enhancing elementary students’ writing skills. The study strengthens the application of Skinner’s operant conditioning theory in literacy learning and offers practical implications for developing engaging, motivating, and student-centered writing instruction in elementary education.",
+   "pdf_urls": [
+    "https://jurnal.unimed.ac.id/2012/index.php/ergasia/article/download/70344/28619"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.1016/j.cedpsych.2023.102150",
+   "openalex_id": "https://openalex.org/W4315864565",
+   "title": "Yes, they can: Developing transcription skills and oral language in tandem with SRSD instruction on close reading of science text to write informative essays at grades 1 and 2",
+   "date": "2023-01-13",
+   "abstract": "",
+   "pdf_urls": [
+    "https://escholarship.org/content/qt5zf667t5/qt5zf667t5.pdf"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.23969/jp.v11i02.50328",
+   "openalex_id": "https://openalex.org/W7216033878",
+   "title": "PENINGKATAN KETERAMPILAN MENULIS KALIMAT SEDERHANA SISWA KELAS I MELALUI MEDIA PEMBELAJARAN STORYBOARD",
+   "date": "2026-06-09",
+   "abstract": "Students in lower elementary grades still experience difficulties in writing simple sentences because learning activities tend to rely on conventional methods and less engaging media. This condition was also found in grade I students at SDN 2 Nglengkir, where many students struggled to arrange sentences coherently and independently. This study aimed to improve students’ simple sentence writing skills through storyboard learning media. PBL is used in research. The research used Classroom Action Research based on the Kemmis and Taggart model conducted in two cycles involving 9 first-grade students. Data were collected through observation, interviews, and documentation. The assessment focused on sentence structure, content suitability, language use, and idea coherence. The results showed a gradual improvement in students’ writing skills in each cycle. Learning mastery in the pre-cycle was 44,44% with an average score of 70.9. After the implementation of storyboard media in cycle I, mastery increased to 77,78% with an average score of 74.1. In cycle II, learning mastery reached 100% with an average score of 80.45. Storyboard media helped students connect visual sequences into written ideas more easily and systematically. The study indicates that storyboard media can support more concrete and meaningful writing instruction for lower-grade elementary students.",
+   "pdf_urls": [
+    "https://journal.unpas.ac.id/index.php/pendas/article/download/50328/28676"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.46245/ijorer.v6i4.903",
+   "openalex_id": "https://openalex.org/W4414764622",
+   "title": "Gelis, Bili, Diary Literasi, and Prica: Programs to Strengthen Early Grade Reading and Writing Literacy",
+   "date": "2025-07-31",
+   "abstract": "Objective: This study aims to explore the implementation of the “Gelis,” “Bili,” “Diary Literasi,” and Prica programs for strengthening reading and writing literacy in elementary school. These programs were implemented by undergraduate students participating in the Kampus Mengajar Batch-7 initiative in collaboration with elementary school teachers. The study employed a qualitative approach with an exploratory method. The research subjects were first-grade students at an elementary school located in Arjasari, Indonesia. The subjects were selected based on the schools assigned by the Kampus Mengajar Batch 7 program. The study was conducted over four months, from March to June 2024. Data were collected through documentation study, in-depth interviews, and participatory observation. Data analysis was conducted using open coding, categorization, axial coding, data presentation, and conclusion drawing. The results indicate improvements in students’ ability to read simple texts and write short paragraphs. Students also demonstrated increased interest in reading, developed habits of writing or drawing during their free time, and expressed enjoyment in storytelling activities or listening to stories. This collaborative literacy program facilitated teachers in implementing reading and writing instruction, particularly in early grade classrooms, as the programs, designed collaboratively by students, academic supervisors, and teachers, were practical, adaptable to various contexts, and easily integrated into intraclass learning activities.",
+   "pdf_urls": [
+    "https://journal.ia-education.com/index.php/ijorer/article/download/903/812"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.37251/jee.v6i3.1692",
+   "openalex_id": "https://openalex.org/W4413207394",
+   "title": "The Big Book of Narrative Text Pagerwunung Based on CIRC Model Efforts to Improve Cursive Writing Skills",
+   "date": "2025-07-31",
+   "abstract": "Purpose of the study: This study aims to describe the design, feasibility, and effectiveness of an upright writing big book media developed to enhance the writing skills of second-grade students. The big book presents narrative texts integrating local wisdom, specifically highlighting the Pagerwunung Nature Reserve, to foster both literacy and cultural appreciation. Methodology: Employing the Research and Development (R&D) method with the Borg and Gall model, the study was conducted up to the eighth stage, focusing on feasibility and effectiveness testing due to time and cost constraints. The Cooperative Integrated Reading and Composition (CIRC) learning model was embedded into the media to strengthen collaborative reading and structured writing activities. Main Findings: The big book media design received a feasibility score of 90% from media experts and 93% from material experts, both categorized as “very feasible.” Effectiveness testing showed a significant improvement in students’ upright writing skills, supported by their increased engagement and comprehension of narrative structure. Novelty/Originality of this study: This research introduces a dual innovation: (1) integrating upright writing instruction with localized narrative content rooted in the Pagerwunung Nature Reserve, enabling students to visualize and contextualize learning through familiar cultural and environmental references; and (2) embedding the CIRC learning model into big book media, fostering cooperative literacy development while enhancing writing accuracy and fluency. By combining cultural literacy with technical writing skills, this approach not only supports academic achievement but also strengthens students’ sense of place and environmental stewardship, offering a replicable model for culturally responsive literacy instruction.",
+   "pdf_urls": [
+    "https://cahaya-ic.com/index.php/JEE/article/download/1692/1304"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.51878/learning.v6i3.10569",
+   "openalex_id": "https://openalex.org/W7164881799",
+   "title": "STRATEGI GURU MENGGUNAKAN MODEL MIND MAPPING UNTUK MENGATASI KESULITAN MENULIS PADA SISWA SEKOLAH DASAR",
+   "date": "2026-06-16",
+   "abstract": "This study aims to describe teachers’ strategies in using the Mind Mapping model to address writing difficulties among second-grade elementary school students, employing a descriptive qualitative approach conducted at SD Negeri Waung, Krembung Subdistrict, Sidoarjo Regency, with one teacher and six students as research subjects. Data collection was conducted through observation, interviews, and documentation, and analyzed through the stages of data reduction, data presentation, and conclusion drawing using triangulation techniques to ensure data validity. The results of the study indicate that students experience difficulties in starting their writing, developing ideas, and constructing sentences in a coherent manner, However, after implementing mind mapping, there was a noticeable improvement in writing skills, as evidenced by more focused ideas, more coherent sentence structure, and increased student confidence in writing. It can therefore be concluded that the use of mind mapping helps students organize their ideas before putting them into writing; consequently, teachers are encouraged to continue using this method in writing instruction. However, after implementing Mind Mapping, an improvement in writing skills was observed, characterized by more focused ideas, more coherent sentence structure, and increased student confidence in writing. It can therefore be concluded that the use of Mind Mapping helps students organize their ideas before putting them into writing; consequently, teachers are advised to utilize this model consistently in writing instruction. ABSTRAK Penelitian ini bertujuan untuk mendeskripsikan strategi guru dalam menggunakan model Mind Mapping untuk mengatasi kesulitan menulis pada siswa kelas II sekolah dasar dengan pendekatan kualitatif deskriptif yang dilaksanakan di SD Negeri Waung, Kecamatan Krembung, Kabupaten Sidoarjo, dengan subjek penelitian satu orang guru dan enam siswa, pengumpulan data dilakukan melalui observasi, wawancara, dan dokumentasi, serta dianalisis melalui tahap reduksi data, penyajian data, dan penarikan kesimpulan dengan teknik triangulasi untuk menjamin keabsahan data, hasil penelitian menunjukkan bahwa siswa mengalami kesulitan dalam memulai tulisan, mengembangkan ide, dan menyusun kalimat secara runtut, namun setelah penerapan Mind Mapping terlihat adanya peningkatan kemampuan menulis yang ditandai dengan ide yang lebih terarah, susunan kalimat yang lebih runtut, serta meningkatnya kepercayaan diri siswa dalam menulis, sehingga dapat disimpulkan bahwa penggunaan Mind Mapping mampu membantu siswa dalam mengorganisasi gagasan sebelum dituangkan ke dalam tulisan, oleh karena itu guru disarankan untuk memanfaatkan model ini secara berkelanjutan dalam pembelajaran menulis.",
+   "pdf_urls": [
+    "https://jurnalp4i.com/index.php/learning/article/download/10569/7772"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.36665/elp.v10i1.984",
+   "openalex_id": "https://openalex.org/W4411463807",
+   "title": "DRAWING-BASED WRITING TASK TECHNIQUE TO IMPROVE YOUNG EFL LEARNERS’ DESCRIPTIVE TEXT WRITING SKILLS",
+   "date": "2025-01-15",
+   "abstract": "Teaching writing to young learners in an English as a Foreign Language (EFL) context often met with concerns about developmental readiness. However, some studies show that young learners can benefit from creative and multimodal approaches to writing. While much has been studied on teaching speaking and listening skills, studies on visual stimuli like drawing for writing instruction at an early age are limited. This study aims to empower young learners to produce simple descriptive texts through a drawing-based writing task, using their favorite pets as the topic. Employing a case study design, this study involved one class of children, class I,I, which consisted of fourteen learners in a private English language course in Bengkulu, Indonesia. They were in the first and second grades in the elementary schools with ages between 6-7 years. Data were collected through classroom observations, student work, and reflective feedback from teachers. After young learners studied basic vocabulary and sentence structures in eight meetings, they drew their favorite pets and wrote short descriptions based on their drawings. The number of sentences that they should write ranges from four to six sentences. Each sentence contained five to eight words. The results show that young learners could write simple descriptive texts using basic vocabulary and sentence structures using drawing-based writing tasks. This technique also helped young learners generate content and reduced cognitive load during writing. These findings suggest that creative, visual-based tasks can be effective in teaching writing to young EFL learners.",
+   "pdf_urls": [
+    "https://ojs.fkipummy.ac.id/index.php/elp/article/download/984/583"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.60112/erc.v6.i3.927",
+   "openalex_id": "https://openalex.org/W7221769679",
+   "title": "Alfabetización inicial: Percepciones de egresados de tres escuelas normales públicas de Chihuahua, México",
+   "date": "2026-10-14",
+   "abstract": "Early literacy is one of the most demanding tasks for teachers in the first grades of basic education, and how well novice teachers perform it depends largely on their initial training. This article analyzes the perceptions of 2022–2025 graduates from three public normal schools in the state of Chihuahua, Mexico (the Benemérita y Centenaria Escuela Normal del Estado de Chihuahua “Luis Urías Belderáin,” IByCENECH; Escuela Normal Rural Ricardo Flores Magón; and Escuela Normal Experimental Miguel Hidalgo) regarding the preparation they received to teach reading and writing. Using a convergent mixed-methods design that combined a structured survey, individual interviews, and focus groups, open-ended responses were categorized, training needs were analyzed thematically, and institutions were compared descriptively; most of the evidence reported here comes from the open-ended items and the qualitative data. Of 183 categorized responses, 42.1% (n = 77) described reading and writing instruction as an area for improvement, 36.6% (n = 67) as a strength, and 21.3% (n = 39) as both. Graduates value the development of general competencies (lesson planning, classroom intervention, and collaborative work) in all three institutions, but call for deeper theoretical and methodological grounding, situated practice in the first cycle, modeling by teacher educators, strategies to address diversity, up-to-date resources, and training in the assessment of reading and writing. Differences among institutions are linked to the contexts of practice and early employment. Implications for curriculum redesign and teacher-educator development are discussed.",
+   "pdf_urls": [
+    "https://revistaemergentes.org/index.php/cts/article/download/927/1377"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.24127/pj.v2i2.165",
+   "openalex_id": "https://openalex.org/W2461630374",
+   "title": "THE COMPARISON OF DESCRIPTIVE TEXT WRITING ABILITY USING YOU TUBE DOWNLOADED VIDEO AND SERIAL PICTURES AT THE STUDENTS’OF SMPN 2 METROACADEMIC YEAR 2012/2013",
+   "date": "2013-10-20",
+   "abstract": "This research discusses about how two different techniques affect the students’ ability in descriptive text at SMP N 2 Metro. The objectives of this research are (1) to know the difference result of using YouTube Downloaded Video and Serial Pictures media toward students’ writing ability in descriptive text and (2) to know which one is more effective of students’ writing ability in descriptive text instruction between learning by using YouTube Downloaded Video and Serial Pictures media. The implemented method is quantitative research design in that both researchers use true experimental research design. In this research , experimental and control class pre-test and post test are conducted. It is carried out at the first grade of SMP N 2 Metro in academic year 2012/2013. The population in this research is 7 different classes with total number of 224 students. 2 classes of the total population are taken as the samples; VII.1 students in experimental class and VII.2 students in control class by using cluster random sampling technique. The instruments of the research are tests, treatment and post-test. The data analyzing procedure uses t-test and results the following output. The result of ttest is 3,96 and ttable is 2,06. It means that tcount > ttable with the criterion of ttest is Ha is accepted if tcount > ttable. So, there is any difference result of students’ writing ability using YouTube Downloaded Video and Serial Pictures Media. However; Youtube Downloaded Video media is more effective media than Serial Pictures media toward students’ writing ability. This research is consistent with the previous result of the studies and thus this technique is recommended to use in writing instruction especially in descriptive text in order that students may feel fun and enjoy during the learning process.",
+   "pdf_urls": [
+    "https://ojs.fkip.ummetro.ac.id/index.php/english/article/download/165/134"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.23969/jp.v11i03.59478",
+   "openalex_id": "https://openalex.org/W7216319814",
+   "title": "ANALISIS KEMAMPUAN MENULIS KARANGAN NARASI MELALUI MEDIA GAMBAR BERSERI MATA PELAJARAN BAHASA INDONESIA KELAS II SEKOLAH DASAR",
+   "date": "2026-07-28",
+   "abstract": "This research is motivated by the challenges faced by second-grade students in writing narrative essays, particularly in developing ideas, structuring stories, and applying correct writing rules. The purpose of this study is to describe the effectiveness of using picture series media in helping students develop ideas and structure stories coherently in Indonesian language learning, and to identify the difficulties experienced by students in writing narrative essays. This study employed a qualitative approach with a descriptive approach. The subjects were second-grade students at Peterongan Elementary School in Semarang. Data collection procedures included observation, interviews with teachers and students, tests, and documentation of students' narrative essays. Data analysis techniques included data reduction, data presentation, and conclusion drawing. The results of this study indicate that 1) the implementation of narrative essay writing instruction through picture series media went well, and students demonstrated active involvement throughout the learning process. 2) Picture series media helped students understand story sequences, develop ideas, and structure narrative essays more coherently. Students' writing skills were categorized as adequate with an average score of 69.80. 3) Difficulties experienced by students include confusion in starting to write, difficulty understanding the contents of a series of pictures, limitations in developing ideas into a complete story, and a lack of understanding of writing rules such as the use of letters, spelling, and punctuation. Penelitian ini dilatarbelakangi oleh permasalahan kemampuan menulis karangan narasi pada peserta didik kelas II, terutama dalam mengembangkan ide, menyusun cerita, dan menerapkan kaidah penulisan yang benar. Tujuan penelitian ini adalah untuk mendeskripsikan hasil media gambar berseri dalam membantu peserta didik mengembangkan ide serta menyusun cerita secara runtut dalam pembelajaran Bahasa Indonesia dan mengidentifikasi kesulitan yang dialami peserta didik dalam menulis karangan narasi. Penelitian ini menggunakan jenis penelitian kualitatif dengan pendekatan deskriptif. Subjek dalam penelitian ini adalah siswa kelas II A di SD Negeri Peterongan Semarang. Prosedur pengumpulan data dengan menggunakan observasi, wawancara dengan guru dan peserta didik, tes, serta dokumentasi hasil karangan narasi siswa. Teknik analisis data dilakukan melalui reduksi data, penyajian data, dan penarikan kesimpulan. Hasil penelitian ini menunjukkan bahwa 1) pelaksanaan pembelajaran menulis karangan narasi melalui media gambar berseri berlangsung dengan baik dan peserta didik menunjukkan keterlibatan aktif selama proses pembelajaran. 2) Media gambar berseri membantu peserta didik dalam memahami urutan cerita, mengembangkan ide, dan menyusun karangan narasi secara lebih runtut dengan kemampuan menulis peserta didik berada pada kategori cukup dengan rata-rata nilai 69,80. 3) Kesulitan yang dialami peserta didik meliputi kebingungan dalam mulai menulis, kesulitan memahami isi gambar berseri, keterbatasan dalam mengembangkan ide menjadi cerita utuh, dan kurangnya pemahaman terhadap aturan penulisan seperti penggunaan huruf, ejaan, dan tanda baca.",
+   "pdf_urls": [
+    "https://journal.unpas.ac.id/index.php/pendas/article/download/59478/34869"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.24270/serritnetla.2016/1",
+   "openalex_id": "https://openalex.org/W2595221988",
+   "title": "Hvað ræður mishröðum framförum í textaritun barna? Langtímarannsókn á ritun frásagna og upplýsingatexta í 2.–4. bekk",
+   "date": "2016-12-04",
+   "abstract": "Text writing is a complex task, which takes children a long time to master. During the first years of elementary school, children´s proficiency in text writing is relatively poor. Their texts tend to be short, lacking both coherence and cohesion, and they do not follow a genre specific structure. In the elementary years, children´s text writing ability grows steadily and can continue to do so into adulthood. According to the simple view of writing (Berninger, 2000) transcription, text generation, and self-regulation are important skills that lay the foundation for text writing. With increasing encoding abilities, linguistic skills, and knowledge about text genres, children’s ability to write texts steadily increases through the elementary grades. Research also indicates that children’s performance in text writing is strongly influenced by various aspects of their learning environment. These include the emphasis placed on writing instruction in their school, the nature of the instruction and even culture-specific views on writing and the teaching of writing. Thus, in order to gain a better understanding of the processes involved in the acquisition of writing, research based on children from a variety of cultures and learning contexts is of high importance. Very few studies have focused on the development of writing-skills among Icelandic-speaking children. Consequently, limited knowledge exists as to how Icelandic students acquire this important aspect of literacy and how their performance and progress is related to encoding skills, vocabulary, selfregulation, and other important basics of writing. The main purpose of this study was to: 1) investigate Icelandic children’s progress in narrative and information text writing in the first years of elementary school; 2) estimate whether progress in the two text genres is comparable, and; 3) appraise the effect of encoding, vocabulary, and self-regulation on progress in text writing. This study constitutes part of a larger longitudinal research project on children’s language, literacy, and self-regulation. A group of 45 Icelandic children from two schools was observed through first, second, third, and fourth grade and varied data were collected each year. The data used in the current analyses consists of teachers’ evaluation of the children´s self-regulation in first grade, and an assessment of their vocabulary, encoding (spelling) and text writing (narrative and informative texts) in second, third and fourth grades. To estimate the children’s progress in text writing, text samples were analyzed according to text length, structure, and cohesion. Based on the results of progress in text writing, the children were divided into three groups; children who showed slow progress, average progress, and good progress. Potential differences in spelling, vocabulary, and self-regulation between the three groups were explored. Considerable individual differences were found regarding the children’s performance each year and their progress from year to year. Some children showed significant progress, while others hardly progressed at all across the three years. Data analyses did not suggest that the children´s self-regulation, encoding skills, or vocabulary were related to their performance or progress in text writing. In some cases, poor text writing ability and slow progress can be explained by difficulties in encoding skills. However, not all the children who showed slow progress had problems in encoding and some children who had problems in encoding showed good progress in text writing. Indications were also found that strong vocabulary, encoding, and self-regulation skills are related to better texts and stimulate faster progress. Nevertheless, some children who did well in vocabulary, encoding, and self-regulation progressed slowly over the three years. Even though the results do not demonstrate a clear relation between children´s self-regulation, encoding skills or vocabulary and text writing, our findings indicate that children performing at a lower writing level at the beginning of the study showed better progress than children who had a higher initial writing ability. These results may indicate that the instruction provided in the early elementary grades is not stimulating enough for children who already have reached a fluent transcription level. Considering the importance of writing to children’s academic success, teaching methods must meet the needs of all children. Furthermore, it is necessary to teach both encoding skills and text generation, as well as supporting children in developing their self-regulation skills in order to promote their writing process.",
+   "pdf_urls": [
+    "https://ojs.hi.is/index.php/netla/article/download/2427/1312",
+    "https://opinvisindi.is/bitstreams/fff27923-2e58-482f-8d21-a3223845aa10/download",
+    "https://opinvisindi.is/bitstreams/3e924e0a-87f8-4eeb-b755-a579aef4df3f/download"
+   ]
+  },
+  {
+   "source_url": "https://doi.org/10.21009/10.21009/jpud.131.02",
+   "openalex_id": "https://openalex.org/W2942757341",
+   "title": "Whole-Language Approach: Improve the Speaking Ability at Early years School Level",
+   "date": "2019-04-30",
+   "abstract": "The purpose of this study was to find out the information whether the whole language ap-proach can improve the speaking ability for third-grade students’ elementary school. The subjects of this study were 22 of the third-grade students of elementary school Rawamangun, East Jakarta. The method of the study was action research conducting using model of Kemmis and Taggart. Data collection and analysis using data triangulation techniques. The results of the study show that speaking ability is one of the important skills used to communicate so it needs to be developed for grade 3 elementary school students. The result showed that the whole language approach can be applied as a method in improving students' speaking ability for third-grade elementary school. Therefore, teachers need to develop a whole language approach to language learning. So that it, can improve students' speaking ability. Keywords: Elementary student 1stgrade, Speaking ability, Whole language approach References Abu-Snoubar, T. K. (2017). On The Relationship between Listening and Speaking Grades of AL-Balqa Applied University English as a Foreign Language Students. International Education Studies, 10(12), 130. https://doi.org/10.5539/ies.v10n12p130 Bayat, S. (2016). The effectiveness of the creative writing instruction program based on speaking activities (CWIPSA). International Electronic Journal of Elementary Education, 8(4), 617–628. Buckingham, L., & Alpaslan, R. S. (2017). Promoting speaking proficiency and willingness to communicate in Turkish young learners of English through asynchronous computer-mediated practice. System, 65, 25–37. https://doi.org/10.1016/j.system.2016.12.016 Chen, L., Cheng, J., & Chou, M. (2016). Literacy Development in Preschool Children: a Whole Language Curriculum. European Journal of Language Studies, 3(1), 24–49. Goodman, K. (1986). What‟s whole in whole language. Portsmouth: NH: Heinemann. Goodman, K. (2014). What’s Whole in Language in The 21 st Century? New York: Garn Press. Harmer, J. (1991). The Practice of English Language Teaching. The 3th Edition. London and New York: Longman Inc. Herbein, E., Golle, J., Tibus, M., Schiefer, J., Trautwein, U., & Zettler, I. (2018). Fostering elementary school children’s public speaking skills: A randomized controlled trial. Learning and Instruction, 55(October), 158–168. https://doi.org/10.1016/j.learninstruc.2017.10.008 Kemmis, S., & McTaggart, R. (1988). The action research planner (3rd ed.). Geelong, Australia: Deakin University Press. Khodadady, E., & Shamsaee, S. (2012). Formulaic sequences and their relationship with speaking and listening abilities. English Language Teaching, 5(2), 39–49. https://doi.org/10.5539/elt.v5n2p39 Leong, L., & Ahmadi, S. M. (2017). An Analysis of Factors Influencing Learners ’ English Speaking Skill. International Journal of Research in English Education, 2(1), 34–41. https://doi.org/10.18869/acadpub.ijree.2.1.34 Macintyre, P. D., Clément, R., Dörnyei, Z., & Noels, K. A. (2011). Conceptualizing Willingness to Communicate in a L2: A Situational Model of L2 Confidence and Affiliation. The Modern Language Journal, 82(4), 545–562. https://doi.org/10.1111/j.1540-4781.1998.tb05543.x Marzuki, M., Prayogo, J. A., & Wahyudi, A. (2016). Improving the EFL Learners’ Speaking Ability through Interactive Storytelling. Dinamika Ilmu, 16(1), 15. https://doi.org/10.21093/di.v16i1.307 Moghadam, J. N., & Adel, S. M. R. (2011). The Importance of Whole Language Approach in Teaching English to Intermediate Iranian EFL Learners. Theory and Practice in Language Studies, 1(11), 1643–1654. https://doi.org/10.4304/tpls.1.11.1643-1654 Ngalimun, & Alfulaila. (2014). Pembelajaran Keterampilan Berbahasa Indonesia. Yogyakarta: Aswaja Pressindo. Nunan, D. (2018). Teaching Speaking to Young Learners. In The TESOL Encyclopedia of English Language Teaching (First Edit). John Wiley & Sons, Inc. https://doi.org/10.1002/9781118784235.eelt0715 Park, Hyesook & Lee, A. R. (2014). L2 learners’ anxiety. Comp. Educ., 50(1), 45–57. https://doi.org/10.1080/03050068.2013.871832 Phadung, M., Suksakulchai, S., & Kaewprapan, W. (2016). Interactive whole language e-story for early literacy development in ethnic minority children. Education and Information Technologies, 21(2), 249–263. https://doi.org/10.1007/s10639-014-9318-8 Saepudin, E., Sukaesih, S., & Rusmana, A. (2018). Peran Taman Bacaan Masyarakat (Tbm) Bagi Anak-Anak Usia Dini. Jurnal Kajian Informasi Dan Perpustakaan, 5(1), 1. https://doi.org/10.24198/jkip.v5i1.10821 Schwarzer, D. (2001). Whole language in a foreign language class: From theory to practice. Foreign Language Annals, 34(1), 52–59. https://doi.org/10.1111/j.1944-9720.2001.tb02802.x Seong, Y. (2017). Assessing L2 Academic Speaking Ability: The Need for a Scenario-Based Assessment Approach. Working Papers in Applied Linguistics & TESOL, 17(2), 36–40. Stark, H. L., Snow, P. C., Eadie, P. A., & Goldfeld, S. R. (2016). Language and reading instruction in early years’ classrooms: the knowledge and self-rated ability of Australian teachers. Annals of Dyslexia, 66(1), 28–54. https://doi.org/10.1007/s11881-015-0112-0 Tarigan, & Guntur, H. (1981). Berbicara Sebagai Suatu Keterampilan Berbahasa. Bandung: Angkasa. Tuan, N. H., & Mai, T. N. (2015). Factors Affecting Students’ Speaking Performance at Le Thanh Hien High SchoolTuan, N. H., & Mai, T. N. (2015). Factors Affecting Students’ Speaking Performance at Le Thanh Hien High School. Asian Journal of Educaitonal Research, 3(2), 8–23. Asian Journal of Educaitonal Research, 3(2), 8–23. Ur, P. (1996). A course in Language Teaching. Practice and Theory. Cambridge: Cambridge. University Press. Walter, C. (2010). Teaching ESL/EFL Listening and Speaking,. System, 38(1), 144–146. https://doi.org/10.1016/j.system.2009.11.002 Weaver, C. (1990). Understanding Whole Language from Principles to Practice. Toronto: Irwin Publishing. Wood, C., Fitton, L., Petscher, Y., Rodriguez, E., Sunderman, G., & Lim, T. (2018). The Effect of e-Book Vocabulary Instruction on Spanish–English Speaking Children. Journal of Speech, Language, and Hearing Research, 61(8), 1945–1969. https://doi.org/10.1044/2018_jslhr-l-17-0368 Yegani, H. (2017). The Effect of Task-based and Topic-based Speaking Activities on Speaking Ability of Iranian EFL Learners, 85–93.",
+   "pdf_urls": [
+    "http://journal.unj.ac.id/unj/index.php/jpud/article/download/10205/6873"
+   ]
+  }
+ ]
+}

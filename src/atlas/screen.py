@@ -1,0 +1,67 @@
+"""Language-model screening of judgment-based inclusion criteria (README 1.6)."""
+
+from __future__ import annotations
+
+import json
+import os
+
+from openai import OpenAI
+
+MODEL = os.environ.get("OPENAI_MODEL", "gpt-5-mini")
+MAX_CHARS = 12000
+
+COMMON = """You are screening documents for a research study on K–3 reading in the United States.
+
+A document is ELIGIBLE only if ALL of the following hold:
+- It is written in English.
+- It concerns K–3 reading development or instruction in the United States. A document concerns K–3 reading if it explicitly addresses kindergarten through grade 3 or beginning readers.
+- {corpus_rule}
+
+Borderline documents are NOT eligible. If you are unsure, answer not eligible."""
+
+CORPUS_RULES = {
+    "scholarly": (
+        "It is a peer-reviewed empirical journal article (it reports original data "
+        "collection or analysis). Editorials, dissertations, literature reviews, "
+        "meta-analyses, and conceptual or theoretical papers are NOT eligible. "
+        "Studies conducted entirely outside the United States are NOT eligible."
+    ),
+    "press": (
+        "It is a reported news article concerning reading instruction. Opinion pieces, "
+        "commentary, op-eds, letters, sponsored content, and advertisements are NOT eligible."
+    ),
+    "legislation": (
+        "It is an enacted bill containing reading-related provisions. Failed or pending bills "
+        "are NOT eligible."
+    ),
+    "agency": (
+        "It is an official instructional standard, regulation, or literacy guidance document "
+        "issued by a state educational agency. Unofficial third-party summaries are NOT eligible."
+    ),
+}
+
+RESPONSE_FORMAT = """Respond with JSON only:
+{"eligible": true or false, "criterion": "<the criterion that failed, or \\"all met\\">", "reason": "<one sentence>"}"""
+
+_client: OpenAI | None = None
+
+
+def screen(corpus: str, title: str, text: str) -> dict:
+    """Return {"eligible": bool, "criterion": str, "reason": str, "model": str}."""
+    global _client
+    if _client is None:
+        _client = OpenAI()
+    system = COMMON.format(corpus_rule=CORPUS_RULES[corpus]) + "\n\n" + RESPONSE_FORMAT
+    user = f"Title: {title}\n\nText:\n{text[:MAX_CHARS]}"
+    resp = _client.chat.completions.create(
+        model=MODEL,
+        messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
+        response_format={"type": "json_object"},
+    )
+    result = json.loads(resp.choices[0].message.content)
+    return {
+        "eligible": bool(result.get("eligible")),
+        "criterion": str(result.get("criterion", "")),
+        "reason": str(result.get("reason", "")),
+        "model": MODEL,
+    }
