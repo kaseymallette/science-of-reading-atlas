@@ -17,20 +17,19 @@ The study uses a predefined taxonomy informed by two foundational research synth
 
 ### 1.2 Subject Taxonomy
 
-The taxonomy consists of 10 subject areas.
+The taxonomy consists of 9 subject areas: the five components identified by the National Reading Panel (2000) and four extended areas from Duke and Cartwright (2021).
 
-| Subject Area | Category |
+| Subject Area | Source |
 |---|---|
-| Phonemic awareness | National Reading Panel |
-| Phonics | National Reading Panel |
-| Fluency | National Reading Panel |
-| Vocabulary | National Reading Panel |
-| Reading comprehension | National Reading Panel |
-| Oral language | Extended taxonomy |
-| Assessment | Extended taxonomy |
-| Motivation and engagement | Extended taxonomy |
-| Writing and spelling | Extended taxonomy |
-| Bilingual and English language learners | Extended taxonomy |
+| Phonemic awareness | National Reading Panel (2000) |
+| Phonics | National Reading Panel (2000) |
+| Fluency | National Reading Panel (2000) |
+| Vocabulary | National Reading Panel (2000) |
+| Reading comprehension | National Reading Panel (2000) |
+| Oral language | Duke and Cartwright (2021) |
+| Assessment | Duke and Cartwright (2021) |
+| Motivation and engagement | Duke and Cartwright (2021) |
+| Writing and spelling | Duke and Cartwright (2021) |
 
 ### 1.3 Subject Representation
 
@@ -79,7 +78,7 @@ Corpus-specific inclusion and exclusion criteria:
 
 | Corpus | Include | Exclude |
 |---|---|---|
-| Scholarly research | Peer-reviewed journal articles, either empirical studies or practitioner articles that describe specific reading instruction methods and cite the research evidence for them, mainly about reading instruction or reading development (including the component skills in the ten subject areas) in school or classroom settings, including studies of teacher preparation, knowledge, or professional development for teaching K–3 reading | Editorials, opinion pieces, personal or reflective classroom accounts, tip lists and quick-ideas pieces, brief reports under 8 pages, studies mainly evaluating an app, software, game, or commercial product, dissertations, literature reviews, meta-analyses; conceptual papers that do not describe instructional approaches; neuroscience, brain-imaging, and genetics studies; studies mainly about developmental psychology, cognition, or general child development in which reading is one outcome among others |
+| Scholarly research | Peer-reviewed journal articles, either empirical studies or practitioner articles that describe specific reading instruction methods and cite the research evidence for them, mainly about reading instruction or reading development (including the component skills in the subject areas of Section 1.2, and the reading development of bilingual and English language learners) in school or classroom settings, including studies of teacher preparation, knowledge, or professional development for teaching K–3 reading | Editorials, opinion pieces, personal or reflective classroom accounts, tip lists and quick-ideas pieces, brief reports under 8 pages, studies mainly evaluating an app, software, game, or commercial product, dissertations, literature reviews, meta-analyses; conceptual papers that do not describe instructional approaches; neuroscience, brain-imaging, and genetics studies; studies mainly about developmental psychology, cognition, or general child development in which reading is one outcome among others |
 | Scholarly commentary | Conceptual, theoretical, review, or commentary articles (including narrative research reviews, position papers, and critiques) whose main subject is the science of reading: its research base, its definition, the debates about it, or its implications for teaching beginning readers (prekindergarten through grade 3), including reading policy and teacher preparation. Authors may be from any country, because commentary is written from the author's own perspective | Empirical studies (these belong to scholarly research), statistical meta-analyses, short editorials, issue introductions, columns, interviews, book reviews, conference abstracts, corrections, dissertations, articles mainly about adolescent or adult reading, articles under 8 pages |
 | State legislation | Enacted bills whose primary purpose is reading or literacy (including dyslexia bills), or that contain a named or substantive reading act or part (such as a "Reads Act"), even within a larger bill; reading provisions must apply to K–3 | Failed or pending bills; budget and appropriations bills that only fund programs; bills whose reading provisions are incidental |
 | State educational agencies | Official instructional standards, regulations, and literacy guidance | Unofficial third-party summaries |
@@ -87,7 +86,7 @@ Corpus-specific inclusion and exclusion criteria:
 
 ### 2.4 Search Strategy
 
-Scholarly research, trade press, and nonprofit newsrooms are searched the same way, in three tiers: (1) science of reading: `"science of reading"`; (2) reading: `"reading"`, `"early literacy"`, or teacher education (`"teacher preparation"`, `"teacher education"`, `"teacher knowledge"`, `"professional development"`); (3) the ten subject areas in Section 1.2. Each document belongs to the first tier it matches. State legislation and state educational agency documents are identified through each state's listings.
+Scholarly research, trade press, and nonprofit newsrooms are searched the same way, in three tiers: (1) science of reading: `"science of reading"`; (2) reading: `"reading"`, `"early literacy"`, or teacher education (`"teacher preparation"`, `"teacher education"`, `"teacher knowledge"`, `"professional development"`); (3) subject-area terms: the subject areas in Section 1.2 plus bilingual and English learner terms, which were part of the search when the corpora were collected. Each document belongs to the first tier it matches. State legislation and state educational agency documents are identified through each state's listings.
 
 All searches are run once, and the search date is recorded.
 
@@ -95,7 +94,7 @@ All searches are run once, and the search date is recorded.
 
 **Scholarly commentary (OpenAlex).** Searches match `"science of reading"` in titles and abstracts of English-language journal articles published 2016 through 2025 in peer-reviewed sources (DOAJ or OpenAlex core), with no open-access or country filter.
 
-**Trade press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against three tiers, and each headline belongs to the first tier it matches: (1) science of reading: `"science of reading"`; (2) reading: `"reading"`, `"early literacy"`, `"teacher preparation"`, `"teacher prep"`, `"teacher education"`, `"teacher knowledge"`, or `"professional development"`; (3) the ten subject areas: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Subject phrases that contain "reading" also match the first tier, which takes precedence. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
+**Trade press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against three tiers, and each headline belongs to the first tier it matches: (1) science of reading: `"science of reading"`; (2) reading: `"reading"`, `"early literacy"`, `"teacher preparation"`, `"teacher prep"`, `"teacher education"`, `"teacher knowledge"`, or `"professional development"`; (3) subject-area terms: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Subject phrases that contain "reading" also match the first tier, which takes precedence. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
 
 **Nonprofit education newsrooms (Chalkbeat, The Hechinger Report, The 74).** The inventory consists of every article from 2016 through 2025 listed by the three outlets: Chalkbeat's section sitemaps (publication dates are in the article URL) and the WordPress REST API of The Hechinger Report and The 74 (including The 74's early-childhood section, Zero2Eight). Headline slugs are matched against the same three tiers as Education Week. All three sites allow general crawlers in `robots.txt` and set no crawl delay; requests are spaced 2 seconds (Chalkbeat) or 5 seconds (The Hechinger Report and The 74) apart, with longer pauses when a site returns HTTP 429. Opinion and first-person pieces are identified from the article URL. All three outlets publish without a paywall.
 
@@ -287,7 +286,7 @@ Concatenate each subject name and its corresponding definition into a single inp
 
 Format: `Subject name: Subject definition`
 
-Generate one embedding per subject area, producing 10 subject embeddings.
+Generate one embedding per subject area, producing 9 subject embeddings.
 
 ### 4.3 Passage Embeddings
 
@@ -309,14 +308,14 @@ Where:
 
 - `N` = total number of passages.
 - `P` = passage embedding matrix of dimensions N × 384.
-- `Q` = subject embedding matrix of dimensions 10 × 384.
-- `S` = cosine similarity matrix of dimensions N × 10.
+- `Q` = subject embedding matrix of dimensions 9 × 384.
+- `S` = cosine similarity matrix of dimensions N × 9.
 
 ### 5.2 Measurement
 
 Retain continuous cosine similarity scores without applying classification thresholds.
 
-Each passage receives 10 independent similarity scores. Subject areas are not mutually exclusive, and scores are not normalized to sum to one.
+Each passage receives 9 independent similarity scores. Subject areas are not mutually exclusive, and scores are not normalized to sum to one.
 
 Cosine similarity measures semantic relatedness to the expert-defined subject areas. It does not establish subject presence, factual agreement, or causal transmission.
 
@@ -326,7 +325,7 @@ The pipeline produces a passage-level similarity matrix containing one row per p
 
 ### 5.4 Comparison
 
-The primary comparison is across the six corpora: each corpus's distribution of passage similarity scores for each of the 10 subject areas is compared with every other corpus. Each corpus is kept separate in all analyses, so differences within a domain (for example, scholarly research versus scholarly commentary) remain visible.
+The primary comparison is across the six corpora: each corpus's distribution of passage similarity scores for each of the 9 subject areas is compared with every other corpus. Each corpus is kept separate in all analyses, so differences within a domain (for example, scholarly research versus scholarly commentary) remain visible.
 
 Results are also aggregated to the three domains (scholarly, policy, popular press) by pooling each domain's two corpora, to compare domains with each other.
 
