@@ -1,6 +1,6 @@
 # Science of Reading Atlas
 
-A computational comparative analysis of the semantic representation of the science of reading across scholarly research, popular press, state legislation, and state educational agencies.
+A computational comparative analysis of the semantic representation of the science of reading across three domains (scholarly, policy, and popular press), each represented by two corpora: scholarly research and scholarly commentary; state legislation and state educational agency guidance; and trade press and nonprofit education newsrooms.
 
 ## Research Question
 
@@ -46,28 +46,32 @@ The subject definitions are established before semantic analysis.
 
 ### 2.1 Corpora
 
-The study consists of four distinct document corpora, with 50 documents per corpus.
+The study consists of six document corpora in three domains, with 50 documents per corpus. Within each domain, one corpus represents the domain's primary documents and the other represents how the domain interprets or explains them.
 
-| Corpus | Data Source | Documents |
-|---|---|---:|
-| Scholarly research | OpenAlex | 50 |
-| Popular press | Education Week | 50 |
-| State legislation | Shanker Institute | 50 |
-| State educational agencies | The Reading League Compass | 50 |
-| **Total** | | **200** |
+| Domain | Corpus | Document IDs | Data Source | Documents |
+|---|---|---|---|---:|
+| Scholarly | Scholarly research | `SCH` | OpenAlex | 50 |
+| Scholarly | Scholarly commentary | `SCC` | OpenAlex, plus researcher-selected articles | 50 |
+| Policy | State legislation | `LEG` | Shanker Institute | 50 |
+| Policy | State educational agencies | `AGY` | The Reading League Compass | 50 |
+| Popular press | Trade press | `PRS` | Education Week | 50 |
+| Popular press | Nonprofit education newsrooms | `PNP` | Chalkbeat, The Hechinger Report, The 74 | 50 |
+| **Total** | | | | **300** |
+
+The six corpora are the primary unit of comparison (Section 5.4); results are also aggregated by domain.
 
 The legislative and educational agency corpora will cover all 50 U.S. states, with one document per state per corpus. Washington, D.C., and U.S. territories are excluded.
 
 ### 2.2 Temporal Scope
 
-Documents published or enacted from January 1, 2000, onward. Scholarly research and popular press are limited to 2016 through 2025.
+Documents published or enacted from January 1, 2000, onward. Scholarly research, scholarly commentary, trade press, and nonprofit newsrooms are limited to 2016 through 2025.
 
 ### 2.3 Inclusion Criteria
 
 All documents must:
 
 - Be written in English.
-- Concern K–3 reading development or instruction in the United States.
+- Concern K–3 reading development or instruction in the United States (scholarly commentary instead concerns the science of reading as it applies to beginning readers, and its authors may be from any country).
 - Fall within the specified temporal scope.
 - Have accessible full text.
 
@@ -76,19 +80,24 @@ Corpus-specific inclusion and exclusion criteria:
 | Corpus | Include | Exclude |
 |---|---|---|
 | Scholarly research | Peer-reviewed journal articles, either empirical studies or practitioner articles that describe specific reading instruction methods and cite the research evidence for them, mainly about reading instruction or reading development (including the component skills in the ten subject areas) in school or classroom settings, including studies of teacher preparation, knowledge, or professional development for teaching K–3 reading | Editorials, opinion pieces, personal or reflective classroom accounts, tip lists and quick-ideas pieces, brief reports under 8 pages, studies mainly evaluating an app, software, game, or commercial product, dissertations, literature reviews, meta-analyses; conceptual papers that do not describe instructional approaches; neuroscience, brain-imaging, and genetics studies; studies mainly about developmental psychology, cognition, or general child development in which reading is one outcome among others |
-| Popular press | Reported articles mainly about reading development or instruction in the early or elementary grades, including the preparation or professional development of the teachers who teach them (specific grades need not be named) | Opinion pieces, advertisements; articles mainly about middle or high school, adult literacy, or education politics; articles mainly about a product, app, media program, company, or fundraising campaign |
+| Scholarly commentary | Conceptual, theoretical, review, or commentary articles (including narrative research reviews, position papers, and critiques) whose main subject is the science of reading: its research base, its definition, the debates about it, or its implications for teaching beginning readers (prekindergarten through grade 3), including reading policy and teacher preparation. Authors may be from any country, because commentary is written from the author's own perspective | Empirical studies (these belong to scholarly research), statistical meta-analyses, short editorials, issue introductions, columns, interviews, book reviews, conference abstracts, corrections, dissertations, articles mainly about adolescent or adult reading, articles under 8 pages |
 | State legislation | Enacted bills whose primary purpose is reading or literacy (including dyslexia bills), or that contain a named or substantive reading act or part (such as a "Reads Act"), even within a larger bill; reading provisions must apply to K–3 | Failed or pending bills; budget and appropriations bills that only fund programs; bills whose reading provisions are incidental |
 | State educational agencies | Official instructional standards, regulations, and literacy guidance | Unofficial third-party summaries |
+| Trade press and nonprofit newsrooms | Reported articles mainly about reading development or instruction in the early or elementary grades, including the preparation or professional development of the teachers who teach them (specific grades need not be named) | Opinion and first-person pieces, advertisements; articles mainly about middle or high school, adult literacy, or education politics; articles mainly about a product, app, media program, company, or fundraising campaign; reposts and roundup briefs of stories already selected |
 
 ### 2.4 Search Strategy
 
-Scholarly research and popular press are searched the same way, in three tiers: (1) science of reading: `"science of reading"`; (2) reading: `"reading"`, `"early literacy"`, or teacher education (`"teacher preparation"`, `"teacher education"`, `"teacher knowledge"`, `"professional development"`); (3) the ten subject areas in Section 1.2. Each document belongs to the first tier it matches. State legislation and state educational agency documents are identified through each state's listings.
+Scholarly research, trade press, and nonprofit newsrooms are searched the same way, in three tiers: (1) science of reading: `"science of reading"`; (2) reading: `"reading"`, `"early literacy"`, or teacher education (`"teacher preparation"`, `"teacher education"`, `"teacher knowledge"`, `"professional development"`); (3) the ten subject areas in Section 1.2. Each document belongs to the first tier it matches. State legislation and state educational agency documents are identified through each state's listings.
 
 All searches are run once, and the search date is recorded.
 
 **Scholarly research (OpenAlex).** Searches match titles and abstracts for each publication year from 2016 through 2025. The first tier is `"science of reading"`, with no grade terms, because these articles rarely name grades; K–3 relevance is enforced at screening. The second and third tiers are combined with `kindergarten OR "first grade" OR "second grade" OR "third grade" OR "early elementary" OR "K-3" OR "primary grades" OR "early grades" OR "early literacy" OR "beginning readers" OR "young children" OR "struggling readers" OR "reading intervention" OR "reading interventions"`. The second tier is `"reading"`, `"early literacy"`, or a teacher education term (`"teacher preparation"`, `"teacher education"`, `"teacher knowledge"`, `"professional development"`) together with `"reading"` or `"literacy"`. The third tier is the same subject-area terms used for popular press: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Results are filtered to English-language, open-access journal articles with at least one author affiliated with a U.S. institution. Peer review is established from the journal: it must be listed in the Directory of Open Access Journals (DOAJ) or be an OpenAlex core source (journals meeting the CWTS Leiden criteria for peer-reviewed scholarly journals).
 
-**Popular press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against three tiers, and each headline belongs to the first tier it matches: (1) science of reading: `"science of reading"`; (2) reading: `"reading"`, `"early literacy"`, `"teacher preparation"`, `"teacher prep"`, `"teacher education"`, `"teacher knowledge"`, or `"professional development"`; (3) the ten subject areas: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Subject phrases that contain "reading" also match the first tier, which takes precedence. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
+**Scholarly commentary (OpenAlex).** Searches match `"science of reading"` in titles and abstracts of English-language journal articles published 2016 through 2025 in peer-reviewed sources (DOAJ or OpenAlex core), with no open-access or country filter.
+
+**Trade press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against three tiers, and each headline belongs to the first tier it matches: (1) science of reading: `"science of reading"`; (2) reading: `"reading"`, `"early literacy"`, `"teacher preparation"`, `"teacher prep"`, `"teacher education"`, `"teacher knowledge"`, or `"professional development"`; (3) the ten subject areas: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Subject phrases that contain "reading" also match the first tier, which takes precedence. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
+
+**Nonprofit education newsrooms (Chalkbeat, The Hechinger Report, The 74).** The inventory consists of every article from 2016 through 2025 listed by the three outlets: Chalkbeat's section sitemaps (publication dates are in the article URL) and the WordPress REST API of The Hechinger Report and The 74 (including The 74's early-childhood section, Zero2Eight). Headline slugs are matched against the same three tiers as Education Week. All three sites allow general crawlers in `robots.txt` and set no crawl delay; requests are spaced 2 seconds (Chalkbeat) or 5 seconds (The Hechinger Report and The 74) apart, with longer pauses when a site returns HTTP 429. Opinion and first-person pieces are identified from the article URL. All three outlets publish without a paywall.
 
 **State legislation (Shanker Institute).** Each state's inventory consists of the enacted laws listed for that state in the Albert Shanker Institute's Survey of State Reading Legislation, retrieved from its "State View" sheet on Tableau Public with requests spaced 10 seconds apart per Tableau Public's crawl delay. The bill text used is the PDF linked for each law in the Shanker database.
 
@@ -96,14 +105,16 @@ All searches are run once, and the search date is recorded.
 
 ### 2.5 Document Selection
 
-States are not randomly selected. Randomization applies only to scholarly research and popular press document selection.
+States are not randomly selected. Randomization applies only to the scholarly and popular press corpora.
 
 Before sorting, source URLs are normalized: scholarly articles use their DOI URL (`https://doi.org/...`); all other URLs use `https`, a lowercase host, no trailing slash, no fragment, and no tracking parameters. Duplicate URLs are removed.
 
-Each year and tier (scholarly research and popular press) is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Each state's inventory (state legislation and state educational agencies) is sorted from most recent to oldest by enactment or publication date. Documents with the same year are ordered by sorting on normalized source URL and shuffling with `random.Random(42)`. Candidates are screened against the inclusion criteria in that order, without replacement, until the quota is filled:
+Each year and tier (scholarly research and trade press), each tier (nonprofit newsrooms), and the full candidate list (scholarly commentary) is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Each state's inventory (state legislation and state educational agencies) is sorted from most recent to oldest by enactment or publication date. Documents with the same year are ordered by sorting on normalized source URL and shuffling with `random.Random(42)`. Candidates are screened against the inclusion criteria in that order, without replacement, until the quota is filled:
 
 - Scholarly research: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates.
-- Popular press: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates.
+- Scholarly commentary: 50 eligible articles from 2016 through 2025, with no per-year quota (the phrase "science of reading" is rare in journals before 2020). Seven articles were selected by the researchers before seeded selection (`SCC-001` to `SCC-007`): five from the *Reading Research Quarterly* science of reading special issue (2020–2021), Reinking et al. (2023), and Castles, Rastle, and Nation (2018); the last does not match the search phrase. The remaining 43 are screened in seeded order. Open-access articles are screened on full text. Paywalled articles are screened on their abstract; those that pass are retrieved manually by the researchers (`data/manual_retrieval_conceptual.csv`) and screened again on full text.
+- Trade press: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates.
+- Nonprofit newsrooms: 50 eligible articles from 2016 through 2025, pooled across the three outlets, with no per-year or per-outlet quota. Candidates are screened in seeded order tier by tier across all years: all science of reading candidates, then all reading candidates; subject-area candidates are used only with the researchers' approval. Because coverage grew after 2020, this corpus leans toward recent years, and comparisons with trade press account for publication year.
 - State legislation: the most recent eligible enacted legislative document per state.
 - State educational agencies: the most recent eligible official educational agency document per state.
 
@@ -122,7 +133,7 @@ Scholarly research candidates per year and tier:
 | 2024 | 12 | 142 | 281 | 5 |
 | 2025 | 29 | 158 | 298 | 5 |
 
-Popular press candidates per year and tier (opinion pieces, videos, and sponsored content removed):
+Trade press candidates per year and tier (opinion pieces, videos, and sponsored content removed):
 
 | Year | Science of reading | Reading | Subject areas | Articles |
 |---|---|---|---|---|
@@ -200,7 +211,9 @@ Criteria that can be verified from source metadata (document type, language, dat
 
 For scholarly research, accessible full text means a PDF of at least 8 pages that yields at least 5,000 characters of extractable text and can be retrieved from, in order: a PDF link listed in OpenAlex; a PDF link declared (`citation_pdf_url`) on an open-access landing page or DOI page listed in OpenAlex; or ERIC, for a record with an exactly matching title. Articles available only as HTML are excluded.
 
-For popular press, accessible full text means the article page yields at least 2,000 characters of extracted text without authentication.
+For scholarly commentary, accessible full text means a PDF of at least 8 pages, retrieved as for scholarly research or obtained by the researchers.
+
+For trade press and nonprofit newsrooms, accessible full text means the article page yields at least 2,000 characters of extracted text without authentication.
 
 For state legislation, accessible full text means the bill text PDF linked in the Shanker database yields at least 1,000 characters of extractable text. Bills longer than 40,000 characters are screened on an excerpt: the first 4,000 characters plus every passage mentioning reading or literacy, each with six lines of context, capped at 40,000 characters.
 
@@ -221,16 +234,6 @@ Each document will retain the following metadata:
 - SHA-256 hash of the original downloaded file, calculated before preprocessing
 
 Downloaded source files are not redistributed in this repository. The SHA-256 hash identifies the exact file analyzed.
-
-### 2.8 Conceptual Supplement
-
-A supplemental scholarly corpus of 50 conceptual articles (document IDs `SCC-001` onward) is collected separately from the main scholarly corpus, so that analyses can be run with and without it.
-
-- **Inclusion:** conceptual, theoretical, review, or commentary articles (including narrative research reviews, position papers, and critiques) whose main subject is the science of reading: its research base, its definition, the debates about it, or its implications for teaching beginning readers (prekindergarten through grade 3), including reading policy and teacher preparation. Authors may be from any country, because commentary is written from the author's own perspective; the main scholarly corpus remains limited to U.S. studies.
-- **Exclusion:** empirical studies (these belong to the main scholarly corpus), statistical meta-analyses, short editorials, issue introductions, columns, interviews, book reviews, conference abstracts, corrections, dissertations, articles mainly about adolescent or adult reading, and articles under 8 pages.
-- **Search:** OpenAlex journal articles in English, 2016–2025, with `"science of reading"` in the title or abstract, in peer-reviewed sources (DOAJ or OpenAlex core), with no open-access or country filter (195 candidates). There is no per-year quota.
-- **Researcher-selected articles:** seven articles were chosen by the researchers before seeded selection (`SCC-001` to `SCC-007`): five from the *Reading Research Quarterly* science of reading special issue (2020–2021), Reinking et al. (2023), and Castles, Rastle, and Nation (2018). The last does not match the search phrase and was added by the researchers.
-- **Seeded selection:** the remaining candidates are sorted by normalized source URL, shuffled with `random.Random(42)`, and screened in that order until the corpus reaches 50. Open-access articles are screened on full text. Paywalled articles are screened on their abstract; those that pass are retrieved manually by the researchers (`data/manual_retrieval_conceptual.csv`) and screened again on full text.
 
 ## 3. Text Processing
 
@@ -321,6 +324,12 @@ Cosine similarity measures semantic relatedness to the expert-defined subject ar
 
 The pipeline produces a passage-level similarity matrix containing one row per passage and one similarity score per subject area, with passage identifiers linking each observation to its original document.
 
+### 5.4 Comparison
+
+The primary comparison is across the six corpora: each corpus's distribution of passage similarity scores for each of the 10 subject areas is compared with every other corpus. Each corpus is kept separate in all analyses, so differences within a domain (for example, scholarly research versus scholarly commentary) remain visible.
+
+Results are also aggregated to the three domains (scholarly, policy, popular press) by pooling each domain's two corpora, to compare domains with each other.
+
 ## Setup
 
 ### Requirements
@@ -371,7 +380,17 @@ uv run src/collect_openalex.py select
 
 `inventory` runs the OpenAlex searches for each year and tier and saves `data/inventory/scholarly/openalex.json`. `select` screens 5 articles per year, tier by tier in seed-42 order, and writes `data/manifest.csv`, `data/screening_log.csv`, and full-text PDFs to `data/raw/scholarly/`. `select 2016 reading` screens one year and one tier only. Raw files are not committed to the repository.
 
-Popular press corpus:
+Scholarly commentary corpus:
+
+```bash
+uv run src/collect_conceptual.py inventory
+uv run src/collect_conceptual.py researcher
+uv run src/collect_conceptual.py select
+```
+
+`inventory` runs the OpenAlex search and saves `data/inventory/scholarly_conceptual/openalex.json`. `researcher` adds the seven researcher-selected articles from PDFs in `data/manual/scholarly/`. `select` screens the remaining candidates in seed-42 order, saves open-access PDFs to `data/raw/scholarly_conceptual/`, and lists paywalled candidates that pass abstract screening in `data/manual_retrieval_conceptual.csv`.
+
+Trade press corpus:
 
 ```bash
 uv run src/collect_edweek.py sitemaps
@@ -389,3 +408,24 @@ uv run src/collect_legislation.py select
 ```
 
 `inventory` downloads each state's enacted laws from the Shanker Institute database (about 9 minutes) and saves `data/inventory/legislation/shanker.json`. `select` screens each state's laws from most recent to oldest and saves the first eligible bill's PDF to `data/raw/legislation/`.
+
+Nonprofit newsrooms corpus:
+
+```bash
+uv run src/collect_newsrooms.py urls chalkbeat
+uv run src/collect_newsrooms.py urls hechinger
+uv run src/collect_newsrooms.py urls the74
+uv run src/collect_newsrooms.py inventory
+uv run src/collect_newsrooms.py select
+```
+
+`urls` lists every 2016–2025 article from one outlet (resumable; the three can run at the same time) and saves `data/inventory/press_nonprofit/urls_<outlet>.json`. `inventory` filters those by headline tier and saves `data/inventory/press_nonprofit/inventory.json`. `select` screens 50 articles across all years, tier by tier in seed-42 order, and saves the original HTML to `data/raw/press_nonprofit/`.
+
+State educational agencies corpus:
+
+```bash
+uv run src/collect_compass.py inventory
+uv run src/collect_compass.py ingest-saved
+```
+
+`inventory` reads each state's page on The Reading League Compass (about 9 minutes, because of the 10-second crawl delay) and saves every linked document to `data/inventory/agencies/compass.json`. `ingest-saved` adds state pages saved from a browser to `data/manual/agencies/`.
