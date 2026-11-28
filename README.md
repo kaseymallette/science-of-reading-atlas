@@ -103,7 +103,7 @@ All searches are run once, and the search date is recorded.
 | Assessment | `"reading assessment" OR "reading screening" OR "progress monitoring"` |
 | Writing and spelling | `"writing instruction" OR "spelling instruction" OR spelling` |
 
-**Popular press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against three tiers, and each headline belongs to the first tier it matches: (1) reading: `"reading"` or `"science of reading"`; (2) reading panel pillars: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"vocabulary"`, or `"comprehension"`; (3) extended subject areas, using the scholarly search phrases: `"oral language"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"progress monitoring"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Extended phrases that contain "reading" (reading motivation, engagement, assessment, and screening) fall in the first tier. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
+**Popular press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against two tiers, and each headline belongs to the first tier it matches: (1) reading: `"reading"`, `"science of reading"`, or a reading panel pillar (`"phonemic awareness"`, `"phonics"`, `"fluency"`, `"vocabulary"`, or `"comprehension"`); (2) extended subject areas, using the scholarly search phrases: `"oral language"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"progress monitoring"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Extended phrases that contain "reading" (reading motivation, engagement, assessment, and screening) fall in the first tier. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
 
 **State legislation (Shanker Institute).** Each state's inventory consists of the enacted laws listed for that state in the Albert Shanker Institute's Survey of State Reading Legislation, retrieved from its "State View" sheet on Tableau Public with requests spaced 10 seconds apart per Tableau Public's crawl delay. The bill text used is the PDF linked for each law in the Shanker database.
 
@@ -118,24 +118,24 @@ Before sorting, source URLs are normalized: scholarly articles use their DOI URL
 Each search group (scholarly research) and each popular press year and tier is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Each state's inventory (state legislation and state educational agencies) is sorted from most recent to oldest by enactment or publication date. Documents with the same year are ordered by sorting on normalized source URL and shuffling with `random.Random(42)`. Candidates are screened against the inclusion criteria in that order, without replacement, until the quota is filled:
 
 - Scholarly research: 5 eligible articles from each search group, for a total of 50. Search groups are processed in the order listed in Section 2.4. An article already screened in an earlier search group is not screened again; its earlier decision applies. Articles found by the bilingual and English language learners search are assigned only to that search group.
-- Popular press: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, all first-tier (reading) candidates are screened in seeded order before any second-tier (pillars) candidates, and all second-tier candidates before any third-tier (extended) candidates.
+- Popular press: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, all first-tier (reading) candidates are screened in seeded order before any second-tier (extended) candidates.
 - State legislation: the most recent eligible enacted legislative document per state.
 - State educational agencies: the most recent eligible official educational agency document per state.
 
 Popular press candidates per year and tier (opinion pieces, videos, and sponsored content removed):
 
-| Year | Reading | Pillars | Extended | Articles |
-|---|---|---|---|---|
-| 2016 | 36 | 1 | 38 | 5 |
-| 2017 | 38 | 0 | 30 | 5 |
-| 2018 | 19 | 0 | 28 | 5 |
-| 2019 | 29 | 7 | 18 | 5 |
-| 2020 | 26 | 2 | 20 | 5 |
-| 2021 | 10 | 0 | 2 | 5 |
-| 2022 | 29 | 2 | 8 | 5 |
-| 2023 | 48 | 5 | 27 | 5 |
-| 2024 | 42 | 1 | 28 | 5 |
-| 2025 | 40 | 1 | 20 | 5 |
+| Year | Reading | Extended | Articles |
+|---|---|---|---|
+| 2016 | 37 | 38 | 5 |
+| 2017 | 38 | 30 | 5 |
+| 2018 | 19 | 28 | 5 |
+| 2019 | 36 | 18 | 5 |
+| 2020 | 28 | 20 | 5 |
+| 2021 | 10 | 2 | 5 |
+| 2022 | 31 | 8 | 5 |
+| 2023 | 53 | 27 | 5 |
+| 2024 | 43 | 28 | 5 |
+| 2025 | 41 | 20 | 5 |
 
 State legislation selected for each state (47 of 50 states; no eligible law for Hawaii, Massachusetts, or Washington):
 

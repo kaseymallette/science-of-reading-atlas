@@ -28,8 +28,8 @@ from atlas.common import (
 
 CORPUS = "press"
 # README 2.4-2.5: the last 10 full years, 5 articles per year. Within each year, headlines
-# are screened tier by tier: every "reading" headline first, then the reading panel
-# pillars, then the extended subject areas. Each headline belongs to the first tier it
+# are screened tier by tier: every reading headline ("reading", "science of reading", or a
+# reading panel pillar) first, then the extended subject areas. Each headline belongs to the first tier it
 # matches (whole words in the headline slug of the article URL).
 YEARS = [str(y) for y in range(2016, 2026)]
 PER_YEAR = 5
@@ -38,8 +38,8 @@ CRAWL_DELAY = 10
 SITEMAP_INDEX = "https://www.edweek.org/sitemap.xml"
 NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 TIERS = [
-    ("reading", ["reading", "science of reading"]),
-    ("pillars", ["phonemic awareness", "phonics", "fluency", "vocabulary", "comprehension"]),
+    ("reading", ["reading", "science of reading",
+                 "phonemic awareness", "phonics", "fluency", "vocabulary", "comprehension"]),
     # Same phrases as the scholarly search groups; those containing "reading" (reading
     # motivation, engagement, assessment, screening) already fall in the first tier.
     ("extended", ["oral language", "english learners", "english language learners",

@@ -16,9 +16,7 @@
  "tiers": {
   "reading": [
    "reading",
-   "science of reading"
-  ],
-  "pillars": [
+   "science of reading",
    "phonemic awareness",
    "phonics",
    "fluency",
@@ -287,7 +285,7 @@
    "slug": "opinion-12-words-that-should-be-in-our-educational-vocabulary",
    "month": "2016-03",
    "year": "2016",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "vocabulary"
    ]
@@ -377,7 +375,7 @@
    "slug": "can-latin-help-younger-students-build-vocabulary",
    "month": "2016-04",
    "year": "2016",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "vocabulary"
    ]
@@ -387,7 +385,7 @@
    "slug": "opinion-a-collaborative-strategy-building-fluency-with-numbers-video",
    "month": "2016-04",
    "year": "2016",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "fluency"
    ]
@@ -557,7 +555,7 @@
    "slug": "opinion-six-ways-to-fluency-for-world-language-learners",
    "month": "2016-05",
    "year": "2016",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "fluency"
    ]
@@ -799,7 +797,8 @@
    "year": "2016",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -1267,7 +1266,7 @@
    "slug": "opinion-oral-competency-for-world-language-fluency",
    "month": "2016-12",
    "year": "2016",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "fluency"
    ]
@@ -1597,7 +1596,7 @@
    "slug": "opinion-author-interview-101-strategies-to-make-academic-vocabulary-stick",
    "month": "2017-04",
    "year": "2017",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "vocabulary"
    ]
@@ -1917,7 +1916,7 @@
    "slug": "opinion-teaching-phonics-to-english-language-learners-in-high-school-video",
    "month": "2017-07",
    "year": "2017",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -2327,7 +2326,7 @@
    "slug": "opinion-understanding-vocabulary-through-hand-movements-video",
    "month": "2017-12",
    "year": "2017",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "vocabulary"
    ]
@@ -2517,7 +2516,7 @@
    "slug": "opinion-helping-english-learners-understand-vocabulary-with-7-steps-video",
    "month": "2018-04",
    "year": "2018",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "vocabulary"
    ]
@@ -3167,7 +3166,7 @@
    "slug": "can-text-messages-home-help-build-vocabulary-q-a-with-temple-university-researchers",
    "month": "2019-01",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "vocabulary"
    ]
@@ -3349,7 +3348,7 @@
    "slug": "opinion-explicit-phonics-instruction-its-not-just-for-students-with-dyslexia",
    "month": "2019-03",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -3382,7 +3381,8 @@
    "year": "2019",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -3610,7 +3610,7 @@
    "slug": "opinion-what-is-the-appropriate-role-of-phonics-instruction",
    "month": "2019-06",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -3630,7 +3630,7 @@
    "slug": "opinion-response-phonics-instruction-doesnt-have-to-be-boring-dull",
    "month": "2019-06",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -3640,7 +3640,7 @@
    "slug": "preschoolers-who-practice-phonics-show-stronger-math-skills-study-finds",
    "month": "2019-07",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -3682,7 +3682,8 @@
    "year": "2019",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "phonics"
    ]
   },
   {
@@ -3760,7 +3761,7 @@
    "slug": "opinion-teaching-vocabulary-takes-more-than-just-talking-about-words-during-read-aloud",
    "month": "2019-07",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "vocabulary"
    ]
@@ -3810,7 +3811,7 @@
    "slug": "opinion-study-leaves-unanswered-phonics-questions",
    "month": "2019-08",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -3820,7 +3821,7 @@
    "slug": "concept-words-key-to-comprehension",
    "month": "2019-09",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "comprehension"
    ]
@@ -3840,7 +3841,7 @@
    "slug": "phonics-vs-balanced-literacy-a-classroom-comparison",
    "month": "2019-10",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -3890,7 +3891,7 @@
    "slug": "curriculum-reviewer-edreports-will-start-evaluating-phonics-programs",
    "month": "2019-10",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -3943,7 +3944,8 @@
    "year": "2019",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "phonics"
    ]
   },
   {
@@ -4022,7 +4024,7 @@
    "slug": "more-than-phonics-how-to-boost-comprehension-for-early-readers",
    "month": "2019-12",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics",
     "comprehension"
@@ -4033,7 +4035,7 @@
    "slug": "is-phonics-boring-these-teachers-say-it-doesnt-have-to-be",
    "month": "2019-12",
    "year": "2019",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -4126,7 +4128,7 @@
    "slug": "teachers-are-divided-on-whether-phonics-is-getting-too-much-attention-survey-says",
    "month": "2020-01",
    "year": "2020",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -4147,7 +4149,7 @@
    "slug": "english-fluency-among-parents-why-it-matters-for-student-success",
    "month": "2020-01",
    "year": "2020",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "fluency"
    ]
@@ -4228,7 +4230,7 @@
    "slug": "opinion-dispelling-phonics-myths",
    "month": "2020-01",
    "year": "2020",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -4240,7 +4242,8 @@
    "year": "2020",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "phonics"
    ]
   },
   {
@@ -4369,7 +4372,7 @@
    "slug": "opinion-a-debate-over-phonics-instruction",
    "month": "2020-02",
    "year": "2020",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -4760,7 +4763,7 @@
    "slug": "opinion-more-books-not-more-phonics",
    "month": "2021-01",
    "year": "2021",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -4854,7 +4857,8 @@
    "year": "2021",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -4862,7 +4866,7 @@
    "slug": "opinion-beware-of-teaching-math-vocabulary-out-of-context",
    "month": "2021-07",
    "year": "2021",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "vocabulary"
    ]
@@ -5045,7 +5049,7 @@
    "slug": "phonics-wordle-how-two-teachers-are-using-the-viral-word-game",
    "month": "2022-02",
    "year": "2022",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -5485,7 +5489,7 @@
    "slug": "how-one-high-school-teacher-builds-vocabulary-and-rapport-with-her-students",
    "month": "2022-12",
    "year": "2022",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "vocabulary"
    ]
@@ -5545,7 +5549,7 @@
    "slug": "opinion-dear-lucy-phonics-only-is-a-worn-out-straw-man",
    "month": "2022-12",
    "year": "2022",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -5722,7 +5726,8 @@
    "year": "2023",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -5750,7 +5755,7 @@
    "slug": "why-one-education-policy-wonk-started-a-phonics-program-for-parents",
    "month": "2023-03",
    "year": "2023",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -5894,7 +5899,8 @@
    "year": "2023",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -5952,7 +5958,7 @@
    "slug": "what-is-math-fact-fluency-and-how-does-it-develop",
    "month": "2023-05",
    "year": "2023",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "fluency"
    ]
@@ -5993,7 +5999,7 @@
    "slug": "how-addition-fluency-develops-a-visual-explainer",
    "month": "2023-05",
    "year": "2023",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "fluency"
    ]
@@ -6013,7 +6019,7 @@
    "slug": "3-takeaways-about-math-fact-fluency",
    "month": "2023-05",
    "year": "2023",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "fluency"
    ]
@@ -6237,7 +6243,9 @@
    "year": "2023",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "phonics",
+    "comprehension"
    ]
   },
   {
@@ -6457,7 +6465,7 @@
    "slug": "opinion-we-need-a-new-way-to-teach-phonics",
    "month": "2023-10",
    "year": "2023",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -6570,7 +6578,7 @@
    "slug": "why-does-fact-fluency-matter-in-math-4-educators-offer-answers",
    "month": "2023-12",
    "year": "2023",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "fluency"
    ]
@@ -6676,7 +6684,8 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -6686,7 +6695,8 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -6706,7 +6716,8 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -6736,7 +6747,8 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -6786,7 +6798,8 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -6857,7 +6870,7 @@
    "slug": "opinion-students-need-math-fact-fluency",
    "month": "2024-01",
    "year": "2024",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "fluency"
    ]
@@ -6929,7 +6942,7 @@
    "slug": "opinion-how-to-expand-teens-vocabulary",
    "month": "2024-02",
    "year": "2024",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "vocabulary"
    ]
@@ -7033,7 +7046,8 @@
    "year": "2024",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "fluency"
    ]
   },
   {
@@ -7317,7 +7331,7 @@
    "slug": "math-fluency-is-all-about-problem-solving-do-we-teach-it-that-way",
    "month": "2024-09",
    "year": "2024",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "fluency"
    ]
@@ -7591,7 +7605,7 @@
    "slug": "researchers-created-a-phonics-program-with-dramatic-results-how-it-works",
    "month": "2025-01",
    "year": "2025",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonics"
    ]
@@ -7703,7 +7717,7 @@
    "slug": "video-how-everyday-objects-can-strengthen-phonemic-awareness",
    "month": "2025-03",
    "year": "2025",
-   "tier": "pillars",
+   "tier": "reading",
    "matched": [
     "phonemic awareness"
    ]
@@ -7735,7 +7749,8 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -7765,7 +7780,8 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -7796,7 +7812,8 @@
    "tier": "reading",
    "matched": [
     "reading",
-    "science of reading"
+    "science of reading",
+    "phonics"
    ]
   },
   {
@@ -7806,7 +7823,8 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -7979,7 +7997,8 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -8244,7 +8263,8 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "comprehension"
    ]
   },
   {
@@ -8264,7 +8284,8 @@
    "year": "2025",
    "tier": "reading",
    "matched": [
-    "reading"
+    "reading",
+    "phonemic awareness"
    ]
   },
   {
