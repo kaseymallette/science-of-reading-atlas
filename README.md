@@ -37,16 +37,20 @@ uv sync
 
 ### Environment Variables
 
+Copy the sample environment file and add your keys:
+
+```bash
+cp .env.example .env
+```
+
+The pipeline loads `.env` automatically. `.env` is gitignored, so keys are never committed. Variables set in the shell take precedence over `.env`.
+
 | Variable | Required | Purpose |
 |---|---|---|
 | `OPENAI_API_KEY` | Yes, for screening | OpenAI language-model screening (Section 1.6) |
 | `OPENAI_MODEL` | No | Screening model; defaults to `gpt-6.1-sol` |
 | `OPENAI_REASONING_EFFORT` | No | Screening reasoning effort; defaults to `medium` |
 | `OPENALEX_API_KEY` | No | Free key from [OpenAlex](https://openalex.org/settings/api) for a higher daily request limit |
-
-```bash
-export OPENAI_API_KEY=your-key
-```
 
 ### Usage
 
