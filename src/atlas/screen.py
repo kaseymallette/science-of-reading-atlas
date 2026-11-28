@@ -33,8 +33,10 @@ CORPUS_RULES = {
         "commentary, op-eds, letters, sponsored content, and advertisements are NOT eligible."
     ),
     "legislation": (
-        "It is an enacted bill containing reading-related provisions. Failed or pending bills "
-        "are NOT eligible."
+        "It is an enacted bill whose primary purpose concerns reading or literacy. Enactment "
+        "has already been verified from source metadata. Budget, appropriations, and omnibus "
+        "bills, and other bills whose main purpose is not reading or literacy, are NOT eligible "
+        "even if they contain reading-related provisions. Failed or pending bills are NOT eligible."
     ),
     "agency": (
         "It is an official instructional standard, regulation, or literacy guidance document "
