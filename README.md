@@ -6,6 +6,58 @@ A computational comparative analysis of the semantic representation of the scien
 
 How does the semantic representation of the major subject areas of the science of reading vary across different sources of information?
 
+## Setup
+
+### Requirements
+
+- Python 3.14
+- [uv](https://docs.astral.sh/uv/)
+
+On Apple Silicon Macs, use a native arm64 build of uv. An Intel (x86_64) build runs under Rosetta and installs packages for the wrong architecture. To check:
+
+```bash
+file "$(which uv)"
+```
+
+To install uv:
+
+```bash
+python3 -m pip install uv
+```
+
+### Installation
+
+```bash
+git clone https://github.com/kaseymallette/science-of-reading-atlas.git
+cd science-of-reading-atlas
+uv sync
+```
+
+`uv sync` creates `.venv` and installs the exact dependency versions pinned in `uv.lock`.
+
+### Environment Variables
+
+| Variable | Required | Purpose |
+|---|---|---|
+| `OPENAI_API_KEY` | Yes, for screening | OpenAI language-model screening (Section 1.6) |
+| `OPENAI_MODEL` | No | Screening model; defaults to `gpt-5-mini` |
+| `OPENALEX_API_KEY` | No | Free key from [OpenAlex](https://openalex.org/settings/api) for a higher daily request limit |
+
+```bash
+export OPENAI_API_KEY=your-key
+```
+
+### Usage
+
+Scholarly research corpus:
+
+```bash
+uv run src/collect_openalex.py inventory
+uv run src/collect_openalex.py select
+```
+
+`inventory` runs the 10 OpenAlex searches and saves them to `data/inventory/scholarly/`. `select` screens candidates in seed-42 order and writes `data/manifest.csv`, `data/screening_log.csv`, and full-text PDFs to `data/raw/scholarly/`. Raw files are not committed to the repository.
+
 ## 1. Data Collection
 
 ### 1.1 Corpora
