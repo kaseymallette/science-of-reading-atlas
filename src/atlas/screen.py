@@ -80,6 +80,18 @@ CORPUS_RULES = {
     ),
 }
 
+# The conceptual supplement (README 2.8) has its own frame: authors may be from any country,
+# and the document is a commentary or review rather than a study.
+CONCEPTUAL = """You are screening documents for a research study on the science of reading.
+
+A document is ELIGIBLE only if ALL of the following hold:
+- It is written in English.
+- It is a conceptual, theoretical, review, or commentary article (including narrative research reviews, position papers, and critiques) whose main subject is the science of reading: its research base, its definition, the debates about it, or its implications for teaching beginning readers (prekindergarten through grade 3), including reading policy and teacher preparation. Authors may be from any country.
+- Empirical studies that report original data collection or analysis are NOT eligible. Statistical meta-analyses are NOT eligible. Short editorials, issue introductions, columns, interviews, book reviews, conference abstracts, corrections, and dissertations are NOT eligible. Articles mainly about adolescent or adult reading are NOT eligible.
+- Publication in a peer-reviewed journal has already been verified from source metadata; do not judge peer-review status from the text.
+
+Borderline documents are NOT eligible. If you are unsure, answer not eligible."""
+
 RESPONSE_FORMAT = """Respond with JSON only:
 {"eligible": true or false, "criterion": "<the criterion that failed, or \\"all met\\">", "reason": "<one sentence>"}"""
 
@@ -91,7 +103,9 @@ def screen(corpus: str, title: str, text: str, max_chars: int = MAX_CHARS) -> di
     global _client
     if _client is None:
         _client = OpenAI()
-    system = COMMON.format(corpus_rule=CORPUS_RULES[corpus]) + "\n\n" + RESPONSE_FORMAT
+    frame = CONCEPTUAL if corpus == "scholarly_conceptual" else COMMON.format(
+        corpus_rule=CORPUS_RULES[corpus])
+    system = frame + "\n\n" + RESPONSE_FORMAT
     user = f"Screen this document and respond in JSON.\n\nTitle: {title}\n\nText:\n{text[:max_chars]}"
     resp = _client.responses.create(
         model=MODEL,
