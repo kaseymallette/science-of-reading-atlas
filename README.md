@@ -107,6 +107,21 @@ Each year and tier (scholarly research and popular press) is sorted by normalize
 - State legislation: the most recent eligible enacted legislative document per state.
 - State educational agencies: the most recent eligible official educational agency document per state.
 
+Scholarly research candidates per year and tier:
+
+| Year | Reading | Subject areas | Articles |
+|---|---|---|---|
+| 2016 | 69 | 58 | 5 |
+| 2017 | 59 | 55 | 5 |
+| 2018 | 68 | 62 | 5 |
+| 2019 | 72 | 69 | 5 |
+| 2020 | 55 | 59 | 5 |
+| 2021 | 60 | 81 | 5 |
+| 2022 | 60 | 95 | 5 |
+| 2023 | 59 | 99 | 5 |
+| 2024 | 66 | 83 | 5 |
+| 2025 | 78 | 107 | 5 |
+
 Popular press candidates per year and tier (opinion pieces, videos, and sponsored content removed):
 
 | Year | Reading | Subject areas | Articles |
