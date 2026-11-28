@@ -284,6 +284,7 @@ def reassign() -> None:
 MANUAL_DIR = RAW_DIR.parent / "manual" / CORPUS
 MANUAL_LIST = RAW_DIR.parent / "manual_retrieval_list.csv"
 SPARES = 2
+FULL_GROUP_SPARES = 3
 
 
 def manual_filename(url: str) -> str:
@@ -303,16 +304,19 @@ def manual_list() -> None:
     manifest = [r for r in read_manifest() if r["corpus"] == CORPUS]
     selected = {r["source_url"] for r in manifest}
     exclusive = exclusive_urls()
-    listed: set[str] = set()
-    rows = []
+    # Keep groups already on the list as they are; add only groups not yet listed.
+    rows = list(csv.DictReader(MANUAL_LIST.open(encoding="utf-8"))) if MANUAL_LIST.exists() else []
+    listed: set[str] = {r["link"] for r in rows}
+    done = {r["group"] for r in rows}
     for slug, _ in GROUPS:
-        need = PER_GROUP - sum(1 for r in manifest if r["search_group"] == slug)
-        if need <= 0:
+        if slug in done:
             continue
+        need = max(0, PER_GROUP - sum(1 for r in manifest if r["search_group"] == slug))
+        target = need + SPARES if need else FULL_GROUP_SPARES
         inv = json.loads((INVENTORY_DIR / CORPUS / f"{slug}.json").read_text())
         found = 0
         for rank, rec in enumerate(seeded_order(inv["records"]), start=1):
-            if found >= need + SPARES:
+            if found >= target:
                 break
             url = rec["source_url"]
             if (slug, url) not in no_pdf or url in selected or url in listed:
@@ -327,6 +331,8 @@ def manual_list() -> None:
                 note = "abstract passed screening"
             else:
                 note = "no abstract; not prescreened"
+            if not need:
+                note = "spare for a full group; " + note
             found += 1
             listed.add(url)
             rows.append({"group": slug, "needed": need, "order": found, "seed_rank": rank,
