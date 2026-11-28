@@ -3,8 +3,8 @@ seeded selection.
 
 Usage:
     uv run src/collect_edweek.py sitemaps    # download all monthly sitemaps once (~50 min, resumable)
-    uv run src/collect_edweek.py inventory   # filter saved sitemap URLs by phrase (instant)
-    uv run src/collect_edweek.py select      # screen in seeded order until 50 articles
+    uv run src/collect_edweek.py inventory   # filter saved sitemap URLs by tier (instant)
+    uv run src/collect_edweek.py select      # 5 per year, 2016-2025, tier by tier
 
 EdWeek's robots.txt disallows automated use of /search and sets Crawl-delay: 10,
 so the inventory is built from the public sitemap and every request waits 10 s.
@@ -27,30 +27,24 @@ from atlas.common import (
 )
 
 CORPUS = "press"
-# Sampled evenly across time: 10 articles from each period (README 2.5). Period
-# boundaries are whole years chosen so each period holds roughly a fifth of the inventory.
-PERIODS = [
-    ("2000-2009", "2000-01", "2009-12"),
-    ("2010-2014", "2010-01", "2014-12"),
-    ("2015-2018", "2015-01", "2018-12"),
-    ("2019-2023", "2019-01", "2023-12"),
-    ("2024-2026", "2024-01", "2026-12"),
-]
-PER_PERIOD = 10
+# README 2.4-2.5: the last 10 full years, 5 articles per year. Within each year, headlines
+# are screened tier by tier: every "reading" headline first, then the reading panel
+# pillars, then the extended subject areas. Each headline belongs to the first tier it
+# matches (whole words in the headline slug of the article URL).
+YEARS = [str(y) for y in range(2016, 2026)]
+PER_YEAR = 5
 MIN_TEXT_CHARS = 2000
 CRAWL_DELAY = 10
 SITEMAP_INDEX = "https://www.edweek.org/sitemap.xml"
 NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-# README 2.4 search phrases, matched against the headline slug in each article URL.
-PHRASES = [
-    "reading instruction", "early literacy", "science of reading",
-    # National Reading Panel components
-    "phonemic awareness", "phonics", "reading fluency", "vocabulary", "reading comprehension",
-    # Extended subject areas (same phrases as the scholarly search groups)
-    "oral language", "reading motivation", "reading engagement",
-    "english learners", "english language learners", "dual language learners", "bilingual",
-    "reading assessment", "reading screening", "progress monitoring",
-    "writing instruction", "spelling instruction", "spelling",
+TIERS = [
+    ("reading", ["reading", "science of reading"]),
+    ("pillars", ["phonemic awareness", "phonics", "fluency", "vocabulary", "comprehension"]),
+    # Same phrases as the scholarly search groups; those containing "reading" (reading
+    # motivation, engagement, assessment, screening) already fall in the first tier.
+    ("extended", ["oral language", "english learners", "english language learners",
+                  "dual language learners", "bilingual", "progress monitoring",
+                  "writing instruction", "spelling instruction", "spelling"]),
 ]
 INVENTORY = INVENTORY_DIR / CORPUS / "edweek.json"
 
@@ -106,34 +100,44 @@ def fetch_sitemaps() -> None:
     print(f"done: {len(cache['months'])} sitemaps, {n} article URLs", flush=True)
 
 
+def tier_of(slug: str) -> tuple[str, list[str]] | None:
+    padded = f"-{slug}-"
+    for name, phrases in TIERS:
+        matched = [p for p in phrases if f"-{p.replace(' ', '-')}-" in padded]  # whole words
+        if matched:
+            return name, matched
+    return None
+
+
 def build_inventory() -> None:
     cache = json.loads(SITEMAP_CACHE.read_text())
-    patterns = {p: p.replace(" ", "-") for p in PHRASES}
-    records = []
+    records, seen = [], set()
     for urls in cache["months"].values():
         for url in urls:
+            m = re.search(r"/(\d{4})/(\d{2})/?$", url)
+            if not m or m[1] not in YEARS:
+                continue
             slug = slug_of(url)
-            matched = [p for p, s in patterns.items() if f"-{s}-" in f"-{slug}-"]  # whole words
-            if matched:
-                m = re.search(r"/(\d{4})/(\d{2})/?$", url)
-                records.append({
-                    "source_url": normalize_url(url),
-                    "slug": slug,
-                    "month": f"{m[1]}-{m[2]}" if m else "",
-                    "matched": matched,
-                })
-    seen, unique = set(), []
-    for r in records:
-        if r["source_url"] not in seen:
-            seen.add(r["source_url"])
-            unique.append(r)
+            hit = tier_of(slug)
+            url_n = normalize_url(url)
+            if not hit or url_n in seen:
+                continue
+            seen.add(url_n)
+            records.append({"source_url": url_n, "slug": slug, "month": f"{m[1]}-{m[2]}",
+                            "year": m[1], "tier": hit[0], "matched": hit[1]})
     INVENTORY.parent.mkdir(parents=True, exist_ok=True)
     INVENTORY.write_text(json.dumps({
-        "corpus": CORPUS, "source": SITEMAP_INDEX, "phrases": PHRASES,
-        "match": "phrase as whole words in the headline slug of the article URL",
-        "search_date": cache.get("fetched", now_iso()), "count": len(unique), "records": unique,
+        "corpus": CORPUS, "source": SITEMAP_INDEX, "years": YEARS,
+        "tiers": dict(TIERS),
+        "match": "phrase as whole words in the headline slug; first matching tier",
+        "search_date": cache.get("fetched", now_iso()), "count": len(records), "records": records,
     }, indent=1))
-    print(f"{len(unique)} articles in inventory")
+    print(f"{len(records)} articles in inventory")
+    print("year  " + "  ".join(f"{n:>8s}" for n, _ in TIERS))
+    for y in YEARS:
+        row = [sum(1 for r in records if r["year"] == y and r["tier"] == n
+                   and not metadata_exclusion(r)) for n, _ in TIERS]
+        print(f"{y}  " + "  ".join(f"{c:8d}" for c in row))
 
 
 def metadata_exclusion(rec: dict) -> str | None:
@@ -144,8 +148,6 @@ def metadata_exclusion(rec: dict) -> str | None:
         return "Video, not an article (marked in URL)."
     if "/sponsor" in rec["source_url"]:
         return "Sponsored content (marked in URL)."
-    if rec["month"] and rec["month"] < "2000-01":
-        return "Published before January 1, 2000."
     return None
 
 
@@ -156,31 +158,33 @@ def select() -> None:
     logged = {r["source_url"] for r in read_log() if r["corpus"] == CORPUS}
     manifest = [r for r in read_manifest() if r["corpus"] == CORPUS]
     next_id = max((int(r["doc_id"].split("-")[1]) for r in manifest), default=0) + 1
-    for period, start, end in PERIODS:
-        pool = [r for r in inv["records"] if start <= r["month"] <= end]
-        have = sum(1 for r in manifest if r["search_group"] == period)
-        print(f"== {period}: {len(pool)} candidates, {have} already selected", flush=True)
-        for rank, rec in enumerate(seeded_order(pool), start=1):
-            if have >= PER_PERIOD:
+    for year in YEARS:
+        have = sum(1 for r in manifest if r["date"][:4] == year)
+        ordered = []
+        for name, _ in TIERS:
+            ordered += seeded_order([r for r in inv["records"]
+                                     if r["year"] == year and r["tier"] == name])
+        print(f"== {year}: {len(ordered)} candidates, {have} already selected", flush=True)
+        for rank, rec in enumerate(ordered, start=1):
+            if have >= PER_YEAR:
                 break
-            url = rec["source_url"]
-            if url in logged:
+            if rec["source_url"] in logged:
                 continue
-            got = screen_candidate(screen, rec, rank, period, next_id)
+            got = screen_candidate(screen, rec, rank, year, next_id)
             if got:
                 manifest.append(got)
                 next_id += 1
                 have += 1
-                print(f"{period} {have}/{PER_PERIOD}  {got['doc_id']}  {got['title'][:60]}",
-                      flush=True)
-        if have < PER_PERIOD:
-            print(f"{period} SHORTFALL: {have}/{PER_PERIOD} after exhausting inventory", flush=True)
+                print(f"{year} {have}/{PER_YEAR}  {got['doc_id']}  [{rec['tier']}]  "
+                      f"{got['title'][:60]}", flush=True)
+        if have < PER_YEAR:
+            print(f"{year} SHORTFALL: {have}/{PER_YEAR} after exhausting inventory", flush=True)
 
 
-def screen_candidate(screen, rec: dict, rank: int, period: str, next_id: int) -> dict | None:
+def screen_candidate(screen, rec: dict, rank: int, year: str, next_id: int) -> dict | None:
     """Check, fetch, and screen one candidate; return its manifest row if selected."""
     url = rec["source_url"]
-    base = {"corpus": CORPUS, "stratum": period, "rank": rank, "source_url": url,
+    base = {"corpus": CORPUS, "stratum": year, "rank": rank, "source_url": url,
             "title": rec["slug"].replace("-", " ")}
     if reason := metadata_exclusion(rec):
         log_decision({**base, "decision": "exclude", "criterion": "document type",
@@ -200,7 +204,7 @@ def screen_candidate(screen, rec: dict, rank: int, period: str, next_id: int) ->
         return None
     meta = trafilatura.extract_metadata(html.decode("utf-8", "replace"))
     title = (meta.title if meta and meta.title else base["title"])
-    date = (meta.date if meta and meta.date else rec["month"])
+    date = rec["month"]  # publication month from the article URL
     base["title"] = title
     result = screen(CORPUS, title, text)
     decision = "include" if result["eligible"] else "exclude"
@@ -214,7 +218,7 @@ def screen_candidate(screen, rec: dict, rank: int, period: str, next_id: int) ->
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_bytes(html)  # original downloaded bytes
     row = {"doc_id": doc_id, "title": title, "corpus": CORPUS, "date": date,
-           "source_url": url, "state": "", "search_group": period,
+           "source_url": url, "state": "", "search_group": rec["tier"],
            "file": str(dest.relative_to(ROOT)), "sha256": sha256_bytes(html)}
     add_to_manifest(row)
     return row

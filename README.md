@@ -60,7 +60,7 @@ The legislative and educational agency corpora will cover all 50 U.S. states, wi
 
 ### 2.2 Temporal Scope
 
-Documents published or enacted from January 1, 2000, onward.
+Documents published or enacted from January 1, 2000, onward. Popular press is limited to 2016 through 2025.
 
 ### 2.3 Inclusion Criteria
 
@@ -103,7 +103,7 @@ All searches are run once, and the search date is recorded.
 | Assessment | `"reading assessment" OR "reading screening" OR "progress monitoring"` |
 | Writing and spelling | `"writing instruction" OR "spelling instruction" OR spelling` |
 
-**Popular press (Education Week).** The inventory consists of Education Week articles listed in its public sitemap whose headline contains, as whole words, `"reading instruction"`, `"early literacy"`, `"science of reading"`, or a phrase for one of the ten subject areas, matching the scholarly search groups: `"phonemic awareness"`, `"phonics"`, `"reading fluency"`, `"vocabulary"`, `"reading comprehension"`, `"oral language"`, `"reading motivation"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"reading assessment"`, `"reading screening"`, `"progress monitoring"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
+**Popular press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against three tiers, and each headline belongs to the first tier it matches: (1) reading: `"reading"` or `"science of reading"`; (2) reading panel pillars: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"vocabulary"`, or `"comprehension"`; (3) extended subject areas, using the scholarly search phrases: `"oral language"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"progress monitoring"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Extended phrases that contain "reading" (reading motivation, engagement, assessment, and screening) fall in the first tier. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
 
 **State legislation (Shanker Institute).** Each state's inventory consists of the enacted laws listed for that state in the Albert Shanker Institute's Survey of State Reading Legislation, retrieved from its "State View" sheet on Tableau Public with requests spaced 10 seconds apart per Tableau Public's crawl delay. The bill text used is the PDF linked for each law in the Shanker database.
 
@@ -115,22 +115,27 @@ States are not randomly selected. Randomization applies only to scholarly resear
 
 Before sorting, source URLs are normalized: scholarly articles use their DOI URL (`https://doi.org/...`); all other URLs use `https`, a lowercase host, no trailing slash, no fragment, and no tracking parameters. Duplicate URLs are removed.
 
-Each search group (scholarly research) and each popular press period is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Each state's inventory (state legislation and state educational agencies) is sorted from most recent to oldest by enactment or publication date. Documents with the same year are ordered by sorting on normalized source URL and shuffling with `random.Random(42)`. Candidates are screened against the inclusion criteria in that order, without replacement, until the quota is filled:
+Each search group (scholarly research) and each popular press year and tier is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Each state's inventory (state legislation and state educational agencies) is sorted from most recent to oldest by enactment or publication date. Documents with the same year are ordered by sorting on normalized source URL and shuffling with `random.Random(42)`. Candidates are screened against the inclusion criteria in that order, without replacement, until the quota is filled:
 
 - Scholarly research: 5 eligible articles from each search group, for a total of 50. Search groups are processed in the order listed in Section 2.4. An article already screened in an earlier search group is not screened again; its earlier decision applies. Articles found by the bilingual and English language learners search are assigned only to that search group.
-- Popular press: 10 eligible articles from each of five publication periods (2000–2009, 2010–2014, 2015–2018, 2019–2023, and 2024–2026), for a total of 50. Period boundaries are whole years chosen so that each period contains roughly one fifth of the inventory. Each period's inventory is sorted and shuffled separately.
+- Popular press: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, all first-tier (reading) candidates are screened in seeded order before any second-tier (pillars) candidates, and all second-tier candidates before any third-tier (extended) candidates.
 - State legislation: the most recent eligible enacted legislative document per state.
 - State educational agencies: the most recent eligible official educational agency document per state.
 
-Popular press periods and the number of Education Week candidates in each:
+Popular press candidates per year and tier (opinion pieces, videos, and sponsored content removed):
 
-| Period | Candidates | Articles |
-|---|---|---|
-| 2000–2009 | 231 | 10 |
-| 2010–2014 | 250 | 10 |
-| 2015–2018 | 244 | 10 |
-| 2019–2023 | 215 | 10 |
-| 2024–2026 | 175 | 10 |
+| Year | Reading | Pillars | Extended | Articles |
+|---|---|---|---|---|
+| 2016 | 36 | 1 | 38 | 5 |
+| 2017 | 38 | 0 | 30 | 5 |
+| 2018 | 19 | 0 | 28 | 5 |
+| 2019 | 29 | 7 | 18 | 5 |
+| 2020 | 26 | 2 | 20 | 5 |
+| 2021 | 10 | 0 | 2 | 5 |
+| 2022 | 29 | 2 | 8 | 5 |
+| 2023 | 48 | 5 | 27 | 5 |
+| 2024 | 42 | 1 | 28 | 5 |
+| 2025 | 40 | 1 | 20 | 5 |
 
 State legislation selected for each state (47 of 50 states; no eligible law for Hawaii, Massachusetts, or Washington):
 
@@ -370,7 +375,7 @@ uv run src/collect_edweek.py inventory
 uv run src/collect_edweek.py select
 ```
 
-`sitemaps` downloads Education Week's monthly sitemaps once (about 50 minutes, because of the 10-second crawl delay) and saves every article URL to `data/inventory/press/edweek_sitemap_urls.json`. `inventory` filters those URLs by headline phrase and saves `data/inventory/press/edweek.json`. `select` screens articles in seed-42 order and saves the original HTML to `data/raw/press/`.
+`sitemaps` downloads Education Week's monthly sitemaps once (about 50 minutes, because of the 10-second crawl delay) and saves every article URL to `data/inventory/press/edweek_sitemap_urls.json`. `inventory` filters those URLs by headline tier and saves `data/inventory/press/edweek.json`. `select` screens 5 articles per year, tier by tier in seed-42 order, and saves the original HTML to `data/raw/press/`.
 
 State legislation corpus:
 
