@@ -122,6 +122,16 @@ Each search group (scholarly research) and each popular press period is sorted b
 - State legislation: the most recent eligible enacted legislative document per state.
 - State educational agencies: the most recent eligible official educational agency document per state.
 
+Popular press periods and the number of Education Week candidates in each:
+
+| Period | Candidates | Articles selected |
+|---|---|---|
+| 2000–2009 | 231 | 10 |
+| 2010–2014 | 250 | 10 |
+| 2015–2018 | 244 | 10 |
+| 2019–2023 | 215 | 10 |
+| 2024–2026 | 175 | 10 |
+
 Any state for which an eligible document cannot be obtained will be recorded. Documents from another state will not be substituted.
 
 ### 2.6 Screening
