@@ -124,7 +124,7 @@ Each search group (scholarly research) and each popular press period is sorted b
 
 Popular press periods and the number of Education Week candidates in each:
 
-| Period | Candidates | Articles selected |
+| Period | Candidates | Articles |
 |---|---|---|
 | 2000–2009 | 231 | 10 |
 | 2010–2014 | 250 | 10 |
