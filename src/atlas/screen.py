@@ -35,7 +35,11 @@ CORPUS_RULES = {
         "development) meet the K–3 condition if they concern teaching reading in "
         "prekindergarten through grade 3. "
         "The study must be mainly about reading instruction or reading development in school "
-        "or classroom settings. Studies mainly about developmental psychology, cognition, or "
+        "or classroom settings. Reading development includes its component skills: phonemic "
+        "awareness, phonics, fluency, vocabulary, comprehension, oral language, motivation and "
+        "engagement, reading assessment, writing and spelling, and the reading development of "
+        "bilingual and English language learners. "
+        "Studies mainly about developmental psychology, cognition, or "
         "general child development, in which reading is one outcome among others, are NOT "
         "eligible."
     ),
