@@ -5,6 +5,7 @@ Usage:
     uv run src/collect_edweek.py sitemaps    # download all monthly sitemaps once (~50 min, resumable)
     uv run src/collect_edweek.py inventory   # filter saved sitemap URLs by tier (instant)
     uv run src/collect_edweek.py select      # 5 per year, 2016-2025, tier by tier
+    uv run src/collect_edweek.py select 2016 reading   # one year, one tier only
 
 EdWeek's robots.txt disallows automated use of /search and sets Crawl-delay: 10,
 so the inventory is built from the public sitemap and every request waits 10 s.
@@ -154,7 +155,7 @@ def metadata_exclusion(rec: dict) -> str | None:
     return None
 
 
-def select() -> None:
+def select(only_year: str | None = None, only_tier: str | None = None) -> None:
     from atlas.screen import screen  # needs OPENAI_API_KEY
 
     inv = json.loads(INVENTORY.read_text())
@@ -162,9 +163,13 @@ def select() -> None:
     manifest = [r for r in read_manifest() if r["corpus"] == CORPUS]
     next_id = max((int(r["doc_id"].split("-")[1]) for r in manifest), default=0) + 1
     for year in YEARS:
+        if only_year and year != only_year:
+            continue
         have = sum(1 for r in manifest if r["date"][:4] == year)
         ordered = []
         for name, _ in TIERS:
+            if only_tier and name != only_tier:
+                continue
             ordered += seeded_order([r for r in inv["records"]
                                      if r["year"] == year and r["tier"] == name])
         print(f"== {year}: {len(ordered)} candidates, {have} already selected", flush=True)
@@ -180,7 +185,9 @@ def select() -> None:
                 have += 1
                 print(f"{year} {have}/{PER_YEAR}  {got['doc_id']}  [{rec['tier']}]  "
                       f"{got['title'][:60]}", flush=True)
-        if have < PER_YEAR:
+        if have < PER_YEAR and only_tier:
+            print(f"{year} {only_tier} tier done: {have}/{PER_YEAR}", flush=True)
+        elif have < PER_YEAR:
             print(f"{year} SHORTFALL: {have}/{PER_YEAR} after exhausting inventory", flush=True)
 
 
@@ -233,7 +240,7 @@ if __name__ == "__main__":
         fetch_sitemaps()
     elif cmd == "inventory":
         build_inventory()
-    elif cmd == "select":
-        select()
+    elif cmd == "select":  # optional: select <year> <tier>, e.g. select 2016 reading
+        select(*(sys.argv[2:4]))
     else:
         sys.exit(__doc__)
