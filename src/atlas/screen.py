@@ -23,8 +23,11 @@ Borderline documents are NOT eligible. If you are unsure, answer not eligible.""
 CORPUS_RULES = {
     "scholarly": (
         "It is either an empirical article (it reports original data collection or analysis) "
-        "or a practitioner article that describes research-based instructional approaches for "
-        "teaching reading, grounded in cited research. "
+        "or a practitioner article that describes specific reading instruction methods and "
+        "cites the research evidence for them. Personal, reflective, or narrative accounts of "
+        "a teacher's own classroom, and articles whose main aim is something other than "
+        "reading instruction (for example, a social justice or civics agenda), are NOT "
+        "eligible as practitioner articles. "
         "Publication in a peer-reviewed journal (listed in the Directory of Open Access "
         "Journals or as an OpenAlex core source) has already been verified from source metadata; do not judge peer-review "
         "status from the text. Editorials, opinion pieces, dissertations, literature reviews, "
