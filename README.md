@@ -103,7 +103,7 @@ All searches are run once, and the search date is recorded.
 | Assessment | `"reading assessment" OR "reading screening" OR "progress monitoring"` |
 | Writing and spelling | `"writing instruction" OR "spelling instruction" OR spelling` |
 
-**Popular press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against two tiers, and each headline belongs to the first tier it matches: (1) reading: `"reading"` or `"science of reading"`; (2) the ten subject areas, using the scholarly search phrases exactly: `"phonemic awareness"`, `"phonics"`, `"reading fluency"`, `"vocabulary instruction"`, `"reading comprehension"`, `"oral language"`, `"reading motivation"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"reading assessment"`, `"reading screening"`, `"progress monitoring"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Subject phrases that contain "reading" also match the first tier, which takes precedence. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
+**Popular press (Education Week).** The inventory consists of Education Week articles from 2016 through 2025 listed in its public sitemap. Headlines are matched, as whole words, against two tiers, and each headline belongs to the first tier it matches: (1) reading: `"reading"` or `"science of reading"`; (2) the ten subject areas: `"phonemic awareness"`, `"phonics"`, `"fluency"`, `"reading fluency"`, `"vocabulary"`, `"vocabulary instruction"`, `"comprehension"`, `"reading comprehension"`, `"oral language"`, `"motivation"`, `"reading motivation"`, `"engagement"`, `"reading engagement"`, `"English learners"`, `"English language learners"`, `"dual language learners"`, `"bilingual"`, `"assessment"`, `"reading assessment"`, `"screening"`, `"reading screening"`, `"progress monitoring"`, `"writing"`, `"writing instruction"`, `"spelling instruction"`, or `"spelling"`. Subject phrases that contain "reading" also match the first tier, which takes precedence. Education Week's `robots.txt` disallows automated use of its site search, so the sitemap is used instead, and requests are spaced 10 seconds apart per its crawl delay. Opinion pieces, videos, and sponsored content are identified from the article URL. Articles are retrieved without authentication. Articles whose full text cannot be retrieved are excluded under the accessible full text criterion, so the corpus is limited to freely accessible articles.
 
 **State legislation (Shanker Institute).** Each state's inventory consists of the enacted laws listed for that state in the Albert Shanker Institute's Survey of State Reading Legislation, retrieved from its "State View" sheet on Tableau Public with requests spaced 10 seconds apart per Tableau Public's crawl delay. The bill text used is the PDF linked for each law in the Shanker database.
 
@@ -126,16 +126,16 @@ Popular press candidates per year and tier (opinion pieces, videos, and sponsore
 
 | Year | Reading | Subject areas | Articles |
 |---|---|---|---|
-| 2016 | 36 | 38 | 5 |
-| 2017 | 38 | 30 | 5 |
-| 2018 | 19 | 28 | 5 |
-| 2019 | 29 | 23 | 5 |
-| 2020 | 26 | 21 | 5 |
-| 2021 | 10 | 2 | 5 |
-| 2022 | 29 | 9 | 5 |
-| 2023 | 48 | 28 | 5 |
-| 2024 | 42 | 28 | 5 |
-| 2025 | 40 | 21 | 5 |
+| 2016 | 36 | 69 | 5 |
+| 2017 | 38 | 49 | 5 |
+| 2018 | 19 | 47 | 5 |
+| 2019 | 29 | 40 | 5 |
+| 2020 | 26 | 26 | 5 |
+| 2021 | 10 | 5 | 5 |
+| 2022 | 29 | 14 | 5 |
+| 2023 | 48 | 53 | 5 |
+| 2024 | 42 | 36 | 5 |
+| 2025 | 40 | 28 | 5 |
 
 State legislation selected for each state (47 of 50 states; no eligible law for Hawaii, Massachusetts, or Washington):
 

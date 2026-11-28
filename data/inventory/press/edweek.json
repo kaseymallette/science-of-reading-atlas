@@ -21,19 +21,27 @@
   "subjects": [
    "phonemic awareness",
    "phonics",
+   "fluency",
    "reading fluency",
+   "vocabulary",
    "vocabulary instruction",
+   "comprehension",
    "reading comprehension",
    "oral language",
+   "motivation",
    "reading motivation",
+   "engagement",
    "reading engagement",
    "english learners",
    "english language learners",
    "dual language learners",
    "bilingual",
+   "assessment",
    "reading assessment",
+   "screening",
    "reading screening",
    "progress monitoring",
+   "writing",
    "writing instruction",
    "spelling instruction",
    "spelling"
@@ -41,7 +49,7 @@
  },
  "match": "phrase as whole words in the headline slug; first matching tier",
  "search_date": "2026-11-28T09:14:47+00:00",
- "count": 810,
+ "count": 1211,
  "records": [
   {
    "source_url": "https://www.edweek.org/teaching-learning/what-happened-with-levar-burtons-reading-rainbow-kickstarter/2016/01",
@@ -114,6 +122,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-response-successful-schools-solicit-family-engagement/2016/01",
+   "slug": "opinion-response-successful-schools-solicit-family-engagement",
+   "month": "2016-01",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-informational-texts-reading-for-inquiry-video/2016/01",
    "slug": "opinion-informational-texts-reading-for-inquiry-video",
    "month": "2016-01",
@@ -121,6 +139,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-public-engagement-is-essential-to-scholarship/2016/01",
+   "slug": "opinion-public-engagement-is-essential-to-scholarship",
+   "month": "2016-01",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-essa-overlooks-the-importance-of-creative-writing-in-the-classroom/2016/01",
+   "slug": "opinion-essa-overlooks-the-importance-of-creative-writing-in-the-classroom",
+   "month": "2016-01",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -144,6 +182,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/ed-dept-kicks-off-process-for-writing-every-student-succeeds-act-rules/2016/02",
+   "slug": "ed-dept-kicks-off-process-for-writing-every-student-succeeds-act-rules",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/oecd-u-s-efforts-havent-helped-low-performers-on-global-math-reading-tests/2016/02",
    "slug": "oecd-u-s-efforts-havent-helped-low-performers-on-global-math-reading-tests",
    "month": "2016-02",
@@ -154,6 +202,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/universal-autism-screening-lacks-evidence-of-benefit-medical-panel-finds/2016/02",
+   "slug": "universal-autism-screening-lacks-evidence-of-benefit-medical-panel-finds",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "screening"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/after-reading-should-students-discuss-the-text-or-write-about-it/2016/02",
    "slug": "after-reading-should-students-discuss-the-text-or-write-about-it",
    "month": "2016-02",
@@ -161,6 +219,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/family-engagement-administrator-in-nevada-recognized-for-leadership/2016/02",
+   "slug": "family-engagement-administrator-in-nevada-recognized-for-leadership",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -184,6 +252,56 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-shakespeare-sparks-engagement-deep-learning/2016/02",
+   "slug": "opinion-shakespeare-sparks-engagement-deep-learning",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/opinion-will-california-lead-meaningful-parent-and-family-engagement/2016/02",
+   "slug": "opinion-will-california-lead-meaningful-parent-and-family-engagement",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-how-teachers-can-use-education-technology-to-boost-engagement/2016/02",
+   "slug": "opinion-how-teachers-can-use-education-technology-to-boost-engagement",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-when-students-design-the-assessment-everyone-wins/2016/02",
+   "slug": "opinion-when-students-design-the-assessment-everyone-wins",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-using-technology-to-foster-civic-engagement/2016/02",
+   "slug": "opinion-using-technology-to-foster-civic-engagement",
+   "month": "2016-02",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/3rd-grade-reading-scores-in-d-c-show-no-improvement/2016/03",
    "slug": "3rd-grade-reading-scores-in-d-c-show-no-improvement",
    "month": "2016-03",
@@ -202,6 +320,56 @@
    "matched": [
     "english learners",
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/six-districts-join-naeps-trial-urban-district-assessment-program/2016/03",
+   "slug": "six-districts-join-naeps-trial-urban-district-assessment-program",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/naeps-trial-urban-district-assessment-adds-six-school-districts/2016/03",
+   "slug": "naeps-trial-urban-district-assessment-adds-six-school-districts",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/after-video-baltimore-schools-to-review-training-screening-of-school-police/2016/03",
+   "slug": "after-video-baltimore-schools-to-review-training-screening-of-school-police",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "screening"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/national-writing-project-shown-to-benefit-teachers-students/2016/03",
+   "slug": "national-writing-project-shown-to-benefit-teachers-students",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/professional-development-boosts-student-argument-national-writing-project-finds/2016/03",
+   "slug": "professional-development-boosts-student-argument-national-writing-project-finds",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -235,6 +403,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/examining-how-essa-changes-the-terrain-for-parent-and-community-engagement/2016/03",
+   "slug": "examining-how-essa-changes-the-terrain-for-parent-and-community-engagement",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/tests-for-english-learners-dominate-essa-regulations-discussion/2016/03",
    "slug": "tests-for-english-learners-dominate-essa-regulations-discussion",
    "month": "2016-03",
@@ -255,6 +433,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/essa-may-provide-opportunities-for-more-parent-engagement-advocates-say/2016/03",
+   "slug": "essa-may-provide-opportunities-for-more-parent-engagement-advocates-say",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/reading-achievement/2016/03",
    "slug": "reading-achievement",
    "month": "2016-03",
@@ -262,6 +450,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/popular-writing-program-found-to-yield-gains/2016/03",
+   "slug": "popular-writing-program-found-to-yield-gains",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/gallup-student-poll-finds-engagement-in-school-dropping-by-grade-level/2016/03",
+   "slug": "gallup-student-poll-finds-engagement-in-school-dropping-by-grade-level",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -275,6 +483,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/technology/opinion-supporting-ell-students-with-automated-writing-feedback/2016/03",
+   "slug": "opinion-supporting-ell-students-with-automated-writing-feedback",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-response-teaching-english-language-learners-with-special-needs/2016/03",
    "slug": "opinion-response-teaching-english-language-learners-with-special-needs",
    "month": "2016-03",
@@ -285,6 +503,56 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-teacher-of-the-year-local-engagement-through-global-questions/2016/03",
+   "slug": "opinion-teacher-of-the-year-local-engagement-through-global-questions",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-12-words-that-should-be-in-our-educational-vocabulary/2016/03",
+   "slug": "opinion-12-words-that-should-be-in-our-educational-vocabulary",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "vocabulary"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-poway-calif-grows-new-assessment-system-on-reform-roots/2016/03",
+   "slug": "opinion-poway-calif-grows-new-assessment-system-on-reform-roots",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-we-need-teacher-engagement-too/2016/03",
+   "slug": "opinion-we-need-teacher-engagement-too",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/opinion-measuring-the-immeasurable-the-schools-we-want-and-the-problem-of-assessment/2016/03",
+   "slug": "opinion-measuring-the-immeasurable-the-schools-we-want-and-the-problem-of-assessment",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-a-classroom-strategy-reading-workshop-in-kindergarten-video/2016/03",
    "slug": "opinion-a-classroom-strategy-reading-workshop-in-kindergarten-video",
    "month": "2016-03",
@@ -292,6 +560,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/opinion-four-strategies-for-integrating-performance-assessment-in-state-systems-of-assessment/2016/03",
+   "slug": "opinion-four-strategies-for-integrating-performance-assessment-in-state-systems-of-assessment",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -312,6 +590,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/opinion-the-fatal-flaw-of-educational-assessment/2016/03",
+   "slug": "opinion-the-fatal-flaw-of-educational-assessment",
+   "month": "2016-03",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -362,6 +650,136 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/california-pta-pushes-bill-to-improve-parent-engagement-plans/2016/04",
+   "slug": "california-pta-pushes-bill-to-improve-parent-engagement-plans",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/california-pta-pushes-for-more-parent-engagement-funding/2016/04",
+   "slug": "california-pta-pushes-for-more-parent-engagement-funding",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/baton-rouge-charter-schools-use-community-engagement-report-says/2016/04",
+   "slug": "baton-rouge-charter-schools-use-community-engagement-report-says",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/can-latin-help-younger-students-build-vocabulary/2016/04",
+   "slug": "can-latin-help-younger-students-build-vocabulary",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "vocabulary"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-social-emotional-outcomes-warrant-assessment/2016/04",
+   "slug": "opinion-social-emotional-outcomes-warrant-assessment",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-increasing-parental-engagement-takes-more-than-email/2016/04",
+   "slug": "opinion-increasing-parental-engagement-takes-more-than-email",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-teach-to-the-test-to-teach-writing/2016/04",
+   "slug": "opinion-teach-to-the-test-to-teach-writing",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/opinion-grants-for-new-assessment-systems-signal-the-end-of-the-big-test/2016/04",
+   "slug": "opinion-grants-for-new-assessment-systems-signal-the-end-of-the-big-test",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-student-engagement-is-it-authentic-or-compliant/2016/04",
+   "slug": "opinion-student-engagement-is-it-authentic-or-compliant",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-climbing-the-pyramid-of-blooms-taxonomy-through-the-writing-process/2016/04",
+   "slug": "opinion-climbing-the-pyramid-of-blooms-taxonomy-through-the-writing-process",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-a-collaborative-strategy-building-fluency-with-numbers-video/2016/04",
+   "slug": "opinion-a-collaborative-strategy-building-fluency-with-numbers-video",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "fluency"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-ipads-chromebooks-and-the-process-of-writing/2016/04",
+   "slug": "opinion-ipads-chromebooks-and-the-process-of-writing",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-how-my-senior-project-encourages-self-motivation-and-deeper-learning/2016/04",
+   "slug": "opinion-how-my-senior-project-encourages-self-motivation-and-deeper-learning",
+   "month": "2016-04",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
    ]
   },
   {
@@ -455,6 +873,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/congress-leaders-encourage-stakeholder-engagement-on-essa-plan/2016/05",
+   "slug": "congress-leaders-encourage-stakeholder-engagement-on-essa-plan",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/teaching-reading-via-background-knowledge-will-essa-shift-tactics/2016/05",
    "slug": "teaching-reading-via-background-knowledge-will-essa-shift-tactics",
    "month": "2016-05",
@@ -472,6 +900,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/debate-flares-anew-over-pause-for-naep-long-term-trend-assessment/2016/05",
+   "slug": "debate-flares-anew-over-pause-for-naep-long-term-trend-assessment",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -525,6 +963,56 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/girls-edge-out-boys-on-national-technology-assessment/2016/05",
+   "slug": "girls-edge-out-boys-on-national-technology-assessment",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-formulaic-freedom-get-students-to-abandon-writing-formulas/2016/05",
+   "slug": "opinion-formulaic-freedom-get-students-to-abandon-writing-formulas",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-six-ways-to-fluency-for-world-language-learners/2016/05",
+   "slug": "opinion-six-ways-to-fluency-for-world-language-learners",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "fluency"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-culturally-sustaining-pedagogy-increases-student-engagement-learning/2016/05",
+   "slug": "opinion-response-culturally-sustaining-pedagogy-increases-student-engagement-learning",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-student-self-assessment-practices-that-work/2016/05",
+   "slug": "opinion-student-self-assessment-practices-that-work",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-which-is-better-for-students-reading-paper-or-reading-digitally/2016/05",
    "slug": "opinion-which-is-better-for-students-reading-paper-or-reading-digitally",
    "month": "2016-05",
@@ -532,6 +1020,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/opinion-uberizing-assessment-why-the-trust-economy-could-provide-a-model-for-schooling/2016/05",
+   "slug": "opinion-uberizing-assessment-why-the-trust-economy-could-provide-a-model-for-schooling",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -565,6 +1063,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-student-engagement-should-be-the-main-goal-of-education/2016/05",
+   "slug": "opinion-student-engagement-should-be-the-main-goal-of-education",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-essa-ignores-the-research-on-testing-english-learners/2016/05",
    "slug": "opinion-essa-ignores-the-research-on-testing-english-learners",
    "month": "2016-05",
@@ -572,6 +1080,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-essas-success-requires-stakeholder-engagement/2016/05",
+   "slug": "opinion-essas-success-requires-stakeholder-engagement",
+   "month": "2016-05",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -595,6 +1113,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/coalition-urges-congress-to-support-family-engagement-centers/2016/06",
+   "slug": "coalition-urges-congress-to-support-family-engagement-centers",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/rural-indiana-districts-struggle-to-teach-english-language-learners/2016/06",
    "slug": "rural-indiana-districts-struggle-to-teach-english-language-learners",
    "month": "2016-06",
@@ -602,6 +1130,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/1-in-5-teachers-unfamiliar-with-the-common-core-standards-for-writing/2016/06",
+   "slug": "1-in-5-teachers-unfamiliar-with-the-common-core-standards-for-writing",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -615,12 +1153,33 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/act-changes-scale-for-writing-test-scores/2016/06",
+   "slug": "act-changes-scale-for-writing-test-scores",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/how-will-essas-innovative-assessment-pilot-work/2016/06",
+   "slug": "how-will-essas-innovative-assessment-pilot-work",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/writing-instruction-strategies-a-video-collection/2016/06",
    "slug": "writing-instruction-strategies-a-video-collection",
    "month": "2016-06",
    "year": "2016",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
    ]
   },
@@ -631,7 +1190,28 @@
    "year": "2016",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/as-teachers-tackle-new-student-writing-expectations-support-is-lacking/2016/06",
+   "slug": "as-teachers-tackle-new-student-writing-expectations-support-is-lacking",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/english-teachers-hip-hop-curriculum-gets-students-writing/2016/06",
+   "slug": "english-teachers-hip-hop-curriculum-gets-students-writing",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -641,7 +1221,18 @@
    "year": "2016",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-engagement-of-every-student-is-shared-work/2016/06",
+   "slug": "opinion-engagement-of-every-student-is-shared-work",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -652,6 +1243,16 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-is-your-parent-engagement-authentic-or-compliant/2016/06",
+   "slug": "opinion-is-your-parent-engagement-authentic-or-compliant",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -675,6 +1276,66 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-5-indisputable-reasons-why-classrooms-should-implement-value-added-assessment/2016/06",
+   "slug": "opinion-5-indisputable-reasons-why-classrooms-should-implement-value-added-assessment",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-whats-a-high-quality-assessment-item/2016/06",
+   "slug": "opinion-whats-a-high-quality-assessment-item",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-in-terms-of-assessment-teachers-know-best/2016/06",
+   "slug": "opinion-in-terms-of-assessment-teachers-know-best",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-students-in-my-math-classes-next-year-will-do-a-lot-of-writing-heres-why/2016/06",
+   "slug": "opinion-students-in-my-math-classes-next-year-will-do-a-lot-of-writing-heres-why",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-why-creative-writing-still-has-a-place-in-my-classroom/2016/06",
+   "slug": "opinion-why-creative-writing-still-has-a-place-in-my-classroom",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-how-the-common-core-re-mapped-the-way-i-teach-writing/2016/06",
+   "slug": "opinion-how-the-common-core-re-mapped-the-way-i-teach-writing",
+   "month": "2016-06",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-what-english-language-learners-wish-teachers-knew/2016/06",
    "slug": "opinion-what-english-language-learners-wish-teachers-knew",
    "month": "2016-06",
@@ -682,6 +1343,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/rules-proposed-for-essas-innovative-assessment-pilot/2016/07",
+   "slug": "rules-proposed-for-essas-innovative-assessment-pilot",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -715,13 +1386,124 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/new-york-plans-family-engagement-grants-inspired-by-my-brothers-keeper/2016/07",
+   "slug": "new-york-plans-family-engagement-grants-inspired-by-my-brothers-keeper",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-student-motivation-social-emotional-learning/2016/07",
+   "slug": "opinion-q-a-collections-student-motivation-social-emotional-learning",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-getting-strategic-about-teaching-revision-in-writing/2016/07",
+   "slug": "opinion-getting-strategic-about-teaching-revision-in-writing",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-the-problem-with-complex-writing-prompts/2016/07",
+   "slug": "opinion-the-problem-with-complex-writing-prompts",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-argumentative-writing-helps-students-become-participants-in-the-real-world/2016/07",
+   "slug": "opinion-argumentative-writing-helps-students-become-participants-in-the-real-world",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-creating-a-new-broader-picture-for-writing-instruction/2016/07",
    "slug": "opinion-creating-a-new-broader-picture-for-writing-instruction",
    "month": "2016-07",
    "year": "2016",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-excitement-equals-excellence-how-educators-can-rile-up-student-motivation/2016/07",
+   "slug": "opinion-excitement-equals-excellence-how-educators-can-rile-up-student-motivation",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-how-better-engagement-can-support-innovation-and-deeper-learning/2016/07",
+   "slug": "opinion-how-better-engagement-can-support-innovation-and-deeper-learning",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-transforming-chinese-language-learning-is-key-for-global-engagement/2016/07",
+   "slug": "opinion-transforming-chinese-language-learning-is-key-for-global-engagement",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-3-ways-that-performance-based-assessment-addresses-3-important-critiques-of-standardized-assessment/2016/07",
+   "slug": "opinion-3-ways-that-performance-based-assessment-addresses-3-important-critiques-of-standardized-assessment",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-in-teaching-and-assessment-prudence-might-not-be-a-virtue/2016/07",
+   "slug": "opinion-in-teaching-and-assessment-prudence-might-not-be-a-virtue",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-parent-engagement-in-schools/2016/07",
+   "slug": "opinion-q-a-collections-parent-engagement-in-schools",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -742,6 +1524,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-student-assessment/2016/07",
+   "slug": "opinion-q-a-collections-student-assessment",
+   "month": "2016-07",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -851,7 +1643,38 @@
    "year": "2016",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-brexit-commentary-offers-spot-on-assessment-of-k-12-divide/2016/08",
+   "slug": "opinion-brexit-commentary-offers-spot-on-assessment-of-k-12-divide",
+   "month": "2016-08",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-when-serendipity-strikes-the-birth-of-a-school-writing-club/2016/08",
+   "slug": "opinion-when-serendipity-strikes-the-birth-of-a-school-writing-club",
+   "month": "2016-08",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-a-practical-guide-to-evidence-based-writing-across-subject-areas/2016/08",
+   "slug": "opinion-a-practical-guide-to-evidence-based-writing-across-subject-areas",
+   "month": "2016-08",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -915,6 +1738,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-what-communication-apps-got-wrong-about-parent-engagement/2016/09",
+   "slug": "opinion-what-communication-apps-got-wrong-about-parent-engagement",
+   "month": "2016-09",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/opinion-digital-vs-analog-reading-the-paradox-of-paper/2016/09",
    "slug": "opinion-digital-vs-analog-reading-the-paradox-of-paper",
    "month": "2016-09",
@@ -922,6 +1755,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-using-tech-tools-for-formative-assessment-video/2016/09",
+   "slug": "opinion-using-tech-tools-for-formative-assessment-video",
+   "month": "2016-09",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/why-dont-the-common-core-standards-include-cursive-writing/2016/10",
+   "slug": "why-dont-the-common-core-standards-include-cursive-writing",
+   "month": "2016-10",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -945,6 +1798,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/national-day-of-writing-takes-to-the-air/2016/10",
+   "slug": "national-day-of-writing-takes-to-the-air",
+   "month": "2016-10",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/all-election-friday-reading-list-unions-get-out-the-vote-clinton-and-reformers/2016/10",
    "slug": "all-election-friday-reading-list-unions-get-out-the-vote-clinton-and-reformers",
    "month": "2016-10",
@@ -952,6 +1815,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/resource-watch-national-novel-writing-month-has-a-new-website-for-educators/2016/10",
+   "slug": "resource-watch-national-novel-writing-month-has-a-new-website-for-educators",
+   "month": "2016-10",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -1002,6 +1875,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-performance-assessment-resource-bank-resources-for-deeper-learning/2016/10",
+   "slug": "opinion-performance-assessment-resource-bank-resources-for-deeper-learning",
+   "month": "2016-10",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -1145,6 +2028,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-nclb-was-right-assessment-can-change-instruction/2016/11",
+   "slug": "opinion-nclb-was-right-assessment-can-change-instruction",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/opinion-reading-logs-suck/2016/11",
    "slug": "opinion-reading-logs-suck",
    "month": "2016-11",
@@ -1152,6 +2045,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-teaching-civic-engagement-in-the-digital-age-video/2016/11",
+   "slug": "opinion-teaching-civic-engagement-in-the-digital-age-video",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -1165,6 +2068,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-make-writing-classes-larger-and-other-heresies-of-connected-courses/2016/11",
+   "slug": "opinion-make-writing-classes-larger-and-other-heresies-of-connected-courses",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-10-assumptions-to-rethink-about-english-language-learners/2016/11",
    "slug": "opinion-10-assumptions-to-rethink-about-english-language-learners",
    "month": "2016-11",
@@ -1172,6 +2085,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-cursive-writing-reflects-energy-emotion-and-vitality-of-thoughts/2016/11",
+   "slug": "opinion-cursive-writing-reflects-energy-emotion-and-vitality-of-thoughts",
+   "month": "2016-11",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -1222,6 +2145,36 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/states-preparing-expanded-toolkit-in-assessment-of-school-quality/2016/12",
+   "slug": "states-preparing-expanded-toolkit-in-assessment-of-school-quality",
+   "month": "2016-12",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-warped-is-cursive-writing-a-thing-of-the-past/2016/12",
+   "slug": "opinion-warped-is-cursive-writing-a-thing-of-the-past",
+   "month": "2016-12",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-oral-competency-for-world-language-fluency/2016/12",
+   "slug": "opinion-oral-competency-for-world-language-fluency",
+   "month": "2016-12",
+   "year": "2016",
+   "tier": "subjects",
+   "matched": [
+    "fluency"
    ]
   },
   {
@@ -1295,6 +2248,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-its-time-to-streamline-writing-expectations-from-secondary-to-higher-ed/2017/01",
+   "slug": "opinion-its-time-to-streamline-writing-expectations-from-secondary-to-higher-ed",
+   "month": "2017-01",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-assessment-over-evaluation-in-helping-new-initiatives-thrive/2017/01",
+   "slug": "opinion-assessment-over-evaluation-in-helping-new-initiatives-thrive",
+   "month": "2017-01",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-understanding-students-with-broken-relationships-to-reading/2017/01",
    "slug": "opinion-understanding-students-with-broken-relationships-to-reading",
    "month": "2017-01",
@@ -1305,6 +2278,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-the-motivating-value-of-high-stakes-assessment/2017/01",
+   "slug": "opinion-the-motivating-value-of-high-stakes-assessment",
+   "month": "2017-01",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-how-to-embrace-the-student-engagement-challenge/2017/01",
+   "slug": "opinion-how-to-embrace-the-student-engagement-challenge",
+   "month": "2017-01",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-guided-reading-how-to-make-kids-hate-or-love-to-read/2017/01",
    "slug": "opinion-guided-reading-how-to-make-kids-hate-or-love-to-read",
    "month": "2017-01",
@@ -1312,6 +2305,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/video-what-is-formative-assessment/2017/02",
+   "slug": "video-what-is-formative-assessment",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/video-writing-an-essay-is-like-making-a-hamburger/2017/02",
+   "slug": "video-writing-an-essay-is-like-making-a-hamburger",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -1345,6 +2358,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/the-hamburger-method-for-essay-writing/2017/02",
+   "slug": "the-hamburger-method-for-essay-writing",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/what-is-formative-assessment-an-edweek-video-explainer/2017/02",
+   "slug": "what-is-formative-assessment-an-edweek-video-explainer",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/schools-often-fail-to-educate-support-english-language-learners/2017/02",
    "slug": "schools-often-fail-to-educate-support-english-language-learners",
    "month": "2017-02",
@@ -1375,6 +2408,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-the-writing-strategies-book-an-interview-with-jennifer-serravallo/2017/02",
+   "slug": "opinion-the-writing-strategies-book-an-interview-with-jennifer-serravallo",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-motivation-for-learning-competition-vs-collaboration/2017/02",
+   "slug": "opinion-motivation-for-learning-competition-vs-collaboration",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-what-is-performance-assessment/2017/02",
+   "slug": "opinion-what-is-performance-assessment",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-supporting-english-language-learners-in-science-video/2017/02",
    "slug": "opinion-supporting-english-language-learners-in-science-video",
    "month": "2017-02",
@@ -1385,6 +2448,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-performance-assessment-can-be-an-equity-strategy/2017/02",
+   "slug": "opinion-response-performance-assessment-can-be-an-equity-strategy",
+   "month": "2017-02",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/opinion-subjective-motivations-affect-critical-reading-techniques/2017/02",
    "slug": "opinion-subjective-motivations-affect-critical-reading-techniques",
    "month": "2017-02",
@@ -1392,6 +2465,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/how-writing-an-essay-is-like-making-a-hamburger-video/2017/03",
+   "slug": "how-writing-an-essay-is-like-making-a-hamburger-video",
+   "month": "2017-03",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/the-difference-between-formative-and-summative-assessment-explained-video/2017/03",
+   "slug": "the-difference-between-formative-and-summative-assessment-explained-video",
+   "month": "2017-03",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -1412,6 +2505,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/ies-audit-finds-problems-with-screening-for-contractors-using-student-data/2017/03",
+   "slug": "ies-audit-finds-problems-with-screening-for-contractors-using-student-data",
+   "month": "2017-03",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "screening"
    ]
   },
   {
@@ -1485,6 +2588,56 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/sbac-seeks-partnership-for-hybrid-assessment/2017/03",
+   "slug": "sbac-seeks-partnership-for-hybrid-assessment",
+   "month": "2017-03",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-spring-break-and-the-equinox-of-student-engagement/2017/03",
+   "slug": "opinion-spring-break-and-the-equinox-of-student-engagement",
+   "month": "2017-03",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-going-off-script-authentic-elementary-assessment/2017/03",
+   "slug": "opinion-going-off-script-authentic-elementary-assessment",
+   "month": "2017-03",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-before-rethinking-assessment-rethink-professional-learning/2017/03",
+   "slug": "opinion-before-rethinking-assessment-rethink-professional-learning",
+   "month": "2017-03",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/study-music-education-in-k-12-promotes-lifelong-engagement-with-arts/2017/04",
+   "slug": "study-music-education-in-k-12-promotes-lifelong-engagement-with-arts",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/friday-reading-list-check-out-these-essa-resources/2017/04",
    "slug": "friday-reading-list-check-out-these-essa-resources",
    "month": "2017-04",
@@ -1515,6 +2668,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/8th-graders-arts-scores-hold-steady-on-latest-national-assessment/2017/04",
+   "slug": "8th-graders-arts-scores-hold-steady-on-latest-national-assessment",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/k-2-common-core-reading-materials-get-a-look-from-curriculum-review-site/2017/04",
    "slug": "k-2-common-core-reading-materials-get-a-look-from-curriculum-review-site",
    "month": "2017-04",
@@ -1535,6 +2698,56 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/digital-communication-tools-target-essa-parent-engagement-mandate/2017/04",
+   "slug": "digital-communication-tools-target-essa-parent-engagement-mandate",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/audit-faults-ies-method-of-screening-contractors/2017/04",
+   "slug": "audit-faults-ies-method-of-screening-contractors",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "screening"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-an-educators-tips-to-prepare-students-for-college-writing/2017/04",
+   "slug": "opinion-an-educators-tips-to-prepare-students-for-college-writing",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-author-interview-the-perfect-assessment-system/2017/04",
+   "slug": "opinion-author-interview-the-perfect-assessment-system",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-the-role-of-assessment-in-education-for-african-americans/2017/04",
+   "slug": "opinion-the-role-of-assessment-in-education-for-african-americans",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-what-works-for-english-language-learners/2017/04",
    "slug": "opinion-what-works-for-english-language-learners",
    "month": "2017-04",
@@ -1542,6 +2755,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-author-interview-101-strategies-to-make-academic-vocabulary-stick/2017/04",
+   "slug": "opinion-author-interview-101-strategies-to-make-academic-vocabulary-stick",
+   "month": "2017-04",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "vocabulary"
    ]
   },
   {
@@ -1582,6 +2805,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/essas-stakeholder-engagement-clause-continues-to-roil-state-power-brokers/2017/05",
+   "slug": "essas-stakeholder-engagement-clause-continues-to-roil-state-power-brokers",
+   "month": "2017-05",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -1665,6 +2898,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/assessment-getting-a-read-on-a-field-in-flux/2017/05",
+   "slug": "assessment-getting-a-read-on-a-field-in-flux",
+   "month": "2017-05",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/reading-and-the-mind-a-talk-with-dan-willingham/2017/05",
    "slug": "reading-and-the-mind-a-talk-with-dan-willingham",
    "month": "2017-05",
@@ -1691,7 +2934,8 @@
    "year": "2017",
    "tier": "subjects",
    "matched": [
-    "english language learners"
+    "english language learners",
+    "writing"
    ]
   },
   {
@@ -1735,6 +2979,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/q-a-the-writing-revolution-encourages-focus-on-crafting-good-sentences/2017/06",
+   "slug": "q-a-the-writing-revolution-encourages-focus-on-crafting-good-sentences",
+   "month": "2017-06",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/alabamas-assessment-request-could-be-a-test-case-for-devos-and-local-control/2017/06",
+   "slug": "alabamas-assessment-request-could-be-a-test-case-for-devos-and-local-control",
+   "month": "2017-06",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/how-a-simple-writing-exercise-in-middle-school-led-to-higher-college-enrollment/2017/06",
+   "slug": "how-a-simple-writing-exercise-in-middle-school-led-to-higher-college-enrollment",
+   "month": "2017-06",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/with-reading-grant-atlanta-looks-to-a-familiar-teaching-method/2017/06",
    "slug": "with-reading-grant-atlanta-looks-to-a-familiar-teaching-method",
    "month": "2017-06",
@@ -1745,6 +3019,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/technology/google-docs-fuels-shift-to-collaborative-classroom-writing/2017/06",
+   "slug": "google-docs-fuels-shift-to-collaborative-classroom-writing",
+   "month": "2017-06",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-explore-shakespearean-text-via-twitter-for-greater-student-engagement/2017/06",
+   "slug": "opinion-explore-shakespearean-text-via-twitter-for-greater-student-engagement",
+   "month": "2017-06",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-reading-and-math-scores-handle-with-care/2017/06",
    "slug": "opinion-reading-and-math-scores-handle-with-care",
    "month": "2017-06",
@@ -1752,6 +3046,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-what-is-the-future-of-parental-engagement/2017/06",
+   "slug": "opinion-what-is-the-future-of-parental-engagement",
+   "month": "2017-06",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -1866,6 +3170,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-high-impact-learning-environments-the-key-to-increasing-student-engagement/2017/07",
+   "slug": "opinion-high-impact-learning-environments-the-key-to-increasing-student-engagement",
+   "month": "2017-07",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-student-motivation-social-emotional-learning/2017/07",
+   "slug": "opinion-q-a-collections-student-motivation-social-emotional-learning",
+   "month": "2017-07",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/heres-what-our-opinion-bloggers-are-reading-this-summer/2017/08",
    "slug": "heres-what-our-opinion-bloggers-are-reading-this-summer",
    "month": "2017-08",
@@ -1906,6 +3230,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/assistant-principal-removed-after-writing-book-with-white-nationalist-symbol/2017/08",
+   "slug": "assistant-principal-removed-after-writing-book-with-white-nationalist-symbol",
+   "month": "2017-08",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/houston-teachers-reading-group-comforts-students-in-hurricane-aftermath/2017/08",
    "slug": "houston-teachers-reading-group-comforts-students-in-hurricane-aftermath",
    "month": "2017-08",
@@ -1926,6 +3260,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-how-is-ed-tech-shaping-the-future-of-assessment/2017/08",
+   "slug": "opinion-how-is-ed-tech-shaping-the-future-of-assessment",
+   "month": "2017-08",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-parent-engagement-in-schools/2017/08",
+   "slug": "opinion-q-a-collections-parent-engagement-in-schools",
+   "month": "2017-08",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-can-writing-be-taught/2017/08",
+   "slug": "opinion-can-writing-be-taught",
+   "month": "2017-08",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/opinion-a-classroom-strategy-preparing-english-learners-for-literature-circles-video/2017/08",
    "slug": "opinion-a-classroom-strategy-preparing-english-learners-for-literature-circles-video",
    "month": "2017-08",
@@ -1943,6 +3307,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-student-assessment/2017/08",
+   "slug": "opinion-q-a-collections-student-assessment",
+   "month": "2017-08",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -1972,6 +3346,7 @@
    "year": "2017",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
    ]
   },
@@ -1993,6 +3368,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-assessment-as-an-on-ramp-for-agency-and-personalization/2017/08",
+   "slug": "opinion-assessment-as-an-on-ramp-for-agency-and-personalization",
+   "month": "2017-08",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -2023,6 +3408,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/screening-for-the-best/2017/09",
+   "slug": "screening-for-the-best",
+   "month": "2017-09",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "screening"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-changing-the-way-we-think-about-assessment/2017/09",
+   "slug": "opinion-changing-the-way-we-think-about-assessment",
+   "month": "2017-09",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -2166,6 +3571,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-how-do-you-integrate-writing-in-math-classes/2017/10",
+   "slug": "opinion-how-do-you-integrate-writing-in-math-classes",
+   "month": "2017-10",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-writing-in-math-class-is-a-win-win-for-students-teachers/2017/10",
+   "slug": "opinion-response-writing-in-math-class-is-a-win-win-for-students-teachers",
+   "month": "2017-10",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-how-will-essa-affect-english-language-learners/2017/10",
    "slug": "opinion-how-will-essa-affect-english-language-learners",
    "month": "2017-10",
@@ -2176,6 +3601,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-one-canadian-schools-vision-for-feedback-based-assessment/2017/10",
+   "slug": "opinion-one-canadian-schools-vision-for-feedback-based-assessment",
+   "month": "2017-10",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-a-co-teaching-strategy-sharing-formative-assessment-notes-video/2017/10",
+   "slug": "opinion-a-co-teaching-strategy-sharing-formative-assessment-notes-video",
+   "month": "2017-10",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-response-essa-english-language-learners/2017/10",
    "slug": "opinion-response-essa-english-language-learners",
    "month": "2017-10",
@@ -2183,6 +3628,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-want-students-to-see-themselves-as-thinkers-get-them-writing/2017/10",
+   "slug": "opinion-want-students-to-see-themselves-as-thinkers-get-them-writing",
+   "month": "2017-10",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -2216,6 +3671,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-why-writing-college-application-essays-is-so-hard/2017/11",
+   "slug": "opinion-why-writing-college-application-essays-is-so-hard",
+   "month": "2017-11",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-student-family-engagement-is-exciting/2017/11",
+   "slug": "opinion-response-student-family-engagement-is-exciting",
+   "month": "2017-11",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/opinion-reading-blogs-to-learn-seeking-knowledge-from-a-community-of-strangers/2017/11",
    "slug": "opinion-reading-blogs-to-learn-seeking-knowledge-from-a-community-of-strangers",
    "month": "2017-11",
@@ -2226,6 +3701,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-what-does-an-international-assessment-tell-us-about-collaborative-problem-solving/2017/11",
+   "slug": "opinion-what-does-an-international-assessment-tell-us-about-collaborative-problem-solving",
+   "month": "2017-11",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-writing-well-about-research-in-education/2017/11",
+   "slug": "opinion-writing-well-about-research-in-education",
+   "month": "2017-11",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-the-complexities-of-student-motivation/2017/11",
+   "slug": "opinion-the-complexities-of-student-motivation",
+   "month": "2017-11",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/whats-behind-rising-graduation-rates-for-english-learners-and-native-american-students/2017/12",
    "slug": "whats-behind-rising-graduation-rates-for-english-learners-and-native-american-students",
    "month": "2017-12",
@@ -2233,6 +3738,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/motivation-student-protests-and-social-emotional-learning-rules-for-engagements-biggest-posts-of-2017/2017/12",
+   "slug": "motivation-student-protests-and-social-emotional-learning-rules-for-engagements-biggest-posts-of-2017",
+   "month": "2017-12",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
    ]
   },
   {
@@ -2256,6 +3771,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-moolelo-building-a-culturally-responsive-framework-for-assessment/2017/12",
+   "slug": "opinion-moolelo-building-a-culturally-responsive-framework-for-assessment",
+   "month": "2017-12",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-how-teams-can-work-together-to-improve-student-reading/2017/12",
    "slug": "opinion-how-teams-can-work-together-to-improve-student-reading",
    "month": "2017-12",
@@ -2266,12 +3791,33 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-understanding-vocabulary-through-hand-movements-video/2017/12",
+   "slug": "opinion-understanding-vocabulary-through-hand-movements-video",
+   "month": "2017-12",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "vocabulary"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-2017-was-all-about-assessment-a-year-in-review/2017/12",
+   "slug": "opinion-2017-was-all-about-assessment-a-year-in-review",
+   "month": "2017-12",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/opinion-what-mistakes-are-made-in-writing-instruction/2017/12",
    "slug": "opinion-what-mistakes-are-made-in-writing-instruction",
    "month": "2017-12",
    "year": "2017",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
    ]
   },
@@ -2282,7 +3828,48 @@
    "year": "2017",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-honor-a-student-by-writing-a-thoughtful-letter-of-recommendation/2017/12",
+   "slug": "opinion-honor-a-student-by-writing-a-thoughtful-letter-of-recommendation",
+   "month": "2017-12",
+   "year": "2017",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/what-are-the-top-grammar-and-writing-errors-of-2017/2018/01",
+   "slug": "what-are-the-top-grammar-and-writing-errors-of-2017",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/quiz-yourself-what-is-the-state-of-assessment/2018/01",
+   "slug": "quiz-yourself-what-is-the-state-of-assessment",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/family-engagement/2018/01",
+   "slug": "family-engagement",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -2292,6 +3879,7 @@
    "year": "2018",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
    ]
   },
@@ -2303,6 +3891,126 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-do-not-grade-every-piece-of-writing-a-student-creates/2018/01",
+   "slug": "opinion-response-do-not-grade-every-piece-of-writing-a-student-creates",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-the-power-of-youth-voices-writing-commentaries-in-class-video/2018/01",
+   "slug": "opinion-the-power-of-youth-voices-writing-commentaries-in-class-video",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-try-a-simple-speaking-assessment-to-close-the-semester/2018/01",
+   "slug": "opinion-try-a-simple-speaking-assessment-to-close-the-semester",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-we-need-to-slow-down-when-teaching-writing/2018/01",
+   "slug": "opinion-response-we-need-to-slow-down-when-teaching-writing",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-author-interview-just-ask-us-kids-speak-out-on-student-engagement/2018/01",
+   "slug": "opinion-author-interview-just-ask-us-kids-speak-out-on-student-engagement",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-a-simple-classroom-strategy-for-increasing-engagement-video/2018/01",
+   "slug": "opinion-a-simple-classroom-strategy-for-increasing-engagement-video",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-3-ways-student-led-assessment-improves-learning-in-virginia/2018/01",
+   "slug": "opinion-3-ways-student-led-assessment-improves-learning-in-virginia",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-the-secret-to-student-engagement/2018/01",
+   "slug": "opinion-the-secret-to-student-engagement",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-how-to-solve-the-parent-engagement-problem/2018/01",
+   "slug": "opinion-how-to-solve-the-parent-engagement-problem",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-young-people-as-change-agents-the-obama-foundations-approach-to-civics-engagement/2018/01",
+   "slug": "opinion-young-people-as-change-agents-the-obama-foundations-approach-to-civics-engagement",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/opinion-junior-scholars-have-much-to-lose-and-gain-from-public-engagement/2018/01",
+   "slug": "opinion-junior-scholars-have-much-to-lose-and-gain-from-public-engagement",
+   "month": "2018-01",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/four-states-raise-their-hands-for-essa-innovative-assessment-pilot/2018/02",
+   "slug": "four-states-raise-their-hands-for-essa-innovative-assessment-pilot",
+   "month": "2018-02",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -2336,6 +4044,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/missouri-tackles-challenge-of-dyslexia-screening-services/2018/02",
+   "slug": "missouri-tackles-challenge-of-dyslexia-screening-services",
+   "month": "2018-02",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "screening"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/opinion-the-virtues-and-vices-of-portfolio-assessment/2018/02",
+   "slug": "opinion-the-virtues-and-vices-of-portfolio-assessment",
+   "month": "2018-02",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-the-dilemmas-of-change-in-assessment-culture/2018/02",
+   "slug": "opinion-the-dilemmas-of-change-in-assessment-culture",
+   "month": "2018-02",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-exercising-choice-english-language-learners-and-school-choice/2018/02",
    "slug": "opinion-exercising-choice-english-language-learners-and-school-choice",
    "month": "2018-02",
@@ -2343,6 +4081,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-george-saunders-on-learning-to-write-and-writing-to-learn/2018/02",
+   "slug": "opinion-george-saunders-on-learning-to-write-and-writing-to-learn",
+   "month": "2018-02",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -2366,6 +4114,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-the-dilemmas-of-change-in-the-assessment-culture-part-2/2018/02",
+   "slug": "opinion-the-dilemmas-of-change-in-the-assessment-culture-part-2",
+   "month": "2018-02",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/elementary-school-teachers-in-north-carolina-turn-attention-to-cursive-writing/2018/03",
+   "slug": "elementary-school-teachers-in-north-carolina-turn-attention-to-cursive-writing",
+   "month": "2018-03",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-portfolio-assessment-virtues-vices-and-examples/2018/03",
+   "slug": "opinion-portfolio-assessment-virtues-vices-and-examples",
+   "month": "2018-03",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-fostering-a-reading-community-with-flipgrid/2018/03",
    "slug": "opinion-fostering-a-reading-community-with-flipgrid",
    "month": "2018-03",
@@ -2373,6 +4151,36 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-no-easy-answers-dan-pink-on-student-motivation/2018/03",
+   "slug": "opinion-no-easy-answers-dan-pink-on-student-motivation",
+   "month": "2018-03",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-global-engagement-great-communication-begins-with-connection/2018/03",
+   "slug": "opinion-global-engagement-great-communication-begins-with-connection",
+   "month": "2018-03",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/opinion-from-compliance-to-engagement-to-agency/2018/03",
+   "slug": "opinion-from-compliance-to-engagement-to-agency",
+   "month": "2018-03",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -2396,6 +4204,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/video-deep-dive-discussion-assessment-and-testing/2018/04",
+   "slug": "video-deep-dive-discussion-assessment-and-testing",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/louisianas-new-approach-to-reading-tests/2018/04",
    "slug": "louisianas-new-approach-to-reading-tests",
    "month": "2018-04",
@@ -2416,6 +4234,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/i-should-be-writing-essays-not-my-will-thousands-of-students-walk-out-against-gun-violence/2018/04",
+   "slug": "i-should-be-writing-essays-not-my-will-thousands-of-students-walk-out-against-gun-violence",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/trump-education-official-to-states-dont-forget-about-reading-math-under-essa/2018/04",
    "slug": "trump-education-official-to-states-dont-forget-about-reading-math-under-essa",
    "month": "2018-04",
@@ -2423,6 +4251,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/tennessees-assessment-woes-may-be-a-test-for-betsy-devos/2018/04",
+   "slug": "tennessees-assessment-woes-may-be-a-test-for-betsy-devos",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -2446,13 +4284,64 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-creating-epic-moments-with-playful-formative-assessment/2018/04",
+   "slug": "opinion-creating-epic-moments-with-playful-formative-assessment",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-helping-english-learners-understand-vocabulary-with-7-steps-video/2018/04",
    "slug": "opinion-helping-english-learners-understand-vocabulary-with-7-steps-video",
    "month": "2018-04",
    "year": "2018",
    "tier": "subjects",
    "matched": [
+    "vocabulary",
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-how-do-you-integrate-writing-in-science-classes/2018/04",
+   "slug": "opinion-how-do-you-integrate-writing-in-science-classes",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-ways-to-integrate-writing-into-science-classes/2018/04",
+   "slug": "opinion-response-ways-to-integrate-writing-into-science-classes",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-how-to-weave-writing-throughout-science-lessons/2018/04",
+   "slug": "opinion-response-how-to-weave-writing-throughout-science-lessons",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-measuring-competencies-that-count-using-high-quality-systems-of-assessment/2018/04",
+   "slug": "opinion-measuring-competencies-that-count-using-high-quality-systems-of-assessment",
+   "month": "2018-04",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -2473,6 +4362,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/video-parent-engagement-as-a-lever-for-equity-and-achievement-a-discussion/2018/05",
+   "slug": "video-parent-engagement-as-a-lever-for-equity-and-achievement-a-discussion",
+   "month": "2018-05",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -2506,6 +4405,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/study-suggests-video-lessons-result-in-higher-retention-engagement/2018/05",
+   "slug": "study-suggests-video-lessons-result-in-higher-retention-engagement",
+   "month": "2018-05",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/english-learners-and-essa-many-states-are-lowering-academic-goals-advocates-charge/2018/05",
    "slug": "english-learners-and-essa-many-states-are-lowering-academic-goals-advocates-charge",
    "month": "2018-05",
@@ -2523,6 +4432,46 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-how-to-incorporate-writing-into-math-lessons-video/2018/05",
+   "slug": "opinion-how-to-incorporate-writing-into-math-lessons-video",
+   "month": "2018-05",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/opinion-listening-to-student-voices-the-sound-of-assessment-for-learning/2018/05",
+   "slug": "opinion-listening-to-student-voices-the-sound-of-assessment-for-learning",
+   "month": "2018-05",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-new-nwea-chief-chris-minnich-on-the-future-of-assessment/2018/05",
+   "slug": "opinion-new-nwea-chief-chris-minnich-on-the-future-of-assessment",
+   "month": "2018-05",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-going-public-with-research-to-drive-engagement/2018/05",
+   "slug": "opinion-going-public-with-research-to-drive-engagement",
+   "month": "2018-05",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -2596,6 +4545,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/student-motivation/2018/06",
+   "slug": "student-motivation",
+   "month": "2018-06",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/english-language-learners/2018/06",
    "slug": "english-language-learners",
    "month": "2018-06",
@@ -2626,6 +4585,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-here-are-three-prompts-to-get-students-engaged-in-persuasive-writing-video/2018/06",
+   "slug": "opinion-here-are-three-prompts-to-get-students-engaged-in-persuasive-writing-video",
+   "month": "2018-06",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-how-to-prepare-students-for-civic-engagement-in-the-digital-age-video/2018/06",
+   "slug": "opinion-how-to-prepare-students-for-civic-engagement-in-the-digital-age-video",
+   "month": "2018-06",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-response-unlocking-the-common-core-with-english-language-learners/2018/06",
    "slug": "opinion-response-unlocking-the-common-core-with-english-language-learners",
    "month": "2018-06",
@@ -2633,6 +4612,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-how-telling-students-my-most-difficult-story-made-me-a-better-writing-teacher/2018/06",
+   "slug": "opinion-how-telling-students-my-most-difficult-story-made-me-a-better-writing-teacher",
+   "month": "2018-06",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -2666,6 +4655,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-student-motivation-social-emotional-learning/2018/07",
+   "slug": "opinion-q-a-collections-student-motivation-social-emotional-learning",
+   "month": "2018-07",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/opinion-how-a-bilingual-educator-pipeline-gets-built/2018/07",
    "slug": "opinion-how-a-bilingual-educator-pipeline-gets-built",
    "month": "2018-07",
@@ -2673,6 +4672,16 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-writing-a-flexible-curricular-map-to-ensure-student-voice-is-heard/2018/07",
+   "slug": "opinion-writing-a-flexible-curricular-map-to-ensure-student-voice-is-heard",
+   "month": "2018-07",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -2696,6 +4705,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-parent-engagement-in-schools/2018/07",
+   "slug": "opinion-q-a-collections-parent-engagement-in-schools",
+   "month": "2018-07",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/opinion-q-a-collections-teaching-english-language-learners/2018/07",
    "slug": "opinion-q-a-collections-teaching-english-language-learners",
    "month": "2018-07",
@@ -2713,6 +4732,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-stop-writing-that-obituary-for-teachers-unions-were-not-going-anywhere/2018/07",
+   "slug": "opinion-stop-writing-that-obituary-for-teachers-unions-were-not-going-anywhere",
+   "month": "2018-07",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -2812,7 +4841,18 @@
    "year": "2018",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-student-assessment/2018/08",
+   "slug": "opinion-q-a-collections-student-assessment",
+   "month": "2018-08",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -2823,6 +4863,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-this-writing-recipe-helps-students-tackle-the-five-paragraph-essay-video/2018/08",
+   "slug": "opinion-this-writing-recipe-helps-students-tackle-the-five-paragraph-essay-video",
+   "month": "2018-08",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -2856,6 +4906,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-want-young-students-to-love-writing-let-them-play-with-it/2018/08",
+   "slug": "opinion-want-young-students-to-love-writing-let-them-play-with-it",
+   "month": "2018-08",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-700-000-english-language-learners-have-a-disability-we-have-to-do-better-by-them/2018/08",
    "slug": "opinion-700-000-english-language-learners-have-a-disability-we-have-to-do-better-by-them",
    "month": "2018-08",
@@ -2876,6 +4936,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/betsy-devos-reopens-application-process-for-essas-innovative-assessment-pilot/2018/09",
+   "slug": "betsy-devos-reopens-application-process-for-essas-innovative-assessment-pilot",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/devos-approval-of-floridas-essa-plan-is-bad-for-english-learners-advocates-say/2018/09",
    "slug": "devos-approval-of-floridas-essa-plan-is-bad-for-english-learners-advocates-say",
    "month": "2018-09",
@@ -2883,6 +4953,26 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/is-it-time-for-the-american-approach-to-assessment-to-change/2018/09",
+   "slug": "is-it-time-for-the-american-approach-to-assessment-to-change",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/community-engagement/2018/09",
+   "slug": "community-engagement",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -2896,6 +4986,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/is-professional-writing-the-missing-link-in-high-school-english-classes/2018/09",
+   "slug": "is-professional-writing-the-missing-link-in-high-school-english-classes",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-assessment-for-deeper-learning-reclaiming-the-power-of-assessment/2018/09",
+   "slug": "opinion-assessment-for-deeper-learning-reclaiming-the-power-of-assessment",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-how-graphic-organizers-can-support-new-english-learners-video/2018/09",
    "slug": "opinion-how-graphic-organizers-can-support-new-english-learners-video",
    "month": "2018-09",
@@ -2903,6 +5013,27 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-educators-powerful-role-in-motivation-and-engagement/2018/09",
+   "slug": "opinion-educators-powerful-role-in-motivation-and-engagement",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "motivation",
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-david-conley-on-next-generation-assessment/2018/09",
+   "slug": "opinion-david-conley-on-next-generation-assessment",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -2916,6 +5047,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-walls-that-talk-give-students-tools-for-writing-independently-video/2018/09",
+   "slug": "opinion-walls-that-talk-give-students-tools-for-writing-independently-video",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-response-using-reading-strategies-effectively-in-literacy-instruction/2018/09",
    "slug": "opinion-response-using-reading-strategies-effectively-in-literacy-instruction",
    "month": "2018-09",
@@ -2923,6 +5064,36 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-rethink-assessment-add-cornstarch-then-stir/2018/09",
+   "slug": "opinion-rethink-assessment-add-cornstarch-then-stir",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-is-1-1-technology-the-elixir-for-bad-writing/2018/09",
+   "slug": "opinion-is-1-1-technology-the-elixir-for-bad-writing",
+   "month": "2018-09",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/new-hampshire-gets-the-ok-to-participate-in-essas-innovative-assessment-pilot/2018/10",
+   "slug": "new-hampshire-gets-the-ok-to-participate-in-essas-innovative-assessment-pilot",
+   "month": "2018-10",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -2943,6 +5114,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/georgia-wants-in-on-the-essa-innovative-assessment-pilot/2018/10",
+   "slug": "georgia-wants-in-on-the-essa-innovative-assessment-pilot",
+   "month": "2018-10",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -2976,6 +5157,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/four-states-want-in-on-second-round-of-essas-innovative-assessment-pilot/2018/10",
+   "slug": "four-states-want-in-on-second-round-of-essas-innovative-assessment-pilot",
+   "month": "2018-10",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/english-learners-and-ed-tech-a-tool-kit-from-the-education-department/2018/10",
    "slug": "english-learners-and-ed-tech-a-tool-kit-from-the-education-department",
    "month": "2018-10",
@@ -2983,6 +5174,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/four-more-states-express-interest-in-essa-innovative-assessment-pilot/2018/10",
+   "slug": "four-more-states-express-interest-in-essa-innovative-assessment-pilot",
+   "month": "2018-10",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -3013,6 +5214,46 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/opinion-motivation-management-the-foundational-skill-in-learner-centered-education/2018/10",
+   "slug": "opinion-motivation-management-the-foundational-skill-in-learner-centered-education",
+   "month": "2018-10",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-state-assessment-results-go-low-or-go-high/2018/10",
+   "slug": "opinion-state-assessment-results-go-low-or-go-high",
+   "month": "2018-10",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-what-are-the-best-ways-to-use-writing-frames-and-writing-structures-in-classroom-instruction/2018/10",
+   "slug": "opinion-what-are-the-best-ways-to-use-writing-frames-and-writing-structures-in-classroom-instruction",
+   "month": "2018-10",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-dance-teacher-arts-ed-could-be-the-key-to-student-engagement/2018/10",
+   "slug": "opinion-dance-teacher-arts-ed-could-be-the-key-to-student-engagement",
+   "month": "2018-10",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -3056,6 +5297,86 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/parent-engagement/2018/11",
+   "slug": "parent-engagement",
+   "month": "2018-11",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-strategies-for-using-writing-frames-and-structures/2018/11",
+   "slug": "opinion-response-strategies-for-using-writing-frames-and-structures",
+   "month": "2018-11",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-writing-frames-are-the-recipes-of-writing/2018/11",
+   "slug": "opinion-response-writing-frames-are-the-recipes-of-writing",
+   "month": "2018-11",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-writing-frames-help-students-organize-their-thinking/2018/11",
+   "slug": "opinion-response-writing-frames-help-students-organize-their-thinking",
+   "month": "2018-11",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-building-writing-skills-fostering-agency-the-national-writing-projects-student-using-sources-tool/2018/11",
+   "slug": "opinion-building-writing-skills-fostering-agency-the-national-writing-projects-student-using-sources-tool",
+   "month": "2018-11",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-what-are-the-best-ways-to-give-students-feedback-on-their-writing/2018/11",
+   "slug": "opinion-what-are-the-best-ways-to-give-students-feedback-on-their-writing",
+   "month": "2018-11",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-provide-feedback-on-writing-that-helps-students-tell-their-story/2018/11",
+   "slug": "opinion-response-provide-feedback-on-writing-that-helps-students-tell-their-story",
+   "month": "2018-11",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-ways-to-give-effective-feedback-on-student-writing/2018/11",
+   "slug": "opinion-response-ways-to-give-effective-feedback-on-student-writing",
+   "month": "2018-11",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/your-holiday-edition-special-education-reading-list/2018/12",
    "slug": "your-holiday-edition-special-education-reading-list",
    "month": "2018-12",
@@ -3063,6 +5384,36 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-shifting-the-conversation-change-growth-and-assessment/2018/12",
+   "slug": "opinion-shifting-the-conversation-change-growth-and-assessment",
+   "month": "2018-12",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-sometimes-the-best-student-writing-feedback-is-encouragement-to-keep-going/2018/12",
+   "slug": "opinion-response-sometimes-the-best-student-writing-feedback-is-encouragement-to-keep-going",
+   "month": "2018-12",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-family-engagement-the-gold-standard-for-achievement/2018/12",
+   "slug": "opinion-family-engagement-the-gold-standard-for-achievement",
+   "month": "2018-12",
+   "year": "2018",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -3096,6 +5447,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/these-simple-writing-exercises-helped-more-low-income-students-pass-biology/2019/01",
+   "slug": "these-simple-writing-exercises-helped-more-low-income-students-pass-biology",
+   "month": "2019-01",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/can-text-messages-home-help-build-vocabulary-q-a-with-temple-university-researchers/2019/01",
+   "slug": "can-text-messages-home-help-build-vocabulary-q-a-with-temple-university-researchers",
+   "month": "2019-01",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "vocabulary"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-response-cooperative-learning-can-promote-ells-academic-oral-language/2019/01",
    "slug": "opinion-response-cooperative-learning-can-promote-ells-academic-oral-language",
    "month": "2019-01",
@@ -3113,6 +5484,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/video-k-12-performance-assessment-terms-explained/2019/02",
+   "slug": "video-k-12-performance-assessment-terms-explained",
+   "month": "2019-02",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -3166,6 +5547,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/an-educators-glossary-for-performance-assessment/2019/02",
+   "slug": "an-educators-glossary-for-performance-assessment",
+   "month": "2019-02",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/performance-assessment-4-best-practices/2019/02",
+   "slug": "performance-assessment-4-best-practices",
+   "month": "2019-02",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/what-is-performance-assessment/2019/02",
+   "slug": "what-is-performance-assessment",
+   "month": "2019-02",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/policy-politics/reading-the-tea-leaves-in-denial-of-case-involving-a-coachs-on-field-prayer/2019/02",
    "slug": "reading-the-tea-leaves-in-denial-of-case-involving-a-coachs-on-field-prayer",
    "month": "2019-02",
@@ -3173,6 +5584,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-five-non-negotiables-in-assessment-for-learning/2019/02",
+   "slug": "opinion-five-non-negotiables-in-assessment-for-learning",
+   "month": "2019-02",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -3309,6 +5730,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/teaching-kids-about-online-political-engagement-works-should-we-do-it-more/2019/04",
+   "slug": "teaching-kids-about-online-political-engagement-works-should-we-do-it-more",
+   "month": "2019-04",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/english-learners-and-graduation-how-essa-could-penalize-ells-and-their-schools/2019/04",
    "slug": "english-learners-and-graduation-how-essa-could-penalize-ells-and-their-schools",
    "month": "2019-04",
@@ -3359,6 +5790,66 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-what-are-the-best-ways-to-integrate-writing-in-social-studies/2019/04",
+   "slug": "opinion-what-are-the-best-ways-to-integrate-writing-in-social-studies",
+   "month": "2019-04",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-instead-of-standardized-testing-consider-portfolio-assessment/2019/04",
+   "slug": "opinion-instead-of-standardized-testing-consider-portfolio-assessment",
+   "month": "2019-04",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-culturally-responsive-assessment-practices-through-na-hopena-a%CA%BBo-ha/2019/04",
+   "slug": "opinion-culturally-responsive-assessment-practices-through-na-hopena-a%CA%BBo-ha",
+   "month": "2019-04",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-ways-to-integrate-writing-in-social-studies-classes/2019/04",
+   "slug": "opinion-response-ways-to-integrate-writing-in-social-studies-classes",
+   "month": "2019-04",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-response-we-should-embrace-writing-in-social-studies/2019/04",
+   "slug": "opinion-response-we-should-embrace-writing-in-social-studies",
+   "month": "2019-04",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-engagement-empathy-and-empowerment-for-service/2019/04",
+   "slug": "opinion-engagement-empathy-and-empowerment-for-service",
+   "month": "2019-04",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-a-model-for-the-reading-crisis/2019/04",
    "slug": "opinion-a-model-for-the-reading-crisis",
    "month": "2019-04",
@@ -3366,6 +5857,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-did-the-common-core-kill-classroom-assessment/2019/04",
+   "slug": "opinion-did-the-common-core-kill-classroom-assessment",
+   "month": "2019-04",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -3409,6 +5910,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/technology/can-artificial-intelligence-predict-student-engagement-researchers-investigate/2019/05",
+   "slug": "can-artificial-intelligence-predict-student-engagement-researchers-investigate",
+   "month": "2019-05",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/students-increasingly-are-not-reading-over-the-summer-poll-finds/2019/05",
    "slug": "students-increasingly-are-not-reading-over-the-summer-poll-finds",
    "month": "2019-05",
@@ -3416,6 +5927,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/teachers-shape-students-motivation-where-do-they-learn-how-to-do-it/2019/05",
+   "slug": "teachers-shape-students-motivation-where-do-they-learn-how-to-do-it",
+   "month": "2019-05",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/ways-to-improve-civic-engagement-and-student-voice-an-edweek-chat/2019/05",
+   "slug": "ways-to-improve-civic-engagement-and-student-voice-an-edweek-chat",
+   "month": "2019-05",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -3449,6 +5980,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-project-based-learning-student-choice-engagement-and-authenticity/2019/05",
+   "slug": "opinion-project-based-learning-student-choice-engagement-and-authenticity",
+   "month": "2019-05",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-the-hard-part-about-reading-instruction/2019/05",
    "slug": "opinion-the-hard-part-about-reading-instruction",
    "month": "2019-05",
@@ -3466,6 +6007,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/video-what-essa-means-for-assessment-and-testing/2019/06",
+   "slug": "video-what-essa-means-for-assessment-and-testing",
+   "month": "2019-06",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -3489,6 +6040,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/the-new-realms-of-digital-writing-3-classroom-examples-from-iste/2019/06",
+   "slug": "the-new-realms-of-digital-writing-3-classroom-examples-from-iste",
+   "month": "2019-06",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/reading/2019/06",
    "slug": "reading",
    "month": "2019-06",
@@ -3506,6 +6067,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/utah-to-drop-44-million-contract-with-new-assessment-company/2019/06",
+   "slug": "utah-to-drop-44-million-contract-with-new-assessment-company",
+   "month": "2019-06",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -3556,6 +6127,16 @@
    "tier": "subjects",
    "matched": [
     "phonics"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-a-new-college-assessment/2019/06",
+   "slug": "opinion-a-new-college-assessment",
+   "month": "2019-06",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -3619,6 +6200,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/student-engagement/2019/07",
+   "slug": "student-engagement",
+   "month": "2019-07",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/opinion-should-we-make-students-keep-reading-logs/2019/07",
    "slug": "opinion-should-we-make-students-keep-reading-logs",
    "month": "2019-07",
@@ -3626,6 +6217,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-teaching-about-human-rights-and-genocide-content-connections-and-civic-engagement/2019/07",
+   "slug": "opinion-teaching-about-human-rights-and-genocide-content-connections-and-civic-engagement",
+   "month": "2019-07",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-author-interview-preparing-students-for-writing-beyond-school/2019/07",
+   "slug": "opinion-author-interview-preparing-students-for-writing-beyond-school",
+   "month": "2019-07",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -3669,6 +6280,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-student-motivation-social-emotional-learning/2019/07",
+   "slug": "opinion-q-a-collections-student-motivation-social-emotional-learning",
+   "month": "2019-07",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-9-things-you-can-do-to-support-student-agency-with-formative-assessment/2019/07",
+   "slug": "opinion-9-things-you-can-do-to-support-student-agency-with-formative-assessment",
+   "month": "2019-07",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-parent-engagement-in-schools/2019/07",
+   "slug": "opinion-q-a-collections-parent-engagement-in-schools",
+   "month": "2019-07",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/opinion-q-a-collections-teaching-english-language-learners/2019/07",
    "slug": "opinion-q-a-collections-teaching-english-language-learners",
    "month": "2019-07",
@@ -3679,6 +6320,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-teaching-vocabulary-takes-more-than-just-talking-about-words-during-read-aloud/2019/07",
+   "slug": "opinion-teaching-vocabulary-takes-more-than-just-talking-about-words-during-read-aloud",
+   "month": "2019-07",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "vocabulary"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/quiz-yourself-how-much-do-you-know-about-english-language-learners/2019/08",
    "slug": "quiz-yourself-how-much-do-you-know-about-english-language-learners",
    "month": "2019-08",
@@ -3686,6 +6337,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/with-new-anti-plagiarism-tool-google-enters-familiar-debates-about-teaching-writing/2019/08",
+   "slug": "with-new-anti-plagiarism-tool-google-enters-familiar-debates-about-teaching-writing",
+   "month": "2019-08",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -3715,7 +6376,28 @@
    "year": "2019",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-assessment/2019/08",
+   "slug": "opinion-q-a-collections-assessment",
+   "month": "2019-08",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-how-growth-mindset-makes-for-better-student-writing/2019/08",
+   "slug": "opinion-how-growth-mindset-makes-for-better-student-writing",
+   "month": "2019-08",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -3726,6 +6408,46 @@
    "tier": "subjects",
    "matched": [
     "phonics"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/concept-words-key-to-comprehension/2019/09",
+   "slug": "concept-words-key-to-comprehension",
+   "month": "2019-09",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "comprehension"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/what-schools-need-to-know-about-threat-assessment-techniques/2019/09",
+   "slug": "what-schools-need-to-know-about-threat-assessment-techniques",
+   "month": "2019-09",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/students-letters-to-the-president-reveal-civics-engagement-style/2019/09",
+   "slug": "students-letters-to-the-president-reveal-civics-engagement-style",
+   "month": "2019-09",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-its-vital-to-focus-on-student-engagement/2019/09",
+   "slug": "opinion-its-vital-to-focus-on-student-engagement",
+   "month": "2019-09",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -3756,6 +6478,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/harris-calls-for-boost-in-education-funding-trauma-screening-civil-rights-enforcement/2019/10",
+   "slug": "harris-calls-for-boost-in-education-funding-trauma-screening-civil-rights-enforcement",
+   "month": "2019-10",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "screening"
    ]
   },
   {
@@ -3796,6 +6528,66 @@
    "tier": "subjects",
    "matched": [
     "phonics"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-design-writing-tasks-that-bridge-the-gap-between-classroom-outside-world/2019/10",
+   "slug": "opinion-design-writing-tasks-that-bridge-the-gap-between-classroom-outside-world",
+   "month": "2019-10",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-students-feel-more-motivated-when-writing-for-authentic-audiences/2019/10",
+   "slug": "opinion-students-feel-more-motivated-when-writing-for-authentic-audiences",
+   "month": "2019-10",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-what-does-student-engagement-look-like/2019/10",
+   "slug": "opinion-what-does-student-engagement-look-like",
+   "month": "2019-10",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-ways-to-promote-student-engagement/2019/10",
+   "slug": "opinion-ways-to-promote-student-engagement",
+   "month": "2019-10",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-student-engagement-means-connectedness/2019/10",
+   "slug": "opinion-student-engagement-means-connectedness",
+   "month": "2019-10",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-building-student-engagement-begins-with-community-relationships/2019/10",
+   "slug": "opinion-building-student-engagement-begins-with-community-relationships",
+   "month": "2019-10",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -3870,6 +6662,46 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/video-student-motivation-helping-students-relate-to-others/2019/12",
+   "slug": "video-student-motivation-helping-students-relate-to-others",
+   "month": "2019-12",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/video-student-motivation-why-autonomy-matters/2019/12",
+   "slug": "video-student-motivation-why-autonomy-matters",
+   "month": "2019-12",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/video-student-motivation-making-students-work-relevant/2019/12",
+   "slug": "video-student-motivation-making-students-work-relevant",
+   "month": "2019-12",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/video-student-motivation-praising-competence-instead-of-natural-ability/2019/12",
+   "slug": "video-student-motivation-praising-competence-instead-of-natural-ability",
+   "month": "2019-12",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/data-how-reading-is-really-being-taught/2019/12",
    "slug": "data-how-reading-is-really-being-taught",
    "month": "2019-12",
@@ -3927,7 +6759,8 @@
    "year": "2019",
    "tier": "subjects",
    "matched": [
-    "phonics"
+    "phonics",
+    "comprehension"
    ]
   },
   {
@@ -3941,6 +6774,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-everything-you-wanted-to-know-about-student-motivation-but-were-afraid-to-ask/2019/12",
+   "slug": "opinion-everything-you-wanted-to-know-about-student-motivation-but-were-afraid-to-ask",
+   "month": "2019-12",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/opinion-ten-education-stories-well-be-reading-in-2020/2019/12",
    "slug": "opinion-ten-education-stories-well-be-reading-in-2020",
    "month": "2019-12",
@@ -3948,6 +6791,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-i-am-an-english-teacher-rubrics-are-no-way-to-teach-writing/2019/12",
+   "slug": "opinion-i-am-an-english-teacher-rubrics-are-no-way-to-teach-writing",
+   "month": "2019-12",
+   "year": "2019",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -4045,6 +6898,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/english-fluency-among-parents-why-it-matters-for-student-success/2020/01",
+   "slug": "english-fluency-among-parents-why-it-matters-for-student-success",
+   "month": "2020-01",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "fluency"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/preservice-teachers-are-getting-mixed-messages-on-how-to-teach-reading/2020/01",
    "slug": "preservice-teachers-are-getting-mixed-messages-on-how-to-teach-reading",
    "month": "2020-01",
@@ -4083,6 +6946,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-writing-helps-grow-readers/2020/01",
+   "slug": "opinion-writing-helps-grow-readers",
+   "month": "2020-01",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -4126,6 +6999,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-how-daybooks-helped-get-my-students-writing/2020/01",
+   "slug": "opinion-how-daybooks-helped-get-my-students-writing",
+   "month": "2020-01",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-there-are-four-foundational-reading-skills-why-do-we-only-talk-about-phonics/2020/01",
    "slug": "opinion-there-are-four-foundational-reading-skills-why-do-we-only-talk-about-phonics",
    "month": "2020-01",
@@ -4133,6 +7016,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/quiz-yourself-how-much-do-you-know-about-high-school-writing/2020/02",
+   "slug": "quiz-yourself-how-much-do-you-know-about-high-school-writing",
+   "month": "2020-02",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -4368,6 +7261,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/massachusetts-gets-green-light-to-pilot-innovative-science-assessment/2020/04",
+   "slug": "massachusetts-gets-green-light-to-pilot-innovative-science-assessment",
+   "month": "2020-04",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/schools-lean-on-staff-who-speak-students-language-to-keep-english-learners-connected/2020/04",
    "slug": "schools-lean-on-staff-who-speak-students-language-to-keep-english-learners-connected",
    "month": "2020-04",
@@ -4378,6 +7281,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-writing-a-book-is-a-teachers-version-of-climbing-mount-everest/2020/04",
+   "slug": "opinion-writing-a-book-is-a-teachers-version-of-climbing-mount-everest",
+   "month": "2020-04",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-reading-writing-instruction-in-the-age-of-the-coronavirus/2020/04",
    "slug": "opinion-reading-writing-instruction-in-the-age-of-the-coronavirus",
    "month": "2020-04",
@@ -4385,6 +7298,36 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-encouraging-student-engagement-in-remote-learning/2020/04",
+   "slug": "opinion-encouraging-student-engagement-in-remote-learning",
+   "month": "2020-04",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/video-larry-ferlazzos-tips-for-student-motivation-autonomy-competence/2020/05",
+   "slug": "video-larry-ferlazzos-tips-for-student-motivation-autonomy-competence",
+   "month": "2020-05",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/video-larry-ferlazzos-tips-for-student-motivation-relatedness-relevance/2020/05",
+   "slug": "video-larry-ferlazzos-tips-for-student-motivation-relatedness-relevance",
+   "month": "2020-05",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
    ]
   },
   {
@@ -4418,6 +7361,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-videos-student-motivation-tips-for-remote-learning/2020/05",
+   "slug": "opinion-videos-student-motivation-tips-for-remote-learning",
+   "month": "2020-05",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/how-will-schools-measure-english-learners-covid-slide-learning-loss/2020/06",
    "slug": "how-will-schools-measure-english-learners-covid-slide-learning-loss",
    "month": "2020-06",
@@ -4448,6 +7401,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/survey-covid-19-masks-for-teachers-but-not-kids-student-engagement-drops/2020/06",
+   "slug": "survey-covid-19-masks-for-teachers-but-not-kids-student-engagement-drops",
+   "month": "2020-06",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/technology/opinion-english-language-learners-need-more-support-during-remote-learning/2020/06",
    "slug": "opinion-english-language-learners-need-more-support-during-remote-learning",
    "month": "2020-06",
@@ -4455,6 +7418,26 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-student-motivation-social-emotional-learning/2020/07",
+   "slug": "opinion-q-a-collections-student-motivation-social-emotional-learning",
+   "month": "2020-07",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-parent-engagement-in-schools/2020/07",
+   "slug": "opinion-q-a-collections-parent-engagement-in-schools",
+   "month": "2020-07",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -4484,7 +7467,18 @@
    "year": "2020",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-q-a-collections-assessment/2020/07",
+   "slug": "opinion-q-a-collections-assessment",
+   "month": "2020-07",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -4505,6 +7499,26 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/education/opinion-the-benefits-of-an-uncertain-fall-science-says-it-can-increase-motivation/2020/08",
+   "slug": "opinion-the-benefits-of-an-uncertain-fall-science-says-it-can-increase-motivation",
+   "month": "2020-08",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/yet-another-online-learning-frustration-assessment-glitches/2020/09",
+   "slug": "yet-another-online-learning-frustration-assessment-glitches",
+   "month": "2020-09",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -4608,6 +7622,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-harnessing-the-ikea-effect-for-student-motivation/2020/11",
+   "slug": "opinion-harnessing-the-ikea-effect-for-student-motivation",
+   "month": "2020-11",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-22-strategies-for-encouraging-students-intrinsic-motivation-to-read/2020/11",
+   "slug": "opinion-22-strategies-for-encouraging-students-intrinsic-motivation-to-read",
+   "month": "2020-11",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-encourage-students-to-see-reading-as-a-relational-experience/2020/11",
    "slug": "opinion-encourage-students-to-see-reading-as-a-relational-experience",
    "month": "2020-11",
@@ -4638,6 +7672,36 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-here-are-top-sel-strategies-that-can-help-improve-student-engagement-right-now/2020/12",
+   "slug": "opinion-here-are-top-sel-strategies-that-can-help-improve-student-engagement-right-now",
+   "month": "2020-12",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-12-strategies-for-encouraging-students-to-want-to-revise-their-writing/2020/12",
+   "slug": "opinion-12-strategies-for-encouraging-students-to-want-to-revise-their-writing",
+   "month": "2020-12",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-making-revision-of-writing-a-collaborative-process/2020/12",
+   "slug": "opinion-making-revision-of-writing-a-collaborative-process",
+   "month": "2020-12",
+   "year": "2020",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-author-interview-reading-writing-with-english-learners/2020/12",
    "slug": "opinion-author-interview-reading-writing-with-english-learners",
    "month": "2020-12",
@@ -4648,6 +7712,56 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/technology/digital-games-powerful-motivation-tool-or-not-so-much/2021/01",
+   "slug": "digital-games-powerful-motivation-tool-or-not-so-much",
+   "month": "2021-01",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/editors-note-battling-low-morale-and-lagging-motivation/2021/01",
+   "slug": "editors-note-battling-low-morale-and-lagging-motivation",
+   "month": "2021-01",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-i-no-longer-give-grades-on-student-writing-assignments-and-its-the-best-thing-ever/2021/01",
+   "slug": "opinion-i-no-longer-give-grades-on-student-writing-assignments-and-its-the-best-thing-ever",
+   "month": "2021-01",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-ways-to-help-ignite-students-intrinsic-desire-for-writing-revision/2021/01",
+   "slug": "opinion-ways-to-help-ignite-students-intrinsic-desire-for-writing-revision",
+   "month": "2021-01",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-17-approaches-for-encouraging-students-to-revise-their-writing/2021/01",
+   "slug": "opinion-17-approaches-for-encouraging-students-to-revise-their-writing",
+   "month": "2021-01",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-more-books-not-more-phonics/2021/01",
    "slug": "opinion-more-books-not-more-phonics",
    "month": "2021-01",
@@ -4655,6 +7769,46 @@
    "tier": "subjects",
    "matched": [
     "phonics"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-student-compliance-does-not-equal-engagement/2021/01",
+   "slug": "opinion-student-compliance-does-not-equal-engagement",
+   "month": "2021-01",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-increasing-engagement-with-student-choice/2021/01",
+   "slug": "opinion-increasing-engagement-with-student-choice",
+   "month": "2021-01",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-nine-strategies-for-promoting-student-engagement/2021/02",
+   "slug": "opinion-nine-strategies-for-promoting-student-engagement",
+   "month": "2021-02",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-five-intuitions-to-guide-assessment-in-2021-and-after/2021/02",
+   "slug": "opinion-five-intuitions-to-guide-assessment-in-2021-and-after",
+   "month": "2021-02",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -4675,7 +7829,8 @@
    "year": "2021",
    "tier": "subjects",
    "matched": [
-    "english language learners"
+    "english language learners",
+    "assessment"
    ]
   },
   {
@@ -4687,6 +7842,26 @@
    "matched": [
     "reading",
     "science of reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-the-one-thing-teachers-do-that-hurts-student-motivation/2021/05",
+   "slug": "opinion-the-one-thing-teachers-do-that-hurts-student-motivation",
+   "month": "2021-05",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-national-assessment-governing-boards-troubling-gag-order/2021/05",
+   "slug": "opinion-national-assessment-governing-boards-troubling-gag-order",
+   "month": "2021-05",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -4710,13 +7885,34 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-a-writing-exercise-that-helps-students-build-resilience/2021/06",
+   "slug": "opinion-a-writing-exercise-that-helps-students-build-resilience",
+   "month": "2021-06",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-four-strategies-for-effective-writing-instruction/2021/06",
    "slug": "opinion-four-strategies-for-effective-writing-instruction",
    "month": "2021-06",
    "year": "2021",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-teaching-writing-requires-leaving-students-with-an-i-can-do-it-spirit/2021/06",
+   "slug": "opinion-teaching-writing-requires-leaving-students-with-an-i-can-do-it-spirit",
+   "month": "2021-06",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -4740,6 +7936,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/how-can-teachers-better-understand-students-a-new-breed-of-assessment-will-try-to-help/2021/07",
+   "slug": "how-can-teachers-better-understand-students-a-new-breed-of-assessment-will-try-to-help",
+   "month": "2021-07",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/reading-on-screen-vs-print-new-analysis-thickens-the-plot-on-promoting-comprehension/2021/07",
    "slug": "reading-on-screen-vs-print-new-analysis-thickens-the-plot-on-promoting-comprehension",
    "month": "2021-07",
@@ -4750,6 +7956,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-beware-of-teaching-math-vocabulary-out-of-context/2021/07",
+   "slug": "opinion-beware-of-teaching-math-vocabulary-out-of-context",
+   "month": "2021-07",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "vocabulary"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-the-politics-of-reading-is-failing-students/2021/07",
    "slug": "opinion-the-politics-of-reading-is-failing-students",
    "month": "2021-07",
@@ -4757,6 +7973,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-q-a-collections-student-motivation-social-emotional-learning/2021/07",
+   "slug": "opinion-q-a-collections-student-motivation-social-emotional-learning",
+   "month": "2021-07",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-q-a-collections-parent-engagement-in-schools/2021/07",
+   "slug": "opinion-q-a-collections-parent-engagement-in-schools",
+   "month": "2021-07",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -4786,6 +8022,7 @@
    "year": "2021",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
    ]
   },
@@ -4797,6 +8034,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-q-a-collections-assessment/2021/08",
+   "slug": "opinion-q-a-collections-assessment",
+   "month": "2021-08",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/video-students-and-school-boards-the-value-of-student-engagement/2021/09",
+   "slug": "video-students-and-school-boards-the-value-of-student-engagement",
+   "month": "2021-09",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -4817,6 +8074,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-why-pd-providers-should-offer-pre-engagement-surveys/2021/09",
+   "slug": "opinion-why-pd-providers-should-offer-pre-engagement-surveys",
+   "month": "2021-09",
+   "year": "2021",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -4923,6 +8190,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-principals-assessment-were-not-ok/2022/01",
+   "slug": "opinion-principals-assessment-were-not-ok",
+   "month": "2022-01",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/phonics-wordle-how-two-teachers-are-using-the-viral-word-game/2022/02",
    "slug": "phonics-wordle-how-two-teachers-are-using-the-viral-word-game",
    "month": "2022-02",
@@ -4940,6 +8217,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/hearing-vision-autism-proposal-would-add-screening-to-school-entry-requirements/2022/02",
+   "slug": "hearing-vision-autism-proposal-would-add-screening-to-school-entry-requirements",
+   "month": "2022-02",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "screening"
    ]
   },
   {
@@ -4995,6 +8282,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/3-counterintuitive-findings-about-motivation-that-teachers-can-use/2022/04",
+   "slug": "3-counterintuitive-findings-about-motivation-that-teachers-can-use",
+   "month": "2022-04",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/surprise-finding-suggests-reading-recovery-hurts-students-in-the-long-run/2022/04",
    "slug": "surprise-finding-suggests-reading-recovery-hurts-students-in-the-long-run",
    "month": "2022-04",
@@ -5045,6 +8342,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-no-fewer-books-less-writing-wont-add-up-to-media-literacy/2022/06",
+   "slug": "opinion-no-fewer-books-less-writing-wont-add-up-to-media-literacy",
+   "month": "2022-06",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-classroom-management-starts-with-student-engagement/2022/06",
+   "slug": "opinion-classroom-management-starts-with-student-engagement",
+   "month": "2022-06",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-a-simple-formula-to-improve-reading-and-writing-skills/2022/06",
    "slug": "opinion-a-simple-formula-to-improve-reading-and-writing-skills",
    "month": "2022-06",
@@ -5052,6 +8369,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/video-student-engagement-isnt-a-given-but-there-are-many-ways-to-promote-it/2022/07",
+   "slug": "video-student-engagement-isnt-a-given-but-there-are-many-ways-to-promote-it",
+   "month": "2022-07",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -5129,6 +8456,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-student-motivation-and-social-emotional-learning-present-challenges-heres-how-to-help/2022/07",
+   "slug": "opinion-student-motivation-and-social-emotional-learning-present-challenges-heres-how-to-help",
+   "month": "2022-07",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-how-to-make-parent-engagement-meaningful/2022/07",
+   "slug": "opinion-how-to-make-parent-engagement-meaningful",
+   "month": "2022-07",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-10-strategies-for-reaching-english-learners/2022/07",
    "slug": "opinion-10-strategies-for-reaching-english-learners",
    "month": "2022-07",
@@ -5146,6 +8493,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-2022-assessment-most-important-ever/2022/07",
+   "slug": "opinion-2022-assessment-most-important-ever",
+   "month": "2022-07",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-i-teach-writing-its-emotional-work/2022/07",
+   "slug": "opinion-i-teach-writing-its-emotional-work",
+   "month": "2022-07",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -5167,6 +8534,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-writing-well-means-rewriting-rewriting-rewriting/2022/08",
+   "slug": "opinion-writing-well-means-rewriting-rewriting-rewriting",
+   "month": "2022-08",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -5217,6 +8594,7 @@
    "year": "2022",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
    ]
   },
@@ -5228,6 +8606,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/motivation-matters-educators-share-strategies-to-engage-students/2022/10",
+   "slug": "motivation-matters-educators-share-strategies-to-engage-students",
+   "month": "2022-10",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
    ]
   },
   {
@@ -5312,6 +8700,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-rebooting-assessment-and-accountability-post-pandemic-what-now/2022/10",
+   "slug": "opinion-rebooting-assessment-and-accountability-post-pandemic-what-now",
+   "month": "2022-10",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/nations-second-largest-school-system-plans-to-embrace-the-science-of-reading/2022/11",
    "slug": "nations-second-largest-school-system-plans-to-embrace-the-science-of-reading",
    "month": "2022-11",
@@ -5360,6 +8758,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/how-one-high-school-teacher-builds-vocabulary-and-rapport-with-her-students/2022/12",
+   "slug": "how-one-high-school-teacher-builds-vocabulary-and-rapport-with-her-students",
+   "month": "2022-12",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "vocabulary"
    ]
   },
   {
@@ -5413,6 +8821,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/writing-social-studies-standards-a-dramatic-year-in-review/2022/12",
+   "slug": "writing-social-studies-standards-a-dramatic-year-in-review",
+   "month": "2022-12",
+   "year": "2022",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-dear-lucy-phonics-only-is-a-worn-out-straw-man/2022/12",
    "slug": "opinion-dear-lucy-phonics-only-is-a-worn-out-straw-man",
    "month": "2022-12",
@@ -5461,6 +8879,7 @@
    "year": "2023",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
    ]
   },
@@ -5557,6 +8976,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/technology/opinion-what-chatgpt-means-for-how-we-teach-writing/2023/01",
+   "slug": "opinion-what-chatgpt-means-for-how-we-teach-writing",
+   "month": "2023-01",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/student-and-teacher-motivation-in-charts/2023/02",
+   "slug": "student-and-teacher-motivation-in-charts",
+   "month": "2023-02",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/3-takeaways-about-the-connection-between-reading-and-writing-instruction/2023/02",
    "slug": "3-takeaways-about-the-connection-between-reading-and-writing-instruction",
    "month": "2023-02",
@@ -5564,6 +9003,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/this-district-made-writing-an-integral-part-of-its-teaching-and-its-paying-off/2023/02",
+   "slug": "this-district-made-writing-an-integral-part-of-its-teaching-and-its-paying-off",
+   "month": "2023-02",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/universal-screening-for-dyslexia-isnt-enough/2023/02",
+   "slug": "universal-screening-for-dyslexia-isnt-enough",
+   "month": "2023-02",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "screening"
    ]
   },
   {
@@ -5679,6 +9138,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-give-teachers-agency-to-create-their-own-professional-development-and-see-engagement-grow/2023/03",
+   "slug": "opinion-give-teachers-agency-to-create-their-own-professional-development-and-see-engagement-grow",
+   "month": "2023-03",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-we-must-integrate-reading-and-writing/2023/03",
    "slug": "opinion-we-must-integrate-reading-and-writing",
    "month": "2023-03",
@@ -5700,6 +9169,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/video-teachers-try-this-improve-student-engagement-through-design/2023/04",
+   "slug": "video-teachers-try-this-improve-student-engagement-through-design",
+   "month": "2023-04",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/4-tips-for-reading-success-how-to-combine-screens-and-printed-text/2023/04",
    "slug": "4-tips-for-reading-success-how-to-combine-screens-and-printed-text",
    "month": "2023-04",
@@ -5707,6 +9186,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/whats-the-secret-sauce-for-student-engagement-3-insights-from-educators/2023/04",
+   "slug": "whats-the-secret-sauce-for-student-engagement-3-insights-from-educators",
+   "month": "2023-04",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/how-to-use-formative-assessment-to-accelerate-learning/2023/04",
+   "slug": "how-to-use-formative-assessment-to-accelerate-learning",
+   "month": "2023-04",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -5737,6 +9236,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/do-schools-use-threat-assessment-fairly-in-this-state-theres-little-data-so-far/2023/04",
+   "slug": "do-schools-use-threat-assessment-fairly-in-this-state-theres-little-data-so-far",
+   "month": "2023-04",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -5790,6 +9299,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-student-engagement-can-be-elusive-heres-how-to-help/2023/04",
+   "slug": "opinion-student-engagement-can-be-elusive-heres-how-to-help",
+   "month": "2023-04",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-how-can-a-teacher-navigate-the-so-called-reading-wars/2023/04",
    "slug": "opinion-how-can-a-teacher-navigate-the-so-called-reading-wars",
    "month": "2023-04",
@@ -5817,6 +9336,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/what-is-math-fact-fluency-and-how-does-it-develop/2023/05",
+   "slug": "what-is-math-fact-fluency-and-how-does-it-develop",
+   "month": "2023-05",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "fluency"
    ]
   },
   {
@@ -5851,6 +9380,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/how-addition-fluency-develops-a-visual-explainer/2023/05",
+   "slug": "how-addition-fluency-develops-a-visual-explainer",
+   "month": "2023-05",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "fluency"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/leadership/how-to-recruit-and-retain-bilingual-teachers-and-men-of-color/2023/05",
    "slug": "how-to-recruit-and-retain-bilingual-teachers-and-men-of-color",
    "month": "2023-05",
@@ -5858,6 +9397,26 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/3-takeaways-about-math-fact-fluency/2023/05",
+   "slug": "3-takeaways-about-math-fact-fluency",
+   "month": "2023-05",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "fluency"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-forget-taking-a-hard-line-try-soft-tactics-to-spark-student-motivation/2023/05",
+   "slug": "opinion-forget-taking-a-hard-line-try-soft-tactics-to-spark-student-motivation",
+   "month": "2023-05",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
    ]
   },
   {
@@ -5888,6 +9447,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-how-do-we-measure-student-engagement-a-school-created-its-own-app-to-find-out/2023/05",
+   "slug": "opinion-how-do-we-measure-student-engagement-a-school-created-its-own-app-to-find-out",
+   "month": "2023-05",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -5928,6 +9497,26 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/how-this-teacher-tapped-virtual-reality-to-pump-up-student-engagement/2023/06",
+   "slug": "how-this-teacher-tapped-virtual-reality-to-pump-up-student-engagement",
+   "month": "2023-06",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/dont-ban-chatgpt-in-writing-assignments-try-this-instead/2023/06",
+   "slug": "dont-ban-chatgpt-in-writing-assignments-try-this-instead",
+   "month": "2023-06",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -5981,6 +9570,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/technology/what-podcasts-did-for-student-engagement-in-these-schools/2023/07",
+   "slug": "what-podcasts-did-for-student-engagement-in-these-schools",
+   "month": "2023-07",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/california-joins-40-states-in-mandating-dyslexia-screening/2023/07",
+   "slug": "california-joins-40-states-in-mandating-dyslexia-screening",
+   "month": "2023-07",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "screening"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/what-science-of-reading-laws-emphasize-and-what-they-omit/2023/07",
    "slug": "what-science-of-reading-laws-emphasize-and-what-they-omit",
    "month": "2023-07",
@@ -5989,6 +9598,36 @@
    "matched": [
     "reading",
     "science of reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/a-state-mandated-school-threat-assessment-heres-what-it-meant-for-students/2023/07",
+   "slug": "a-state-mandated-school-threat-assessment-heres-what-it-meant-for-students",
+   "month": "2023-07",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/what-does-a-teacher-have-in-common-with-a-baseball-mascot-its-all-about-engagement/2023/07",
+   "slug": "what-does-a-teacher-have-in-common-with-a-baseball-mascot-its-all-about-engagement",
+   "month": "2023-07",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/picking-an-interim-assessment-do-this-first-say-school-leaders/2023/07",
+   "slug": "picking-an-interim-assessment-do-this-first-say-school-leaders",
+   "month": "2023-07",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
    ]
   },
   {
@@ -6123,6 +9762,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/states-eye-assessment-throughout-the-year-as-frustration-with-standardized-testing-mounts/2023/09",
+   "slug": "states-eye-assessment-throughout-the-year-as-frustration-with-standardized-testing-mounts",
+   "month": "2023-09",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/i-literally-cried-teachers-describe-their-transition-to-science-based-reading-instruction/2023/09",
    "slug": "i-literally-cried-teachers-describe-their-transition-to-science-based-reading-instruction",
    "month": "2023-09",
@@ -6133,6 +9782,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/is-cursive-making-a-comeback-in-california-bill-could-revitalize-traditional-writing-skills/2023/09",
+   "slug": "is-cursive-making-a-comeback-in-california-bill-could-revitalize-traditional-writing-skills",
+   "month": "2023-09",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/test-your-knowledge-how-does-universal-screening-for-dyslexia-in-schools-work/2023/09",
+   "slug": "test-your-knowledge-how-does-universal-screening-for-dyslexia-in-schools-work",
+   "month": "2023-09",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "screening"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/recruiting-more-bilingual-teachers-the-challenges-and-solutions/2023/09",
    "slug": "recruiting-more-bilingual-teachers-the-challenges-and-solutions",
    "month": "2023-09",
@@ -6140,6 +9809,16 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/how-to-boost-student-engagement-3-tips-from-teachers/2023/09",
+   "slug": "how-to-boost-student-engagement-3-tips-from-teachers",
+   "month": "2023-09",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -6225,6 +9904,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/the-biden-administration-is-investing-more-in-parent-engagement-will-it-be-enough/2023/10",
+   "slug": "the-biden-administration-is-investing-more-in-parent-engagement-will-it-be-enough",
+   "month": "2023-10",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/reading-recovery-sues-ohio-over-ban-on-cueing-in-literacy-instruction/2023/10",
    "slug": "reading-recovery-sues-ohio-over-ban-on-cueing-in-literacy-instruction",
    "month": "2023-10",
@@ -6285,6 +9974,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-sticky-notes-and-student-choice-can-go-a-long-way-toward-boosting-engagement/2023/10",
+   "slug": "opinion-sticky-notes-and-student-choice-can-go-a-long-way-toward-boosting-engagement",
+   "month": "2023-10",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-5-tips-to-help-teachers-put-the-joy-back-in-reading/2023/10",
    "slug": "opinion-5-tips-to-help-teachers-put-the-joy-back-in-reading",
    "month": "2023-10",
@@ -6292,6 +9991,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-a-surprising-way-to-improve-student-motivation-and-confidence/2023/10",
+   "slug": "opinion-a-surprising-way-to-improve-student-motivation-and-confidence",
+   "month": "2023-10",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
    ]
   },
   {
@@ -6347,13 +10056,34 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/more-states-require-schools-to-teach-cursive-writing-why/2023/11",
+   "slug": "more-states-require-schools-to-teach-cursive-writing-why",
+   "month": "2023-11",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/technology/khan-academy-plans-to-shake-up-writing-instruction-with-ai-tool/2023/11",
    "slug": "khan-academy-plans-to-shake-up-writing-instruction-with-ai-tool",
    "month": "2023-11",
    "year": "2023",
    "tier": "subjects",
    "matched": [
+    "writing",
     "writing instruction"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/if-chatgpt-can-write-virtually-anything-what-should-a-national-writing-exam-test/2023/11",
+   "slug": "if-chatgpt-can-write-virtually-anything-what-should-a-national-writing-exam-test",
+   "month": "2023-11",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -6374,6 +10104,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/video-teachers-try-this-a-writing-exercise-for-amazons-strangest-products/2023/12",
+   "slug": "video-teachers-try-this-a-writing-exercise-for-amazons-strangest-products",
+   "month": "2023-12",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -6408,6 +10148,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/why-does-fact-fluency-matter-in-math-4-educators-offer-answers/2023/12",
+   "slug": "why-does-fact-fluency-matter-in-math-4-educators-offer-answers",
+   "month": "2023-12",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "fluency"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/ed-dept-releases-new-toolkit-to-engage-english-learners-families/2023/12",
    "slug": "ed-dept-releases-new-toolkit-to-engage-english-learners-families",
    "month": "2023-12",
@@ -6426,6 +10176,16 @@
    "matched": [
     "reading",
     "science of reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/ai-can-mimic-students-writing-styles-how-are-teachers-supposed-to-catch-cheaters-now/2023/12",
+   "slug": "ai-can-mimic-students-writing-styles-how-are-teachers-supposed-to-catch-cheaters-now",
+   "month": "2023-12",
+   "year": "2023",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -6582,6 +10342,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/3-new-studies-to-know-on-screening-students-for-dyslexia/2024/01",
+   "slug": "3-new-studies-to-know-on-screening-students-for-dyslexia",
+   "month": "2024-01",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "screening"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/wida-to-help-mainstream-teachers-work-with-english-learners/2024/01",
    "slug": "wida-to-help-mainstream-teachers-work-with-english-learners",
    "month": "2024-01",
@@ -6685,6 +10455,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-students-need-math-fact-fluency/2024/01",
+   "slug": "opinion-students-need-math-fact-fluency",
+   "month": "2024-01",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "fluency"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/nuanced-accountability-would-help-english-learners-new-research-shows-how/2024/02",
    "slug": "nuanced-accountability-would-help-english-learners-new-research-shows-how",
    "month": "2024-02",
@@ -6737,6 +10517,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/a-mental-health-screening-saved-students-lives-in-this-district/2024/02",
+   "slug": "a-mental-health-screening-saved-students-lives-in-this-district",
+   "month": "2024-02",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "screening"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/bilingual-teachers-are-in-short-supply-how-3-districts-solved-that-problem/2024/02",
    "slug": "bilingual-teachers-are-in-short-supply-how-3-districts-solved-that-problem",
    "month": "2024-02",
@@ -6744,6 +10534,46 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-how-to-expand-teens-vocabulary/2024/02",
+   "slug": "opinion-how-to-expand-teens-vocabulary",
+   "month": "2024-02",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "vocabulary"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-how-to-help-students-with-their-writing-4-educators-share-their-secrets/2024/02",
+   "slug": "opinion-how-to-help-students-with-their-writing-4-educators-share-their-secrets",
+   "month": "2024-02",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/policy-politics/opinion-scholars-writing-is-often-unclear-why-that-matters-for-the-k-12-field/2024/02",
+   "slug": "opinion-scholars-writing-is-often-unclear-why-that-matters-for-the-k-12-field",
+   "month": "2024-02",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/video-teachers-try-this-a-pen-pal-exchange-to-improve-student-writing-and-build-empathy/2024/03",
+   "slug": "video-teachers-try-this-a-pen-pal-exchange-to-improve-student-writing-and-build-empathy",
+   "month": "2024-03",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -6775,6 +10605,16 @@
    "tier": "subjects",
    "matched": [
     "english language learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-4-effective-instructional-strategies-that-work-for-math-writing-and-more/2024/03",
+   "slug": "opinion-4-effective-instructional-strategies-that-work-for-math-writing-and-more",
+   "month": "2024-03",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -6859,6 +10699,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/a-welcoming-place-family-engagement-strategies-for-schools-video/2024/05",
+   "slug": "a-welcoming-place-family-engagement-strategies-for-schools-video",
+   "month": "2024-05",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/a-unique-challenge-what-english-learners-with-disabilities-need/2024/05",
    "slug": "a-unique-challenge-what-english-learners-with-disabilities-need",
    "month": "2024-05",
@@ -6877,6 +10727,26 @@
    "matched": [
     "reading",
     "science of reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/outdoor-learning-the-ultimate-student-engagement-hack/2024/05",
+   "slug": "outdoor-learning-the-ultimate-student-engagement-hack",
+   "month": "2024-05",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/how-these-district-leaders-turned-family-engagement-on-its-head/2024/05",
+   "slug": "how-these-district-leaders-turned-family-engagement-on-its-head",
+   "month": "2024-05",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -7015,6 +10885,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/policy-politics/what-schools-can-learn-from-a-global-assessment-on-creative-thinking/2024/06",
+   "slug": "what-schools-can-learn-from-a-global-assessment-on-creative-thinking",
+   "month": "2024-06",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/how-parents-feel-about-bilingual-schools-and-english-only-programs/2024/06",
    "slug": "how-parents-feel-about-bilingual-schools-and-english-only-programs",
    "month": "2024-06",
@@ -7022,6 +10902,16 @@
    "tier": "subjects",
    "matched": [
     "bilingual"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/what-drones-are-doing-to-deliver-better-student-engagement/2024/06",
+   "slug": "what-drones-are-doing-to-deliver-better-student-engagement",
+   "month": "2024-06",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -7122,6 +11012,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/math-fluency-is-all-about-problem-solving-do-we-teach-it-that-way/2024/09",
+   "slug": "math-fluency-is-all-about-problem-solving-do-we-teach-it-that-way",
+   "month": "2024-09",
+   "year": "2024",
+   "tier": "subjects",
+   "matched": [
+    "fluency"
    ]
   },
   {
@@ -7439,6 +11339,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-student-motivation-is-a-perennial-concern-what-are-we-missing/2025/01",
+   "slug": "opinion-student-motivation-is-a-perennial-concern-what-are-we-missing",
+   "month": "2025-01",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/video-teachers-try-this-use-dance-to-boost-engagement-and-learning/2025/02",
+   "slug": "video-teachers-try-this-use-dance-to-boost-engagement-and-learning",
+   "month": "2025-02",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/education/news-quiz-feb-6-2025-reading-scores-curriculum-trump-indoctrination-order-and-more/2025/02",
    "slug": "news-quiz-feb-6-2025-reading-scores-curriculum-trump-indoctrination-order-and-more",
    "month": "2025-02",
@@ -7683,6 +11603,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/education/what-is-the-1-factor-boosting-students-stem-motivation-take-this-weekly-quiz/2025/06",
+   "slug": "what-is-the-1-factor-boosting-students-stem-motivation-take-this-weekly-quiz",
+   "month": "2025-06",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/encouraging-mental-flexibility-can-help-boost-english-learners-math-skills/2025/06",
    "slug": "encouraging-mental-flexibility-can-help-boost-english-learners-math-skills",
    "month": "2025-06",
@@ -7711,6 +11641,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/how-to-go-deeper-on-family-engagement/2025/06",
+   "slug": "how-to-go-deeper-on-family-engagement",
+   "month": "2025-06",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -7755,6 +11695,26 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/technology/how-digital-tools-can-spark-writing-growth-in-young-students/2025/06",
+   "slug": "how-digital-tools-can-spark-writing-growth-in-young-students",
+   "month": "2025-06",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "writing"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/esl-teachers-want-more-pd-on-curriculum-and-family-engagement/2025/06",
+   "slug": "esl-teachers-want-more-pd-on-curriculum-and-family-engagement",
+   "month": "2025-06",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/opinion-6-active-reading-strategies-to-engage-students-downloadable/2025/06",
    "slug": "opinion-6-active-reading-strategies-to-engage-students-downloadable",
    "month": "2025-06",
@@ -7762,6 +11722,16 @@
    "tier": "reading",
    "matched": [
     "reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/technology/opinion-how-ai-helps-our-students-deepen-their-writing-yes-really/2025/06",
+   "slug": "opinion-how-ai-helps-our-students-deepen-their-writing-yes-really",
+   "month": "2025-06",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -7847,6 +11817,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/trauma-or-motivation-educators-reflect-on-the-presidential-fitness-tests-return/2025/08",
+   "slug": "trauma-or-motivation-educators-reflect-on-the-presidential-fitness-tests-return",
+   "month": "2025-08",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "motivation"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/trump-admin-quietly-rescinds-guidance-on-english-learners-rights/2025/08",
    "slug": "trump-admin-quietly-rescinds-guidance-on-english-learners-rights",
    "month": "2025-08",
@@ -7854,6 +11834,16 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/a-3-minute-moment-of-joy-how-taylor-swifts-engagement-brought-class-to-a-halt/2025/08",
+   "slug": "a-3-minute-moment-of-joy-how-taylor-swifts-engagement-brought-class-to-a-halt",
+   "month": "2025-08",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {
@@ -7875,6 +11865,16 @@
    "matched": [
     "reading",
     "science of reading"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/a-superintendent-and-a-childrens-book-sparked-a-global-writing-exchange/2025/09",
+   "slug": "a-superintendent-and-a-childrens-book-sparked-a-global-writing-exchange",
+   "month": "2025-09",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "writing"
    ]
   },
   {
@@ -8040,6 +12040,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/technology/opinion-do-cellphone-bans-really-fix-student-engagement/2025/10",
+   "slug": "opinion-do-cellphone-bans-really-fix-student-engagement",
+   "month": "2025-10",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/technology/video-these-students-are-using-ai-to-visualize-their-reading-comprehension/2025/11",
    "slug": "video-these-students-are-using-ai-to-visualize-their-reading-comprehension",
    "month": "2025-11",
@@ -8130,6 +12140,16 @@
    ]
   },
   {
+   "source_url": "https://www.edweek.org/leadership/opinion-behavioral-threat-assessment-a-guide-for-educators-and-leaders-downloadable/2025/11",
+   "slug": "opinion-behavioral-threat-assessment-a-guide-for-educators-and-leaders-downloadable",
+   "month": "2025-11",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "assessment"
+   ]
+  },
+  {
    "source_url": "https://www.edweek.org/teaching-learning/video-how-this-district-teaches-bilingual-students-with-dyslexia/2025/12",
    "slug": "video-how-this-district-teaches-bilingual-students-with-dyslexia",
    "month": "2025-12",
@@ -8187,6 +12207,26 @@
    "tier": "subjects",
    "matched": [
     "english learners"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/leadership/opinion-parent-engagement-is-about-more-than-who-shows-up-to-family-night/2025/12",
+   "slug": "opinion-parent-engagement-is-about-more-than-who-shows-up-to-family-night",
+   "month": "2025-12",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
+   ]
+  },
+  {
+   "source_url": "https://www.edweek.org/teaching-learning/opinion-the-three-big-misconceptions-about-student-engagement/2025/12",
+   "slug": "opinion-the-three-big-misconceptions-about-student-engagement",
+   "month": "2025-12",
+   "year": "2025",
+   "tier": "subjects",
+   "matched": [
+    "engagement"
    ]
   },
   {

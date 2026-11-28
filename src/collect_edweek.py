@@ -39,14 +39,15 @@ SITEMAP_INDEX = "https://www.edweek.org/sitemap.xml"
 NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 TIERS = [
     ("reading", ["reading", "science of reading"]),
-    # The ten subject areas, using exactly the scholarly search phrases (collect_openalex.py).
+    # The ten subject areas: the scholarly search phrases plus single-word forms.
     # Phrases that contain "reading" also match the first tier, which takes precedence.
-    ("subjects", ["phonemic awareness", "phonics", "reading fluency", "vocabulary instruction",
-                  "reading comprehension", "oral language", "reading motivation",
+    ("subjects", ["phonemic awareness", "phonics", "fluency", "reading fluency", "vocabulary",
+                  "vocabulary instruction", "comprehension", "reading comprehension",
+                  "oral language", "motivation", "reading motivation", "engagement",
                   "reading engagement", "english learners", "english language learners",
-                  "dual language learners", "bilingual", "reading assessment",
-                  "reading screening", "progress monitoring", "writing instruction",
-                  "spelling instruction", "spelling"]),
+                  "dual language learners", "bilingual", "assessment", "reading assessment",
+                  "screening", "reading screening", "progress monitoring", "writing",
+                  "writing instruction", "spelling instruction", "spelling"]),
 ]
 INVENTORY = INVENTORY_DIR / CORPUS / "edweek.json"
 
