@@ -104,82 +104,59 @@ All searches are run once, and the search date is recorded.
 
 ### 2.5 Document Selection
 
-States are not randomly selected. Randomization applies to document order within the scholarly, popular press, and state educational agency corpora.
+Source URLs are normalized before sorting: scholarly articles use their DOI URL (`https://doi.org/...`); all other URLs use `https`, a lowercase host, no trailing slash, no fragment, and no tracking parameters. Duplicate URLs are removed. Where a corpus uses seeded order, candidates are sorted by normalized source URL, shuffled with their own `random.Random(42)` generator in Python, and screened against the inclusion criteria in that order, without replacement, until the quota is filled.
 
-Before sorting, source URLs are normalized: scholarly articles use their DOI URL (`https://doi.org/...`); all other URLs use `https`, a lowercase host, no trailing slash, no fragment, and no tracking parameters. Duplicate URLs are removed.
+#### Scholarly Research and Trade Press
 
-Each year and tier (scholarly research and trade press), each tier (nonprofit newsrooms), and the full candidate list (scholarly commentary) is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator in Python. Each state's legislation inventory is sorted from most recent to oldest by enactment date; laws enacted in the same year are ordered by sorting on normalized source URL and shuffling with `random.Random(42)`. Each state's educational agency inventory is sorted by normalized source URL and shuffled with its own `random.Random(42)` generator, because many agency documents and web pages carry no publication date. Candidates are screened against the inclusion criteria in that order, without replacement, until the quota is filled:
+**Scholarly research (`SCH`).** 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates. Three articles (`SCH-048` to `SCH-050`) were added by the researchers.
 
-- Scholarly research: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates.
-- Scholarly commentary: 50 eligible articles from 2016 through 2025, with no per-year quota (the phrase "science of reading" is rare in journals before 2020). Seven articles were selected by the researchers before seeded selection (`SCC-001` to `SCC-007`): five from the *Reading Research Quarterly* science of reading special issue (2020–2021), Reinking et al. (2023), and Castles, Rastle, and Nation (2018); the last does not match the search phrase. The remaining 43 are screened in seeded order. One retrieved article under the 8-page minimum (Big Waves on the Rocky Shore, 7 pages) was kept by the researchers as an exception; Wyse et al. (2023), not on the seeded list, was also added by the researchers. Open-access articles are screened on full text. Paywalled articles are screened on their abstract; those that pass are retrieved manually by the researchers (`data/manual_retrieval_conceptual.csv`) and screened again on full text.
-- Trade press: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates.
-- Nonprofit newsrooms: 50 eligible articles from 2016 through 2025, pooled across the three outlets, with no per-year or per-outlet quota. Candidates are screened in seeded order tier by tier across all years: all science of reading candidates, then all reading candidates; subject-area candidates are used only with the researchers' approval. Because coverage grew after 2020, this corpus leans toward recent years, and comparisons with trade press account for publication year. Stories that an outlet republished from another nonprofit newsroom under a Creative Commons license (for example, The 74 republishing CalMatters or Chalkbeat) are kept and attributed to the outlet that published them on its site.
-- State legislation: the most recent eligible enacted legislative document per state.
-- State literacy: one state department of education literacy plan or guidance document per state, chosen by hand (not screened).
+**Trade press (`PRS`).** 5 eligible Education Week articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates. Three articles (`PRS-048` to `PRS-050`) were added by the researchers.
 
-Scholarly research candidates per year and tier:
+Candidates per year and tier (S = science of reading, R = reading, A = subject areas) and selected articles:
 
-| Year | Science of reading | Reading | Subject areas | Articles |
-|---|---|---|---|---|
-| 2016 | 1 | 122 | 175 | 5 |
-| 2017 | 1 | 109 | 196 | 5 |
-| 2018 | 1 | 127 | 194 | 5 |
-| 2019 | 0 | 123 | 239 | 5 |
-| 2020 | 4 | 107 | 221 | 5 |
-| 2021 | 8 | 137 | 280 | 5 |
-| 2022 | 4 | 128 | 307 | 5 |
-| 2023 | 7 | 138 | 314 | 5 |
-| 2024 | 12 | 142 | 281 | 5 |
-| 2025 | 29 | 158 | 298 | 5 |
+| Year | Scholarly S | Scholarly R | Scholarly A | Scholarly articles | Trade press S | Trade press R | Trade press A | Trade press articles |
+|---|---|---|---|---|---|---|---|---|
+| 2016 | 1 | 122 | 175 | 5 | 0 | 72 | 68 | 5 |
+| 2017 | 1 | 109 | 196 | 5 | 0 | 73 | 49 | 5 |
+| 2018 | 1 | 127 | 194 | 5 | 0 | 28 | 47 | 5 |
+| 2019 | 0 | 123 | 239 | 5 | 3 | 32 | 40 | 5 |
+| 2020 | 4 | 107 | 221 | 5 | 6 | 25 | 26 | 5 |
+| 2021 | 8 | 137 | 280 | 5 | 3 | 14 | 5 | 5 |
+| 2022 | 4 | 128 | 307 | 5 | 8 | 25 | 14 | 5 |
+| 2023 | 7 | 138 | 314 | 5 | 14 | 46 | 52 | 5 |
+| 2024 | 12 | 142 | 281 | 5 | 16 | 33 | 36 | 5 |
+| 2025 | 29 | 158 | 298 | 5 | 8 | 44 | 28 | 5 |
+| Total | | | | 50 | | | | 50 |
 
-Trade press candidates per year and tier (opinion pieces, videos, and sponsored content removed):
+#### Scholarly Commentary and Nonprofit Newsrooms
 
-| Year | Science of reading | Reading | Subject areas | Articles |
-|---|---|---|---|---|
-| 2016 | 0 | 72 | 68 | 5 |
-| 2017 | 0 | 73 | 49 | 5 |
-| 2018 | 0 | 28 | 47 | 5 |
-| 2019 | 3 | 32 | 40 | 5 |
-| 2020 | 6 | 25 | 26 | 5 |
-| 2021 | 3 | 14 | 5 | 5 |
-| 2022 | 8 | 25 | 14 | 5 |
-| 2023 | 14 | 46 | 52 | 5 |
-| 2024 | 16 | 33 | 36 | 5 |
-| 2025 | 8 | 44 | 28 | 5 |
+**Scholarly commentary (`SCC`).** 50 eligible articles from 2016 through 2025, with no per-year quota (the phrase "science of reading" is rare in journals before 2020). Seven articles were selected by the researchers before seeded selection (`SCC-001` to `SCC-007`): five from the *Reading Research Quarterly* science of reading special issue (2020–2021), Reinking et al. (2023), and Castles, Rastle, and Nation (2018). The rest were screened in seeded order. Open-access articles are screened on full text; paywalled articles are screened on their abstract, and those that pass are retrieved manually by the researchers (`data/manual_retrieval_conceptual.csv`) and screened again on full text. One article under the 8-page minimum (Big Waves on the Rocky Shore, 7 pages) was kept as an exception. Wyse et al. (2023) and four further articles (`SCC-047` to `SCC-050`) were added by the researchers.
 
-Scholarly commentary articles per year:
+**Nonprofit newsrooms (`PNP`).** 50 eligible articles from 2016 through 2025, pooled across Chalkbeat, The Hechinger Report, and The 74, with no per-year or per-outlet quota. Candidates are screened in seeded order tier by tier across all years: all science of reading candidates, then all reading candidates. Because coverage grew after 2020, this corpus leans toward recent years. Stories that an outlet republished from another nonprofit newsroom under a Creative Commons license are kept and attributed to the outlet that published them on its site.
 
-| Year | Articles |
-|---|---|
-| 2016 | 1 |
-| 2017 | 0 |
-| 2018 | 1 |
-| 2019 | 0 |
-| 2020 | 12 |
-| 2021 | 15 |
-| 2022 | 2 |
-| 2023 | 7 |
-| 2024 | 3 |
-| 2025 | 9 |
-| Total | 50 |
+Selected articles per year:
 
-Nonprofit newsroom articles per year and outlet:
+| Year | Scholarly commentary | Chalkbeat | The Hechinger Report | The 74 | Nonprofit newsrooms |
+|---|---|---|---|---|---|
+| 2016 | 1 | 0 | 0 | 0 | 0 |
+| 2017 | 0 | 0 | 0 | 0 | 0 |
+| 2018 | 1 | 0 | 0 | 0 | 0 |
+| 2019 | 0 | 0 | 0 | 0 | 0 |
+| 2020 | 12 | 0 | 0 | 1 | 1 |
+| 2021 | 15 | 0 | 1 | 3 | 4 |
+| 2022 | 2 | 0 | 0 | 1 | 1 |
+| 2023 | 7 | 0 | 0 | 14 | 14 |
+| 2024 | 3 | 11 | 1 | 8 | 20 |
+| 2025 | 9 | 4 | 0 | 6 | 10 |
+| Total | 50 | 15 | 2 | 33 | 50 |
 
-| Year | Chalkbeat | The Hechinger Report | The 74 | Articles |
-|---|---|---|---|---|
-| 2016 | 0 | 0 | 0 | 0 |
-| 2017 | 0 | 0 | 0 | 0 |
-| 2018 | 0 | 0 | 0 | 0 |
-| 2019 | 0 | 0 | 0 | 0 |
-| 2020 | 0 | 0 | 1 | 1 |
-| 2021 | 0 | 1 | 3 | 4 |
-| 2022 | 0 | 0 | 1 | 1 |
-| 2023 | 0 | 0 | 14 | 14 |
-| 2024 | 11 | 1 | 8 | 20 |
-| 2025 | 4 | 0 | 6 | 10 |
-| Total | 15 | 2 | 33 | 50 |
+#### State Legislation and State Literacy
 
-State legislation and state literacy documents selected for each state (50 of 50 states):
+**State legislation (`LEG`).** One document per state: the most recent eligible enacted legislative document. Each state's inventory is sorted from most recent to oldest by enactment date; laws enacted in the same year are put in seeded order. Hawaii, Massachusetts, and Washington (`LEG-048` to `LEG-050`) were added by the researchers.
+
+**State literacy (`LIT`).** One document per state: the state department of education's literacy plan, or its closest statewide literacy guidance document, chosen by hand (not screened). Indiana, Minnesota, and North Carolina were saved by the researchers because their sites block automated downloads.
+
+Documents per state (50 of 50 states):
 
 | State | Laws in inventory | Selected law | Enacted | Document | State literacy document | Document |
 |---|---|---|---|---|---|---|
@@ -233,8 +210,6 @@ State legislation and state literacy documents selected for each state (50 of 50
 | West Virginia | 3 | HB 5158 | 2024 | LEG-045 | West Virginia Policy Brief: Science of Reading | LIT-048 |
 | Wisconsin | 5 | SB 45 | 2025 | LEG-046 | Wisconsin Act 20 Early Literacy Remediation Plan Toolkit | LIT-049 |
 | Wyoming | 3 | SF 0013 | 2025 | LEG-047 | Wyoming K-3 Literacy Guidance Framework (2024) | LIT-050 |
-
-Any state for which an eligible document cannot be obtained will be recorded. Documents from another state will not be substituted.
 
 ### 2.6 Screening
 
