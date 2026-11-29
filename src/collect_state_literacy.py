@@ -16,8 +16,12 @@ from collect_agencies import _fetch
 CORPUS = "state_literacy"
 PREFIX = "LIT"
 FOLDER = RAW_DIR / "state_literacy"
-# Minnesota's site blocks automated access (robots.txt); its PDF was saved by hand.
-MANUAL = {"minnesota": ROOT / "data" / "manual" / "agencies" / "idcplg.pdf"}
+# Sites that block automated access (robots.txt); these PDFs were saved by hand.
+MANUAL = {
+    "minnesota": ROOT / "data" / "manual" / "agencies" / "idcplg.pdf",
+    "indiana": ROOT / "data" / "manual" / "77240.pdf",
+    "north-carolina": ROOT / "data" / "manual" / "FINAL_ 2026-2027 CPRA.pdf",
+}
 
 # slug -> (url, read from the Internet Archive copy, title)
 DOCUMENTS = {
@@ -34,7 +38,7 @@ DOCUMENTS = {
     "hawaii": ("https://www.hawaiipublicschools.org/DOE%20Forms/OCID-CLSD-FINAL.pdf", False, "Hawaii Comprehensive Literacy State Development Plan"),
     "idaho": ("https://www.sde.idaho.gov/wp-content/uploads/2026/09/2026-Idaho-Comprehensive-Literacy-Plan.pdf", False, "2026 Idaho Comprehensive Literacy Plan"),
     "illinois": ("https://www.isbe.net/Documents/IL-Comp-Literacy-Plan-2024.pdf", False, "Illinois Comprehensive Literacy Plan (2024)"),
-    "indiana": ("https://www.in.gov/doe/students/indiana-academic-standards/literacy-development", False, "Indiana Literacy Development"),
+    "indiana": ("https://www.applitrack.com/elkhartin/onlineapp/1BrowseFile.aspx?id=50116", False, "Indiana's Priorities for Early Literacy"),
     "iowa": ("https://educate.iowa.gov/media/11389/download?inline=", False, "Iowa Comprehensive State Literacy Plan Brief 2024-2032"),
     "kansas": ("https://www.ksde.gov/docs/default-source/csas/kansas-education-framework-for-literacy.pdf?Status=Master&sfvrsn=9f6fbbd8_4", False, "Kansas Education Framework for Literacy"),
     "kentucky": ("https://www.education.ky.gov/curriculum/EarlyLiteracy/Documents/Fulfilling_KyMTSS_Vision_of_Equitable_Literacy_Access.pdf", False, "Fulfilling the KyMTSS Vision of Equitable Literacy Access"),
@@ -53,7 +57,7 @@ DOCUMENTS = {
     "new-jersey": ("https://www.nj.gov/education/lear/documents/NJ_Literacy_Framework.pdf", False, "New Jersey Literacy Framework"),
     "new-mexico": ("https://web.ped.nm.gov/wp-content/uploads/2026/02/New-Mexico-Statewide-Literacy-Framework-2026.pdf", True, "New Mexico Statewide Literacy Framework (2026)"),
     "new-york": ("https://www.nysed.gov/sites/default/files/programs/standards-instruction/literacy-brief-1.pdf", True, "New York State Literacy Initiative: Science of Reading: What Is It? (Brief 1 of 7)"),
-    "north-carolina": ("https://www.dpi.nc.gov/documents/publications/catalog/literacy-instruction-standards-grades-k-2/open", False, "North Carolina Literacy Instruction Standards Grades K-2"),
+    "north-carolina": ("https://drive.google.com/file/d/15oxtqPDxURyCjfUMy9NVoBH3oSrfFd3c/view", False, "North Carolina 2026-27 Comprehensive Plan for Reading Achievement"),
     "north-dakota": ("https://www.nd.gov/dpi/sites/www/files/documents/Academic%20Support/ND%20Narrative%20Final_6.20.2024.pdf", False, "North Dakota Comprehensive Literacy State Development Application Narrative"),
     "ohio": ("https://education.ohio.gov/getattachment/Topics/Learning-in-Ohio/Literacy/Ohios-Plan-to-Raise-Literacy-Achievement.pdf", False, "Ohio's Plan to Raise Literacy Achievement"),
     "oklahoma": ("https://oklahoma.gov/content/dam/ok/en/osde/documents/services/literacy-policy-and-programs/2024%20Literacy%20for%20All%20Comprehensive%20Literacy%20Plan%20FINAL.pdf", False, "Oklahoma Literacy for All Comprehensive Literacy Plan (2024)"),
