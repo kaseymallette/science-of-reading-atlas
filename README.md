@@ -52,7 +52,7 @@ The study consists of six document corpora in three domains, with 50 documents p
 | Scholarly | Scholarly research | `SCH` | OpenAlex | 50 |
 | Scholarly | Scholarly commentary | `SCC` | OpenAlex, plus researcher-selected articles | 50 |
 | Policy | State legislation | `LEG` | Shanker Institute | 50 |
-| Policy | State teacher certification | `CRT` | State teacher reading certification documents | 50 |
+| Policy | State literacy | `LIT` | State department of education literacy plans and guidance | 50 |
 | Popular press | Trade press | `PRS` | Education Week | 50 |
 | Popular press | Nonprofit education newsrooms | `PNP` | Chalkbeat, The Hechinger Report, The 74 | 50 |
 | **Total** | | | | **300** |
@@ -81,7 +81,7 @@ Corpus-specific inclusion and exclusion criteria:
 | Scholarly research | Peer-reviewed journal articles, either empirical studies or practitioner articles that describe specific reading instruction methods and cite the research evidence for them, mainly about reading instruction or reading development (including the component skills in the subject areas of Section 1.2, and the reading development of bilingual and English language learners) in school or classroom settings, including studies of teacher preparation, knowledge, or professional development for teaching K–3 reading | Editorials, opinion pieces, personal or reflective classroom accounts, tip lists and quick-ideas pieces, brief reports under 8 pages, studies mainly evaluating an app, software, game, or commercial product, dissertations, literature reviews, meta-analyses; conceptual papers that do not describe instructional approaches; neuroscience, brain-imaging, and genetics studies; studies mainly about developmental psychology, cognition, or general child development in which reading is one outcome among others |
 | Scholarly commentary | Conceptual, theoretical, review, or commentary articles (including narrative research reviews, position papers, and critiques) whose main subject is the science of reading: its research base, its definition, the debates about it, or its implications for teaching beginning readers (prekindergarten through grade 3), including reading policy and teacher preparation. Authors may be from any country, because commentary is written from the author's own perspective | Empirical studies (these belong to scholarly research), statistical meta-analyses, short editorials, issue introductions, columns, interviews, book reviews, conference abstracts, corrections, dissertations, articles mainly about adolescent or adult reading, articles under 8 pages |
 | State legislation | Enacted bills whose primary purpose is reading or literacy (including dyslexia bills), or that contain a named or substantive reading act or part (such as a "Reads Act"), even within a larger bill; reading provisions must apply to K–3 | Failed or pending bills; budget and appropriations bills that only fund programs; bills whose reading provisions are incidental |
-| State teacher certification | One teacher reading certification document per state, chosen by hand | Not screened |
+| State literacy | One literacy plan or literacy guidance document per state department of education, chosen by hand | Not screened |
 | Trade press and nonprofit newsrooms | Reported articles mainly about reading development or instruction in the early or elementary grades, including the preparation or professional development of the teachers who teach them (specific grades need not be named) | Opinion and first-person pieces, advertisements; articles mainly about middle or high school, adult literacy, or education politics; articles mainly about a product, app, media program, company, or fundraising campaign; reposts and roundup briefs of stories already selected |
 
 ### 2.4 Search Strategy
@@ -100,7 +100,7 @@ All searches are run once, and the search date is recorded.
 
 **State legislation (Shanker Institute).** Each state's inventory consists of the enacted laws listed for that state in the Albert Shanker Institute's Survey of State Reading Legislation, retrieved from its "State View" sheet on Tableau Public with requests spaced 10 seconds apart per Tableau Public's crawl delay. The bill text used is the PDF linked for each law in the Shanker database.
 
-**State teacher certification.** One document per state: the most recent official guidance found on reading/literacy certification, licensure, or preparation requirements for teachers of grades K–3, issued by the state education department or the state's teacher licensing board (listed in `src/collect_certification.py`). Documents were found by web search and chosen by hand on 2026-11-29; where a state publishes no such document, its web page is used. Documents were not screened, and their relevance varies: in some states the only available document is a list of required licensure tests. Sites that refused automated requests are read from their Internet Archive snapshots, and every request checks the site's robots.txt. Earlier inventories built from The Reading League Compass and from state literacy pages were dropped; the Compass inventory and its screening decisions are kept in `data/archive/`.
+**State literacy.** One document per state: the state department of education's literacy plan, or where it has none, its closest statewide literacy guidance document (listed in `src/collect_state_literacy.py`). Documents were found by web search and chosen by hand on 2026-11-29; where a state publishes no such document, its web page is used. Documents were not screened. Sites that refused automated requests are read from their Internet Archive snapshots, and every request checks the site's robots.txt. An earlier version of this corpus used each state's teacher reading certification document (still listed in `src/collect_certification.py`). Earlier inventories built from The Reading League Compass and from state literacy pages were dropped; the Compass inventory and its screening decisions are kept in `data/archive/`.
 
 ### 2.5 Document Selection
 
@@ -115,7 +115,7 @@ Each year and tier (scholarly research and trade press), each tier (nonprofit ne
 - Trade press: 5 eligible articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates.
 - Nonprofit newsrooms: 50 eligible articles from 2016 through 2025, pooled across the three outlets, with no per-year or per-outlet quota. Candidates are screened in seeded order tier by tier across all years: all science of reading candidates, then all reading candidates; subject-area candidates are used only with the researchers' approval. Because coverage grew after 2020, this corpus leans toward recent years, and comparisons with trade press account for publication year. Stories that an outlet republished from another nonprofit newsroom under a Creative Commons license (for example, The 74 republishing CalMatters or Chalkbeat) are kept and attributed to the outlet that published them on its site.
 - State legislation: the most recent eligible enacted legislative document per state.
-- State teacher certification: one teacher reading certification document per state, chosen by hand (not screened).
+- State literacy: one state department of education literacy plan or guidance document per state, chosen by hand (not screened).
 
 Scholarly research candidates per year and tier:
 
@@ -420,10 +420,10 @@ uv run src/collect_newsrooms.py select
 
 `urls` lists every 2016–2025 article from one outlet (resumable; the three can run at the same time) and saves `data/inventory/press_nonprofit/urls_<outlet>.json`. `inventory` filters those by headline tier and saves `data/inventory/press_nonprofit/inventory.json`. `select` screens 50 articles across all years, tier by tier in seed-42 order, and saves the original HTML to `data/raw/press_nonprofit/`.
 
-State teacher certification corpus:
+State literacy corpus:
 
 ```bash
-uv run src/collect_certification.py
+uv run src/collect_state_literacy.py
 ```
 
-Downloads each state's certification document to `data/raw/certification/` (if not already there) and adds it to the manifest as CRT-001 to CRT-050.
+Downloads each state's literacy document to `data/raw/state_literacy/` (if not already there) and adds it to the manifest as LIT-001 to LIT-050.
