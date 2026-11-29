@@ -3708,7 +3708,158 @@
    "page": "https://compass.thereadingleague.org/paths/policymakers-and-state-education-agencies/pennsylvania/",
    "status": 200,
    "updated": "",
-   "links": []
+   "links": [
+    {
+     "source_url": "https://www.pa.gov/agencies/education/programs-and-services/instruction/elementary-and-secondary-education/curriculum/english-language-arts/act-135/reading-leadership-council",
+     "anchor": "Reading Leadership Council",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://www.pa.gov/agencies/education/programs-and-services/schools/school-services/act-47-structured-literacy-faqs",
+     "anchor": "Act 47 of 2025 Structured Literacy FAQs",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/pde%20annual%20review%20cycle%20schedule%20sl.pdf",
+     "anchor": "Annual Review Cycle Schedule for Structured Literacy Lists",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/stateboard/documents/structured%20literacy%20competencies%20program%20framework%20guidelines.pdf",
+     "anchor": "Structured Literacy Program Framework Guidelines",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.evidenceforpa.org",
+     "anchor": "PDE Evidence Resource Center",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.evidenceforpa.org",
+     "pdf": false
+    },
+    {
+     "source_url": "https://www.pa.gov/agencies/education/programs-and-services/instruction/elementary-and-secondary-education/assessment-and-accountability/pvaas",
+     "anchor": "PVAAS",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://www.kei-pa.org",
+     "anchor": "Kindergarten Entrance Inventory",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.kei-pa.org",
+     "pdf": false
+    },
+    {
+     "source_url": "https://www.pdesas.org",
+     "anchor": "Standards Aligned System Website",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pdesas.org",
+     "pdf": false
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/educators/certification-preparation-programs/specific-program-guidelines/reading%20specialist%20guidelines.pdf",
+     "anchor": "Reading Specialist Guidelines",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/curriculum%20rubric.pdf",
+     "anchor": "Curriculum Materials for Evidence-Based Reading Instruction Rubric",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/structured%20literacy%20update%20january%202026.pdf",
+     "anchor": "Structured Literacy Update January 2026",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/agencies/education/programs-and-services/instruction/elementary-and-secondary-education/act-55-summary",
+     "anchor": "Act 55 of 2022",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/professional%20development%20guidance.pdf",
+     "anchor": "Professional Development Training Programs for Evidence-Based Reading Instruction Guidance",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/professional%20development%20list.pdf",
+     "anchor": "Professional Development Training Programs for Evidence-Based Reading Instruction List",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/curriculum%20guidance.pdf",
+     "anchor": "Curriculum Materials for Evidence-Based Reading Instruction Guidance",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/curriculum%20list.pdf",
+     "anchor": "Curriculum Materials for Evidence-Based Reading Instruction List",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/intervention%20guidance.pdf",
+     "anchor": "Intervention and Supplementary Curriculum Materials for Evidence-Based Reading Instruction Guidance",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/intervention%20list.pdf",
+     "anchor": "Intervention and Supplementary Curriculum Materials for Evidence-Based Reading Instruction List",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/universal%20screeners%20list.pdf",
+     "anchor": "Reading Universal Screener List",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/universal%20screener%20guidance%20document.pdf",
+     "anchor": "Reading Universal Screener Guidance",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/curriculum/ela/act-135-resources/universal%20screeners%20rubric.pdf",
+     "anchor": "Reading Universal Screener Rubric",
+     "question": "Linked from the Pennsylvania Department of Education Structured Literacy (Act 135) page",
+     "host": "www.pa.gov",
+     "pdf": true
+    }
+   ],
+   "fallback_page": "https://www.pa.gov/agencies/education/programs-and-services/instruction/elementary-and-secondary-education/curriculum/english-language-arts/act-135",
+   "fallback_retrieved": "2026-11-29T20:23:12+00:00",
+   "source": "agency literacy page (no Compass links)"
   },
   "rhode-island": {
    "page": "https://compass.thereadingleague.org/paths/policymakers-and-state-education-agencies/rhode-island/",

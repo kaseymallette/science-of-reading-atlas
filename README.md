@@ -100,7 +100,7 @@ All searches are run once, and the search date is recorded.
 
 **State legislation (Shanker Institute).** Each state's inventory consists of the enacted laws listed for that state in the Albert Shanker Institute's Survey of State Reading Legislation, retrieved from its "State View" sheet on Tableau Public with requests spaced 10 seconds apart per Tableau Public's crawl delay. The bill text used is the PDF linked for each law in the Shanker database.
 
-**State educational agencies (The Reading League Compass).** Each state's inventory consists of all documents listed for that state in The Reading League Compass.
+**State educational agencies (The Reading League Compass).** Each state's inventory consists of all documents listed for that state in The Reading League Compass. For states whose Compass page lists no documents, the inventory is every document linked from the body of the state education department's official early literacy or reading page, excluding legislation text, forms, videos, and spreadsheets. Pennsylvania's inventory comes from the Pennsylvania Department of Education's Structured Literacy (Act 135) page (21 links, retrieved 2026-11-29).
 
 ### 2.5 Document Selection
 
