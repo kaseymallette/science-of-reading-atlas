@@ -112,21 +112,21 @@ Source URLs are normalized before sorting: scholarly articles use their DOI URL 
 
 **Trade press (`PRS`).** 5 eligible Education Week articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates. Three articles (`PRS-048` to `PRS-050`) were added by the researchers.
 
-Candidates per year and tier (S = science of reading, R = reading, A = subject areas) and selected articles:
+Candidates per year and tier (S = science of reading, R = reading) and selected articles:
 
-| Year | Scholarly S | Scholarly R | Scholarly A | Scholarly articles | Trade press S | Trade press R | Trade press A | Trade press articles |
-|---|---|---|---|---|---|---|---|---|
-| 2016 | 1 | 122 | 175 | 5 | 0 | 72 | 68 | 5 |
-| 2017 | 1 | 109 | 196 | 5 | 0 | 73 | 49 | 5 |
-| 2018 | 1 | 127 | 194 | 5 | 0 | 28 | 47 | 5 |
-| 2019 | 0 | 123 | 239 | 5 | 3 | 32 | 40 | 5 |
-| 2020 | 4 | 107 | 221 | 5 | 6 | 25 | 26 | 5 |
-| 2021 | 8 | 137 | 280 | 5 | 3 | 14 | 5 | 5 |
-| 2022 | 4 | 128 | 307 | 5 | 8 | 25 | 14 | 5 |
-| 2023 | 7 | 138 | 314 | 5 | 14 | 46 | 52 | 5 |
-| 2024 | 12 | 142 | 281 | 5 | 16 | 33 | 36 | 5 |
-| 2025 | 29 | 158 | 298 | 5 | 8 | 44 | 28 | 5 |
-| Total | | | | 50 | | | | 50 |
+| Year | Scholarly S | Scholarly R | Scholarly articles | Trade press S | Trade press R | Trade press articles |
+|---|---|---|---|---|---|---|
+| 2016 | 1 | 122 | 5 | 0 | 72 | 5 |
+| 2017 | 1 | 109 | 5 | 0 | 73 | 5 |
+| 2018 | 1 | 127 | 5 | 0 | 28 | 5 |
+| 2019 | 0 | 123 | 5 | 3 | 32 | 5 |
+| 2020 | 4 | 107 | 5 | 6 | 25 | 5 |
+| 2021 | 8 | 137 | 5 | 3 | 14 | 5 |
+| 2022 | 4 | 128 | 5 | 8 | 25 | 5 |
+| 2023 | 7 | 138 | 5 | 14 | 46 | 5 |
+| 2024 | 12 | 142 | 5 | 16 | 33 | 5 |
+| 2025 | 29 | 158 | 5 | 8 | 44 | 5 |
+| Total | | | 50 | | | 50 |
 
 #### Scholarly Commentary and Nonprofit Newsrooms
 
