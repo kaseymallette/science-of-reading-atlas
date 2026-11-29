@@ -119,12 +119,17 @@ FETCH_DELAY = 2  # state agency sites; spread across many hosts
 MIN_TEXT_CHARS = 1000
 
 
-def _fetch(url: str) -> tuple[str, bytes, str] | None:
-    """Return (text, original bytes, extension) for a PDF or HTML document, or None."""
+ARCHIVE = "https://web.archive.org/web/2026id_/"  # closest 2026 snapshot, original bytes
+
+
+def _fetch(url: str, archive: bool = False) -> tuple[str, bytes, str] | None:
+    """Return (text, original bytes, extension) for a PDF or HTML document, or None.
+    With archive=True the document is read from its Internet Archive snapshot (Texas:
+    tea.texas.gov refuses requests)."""
     import pymupdf
     time.sleep(FETCH_DELAY)
     try:
-        resp = http_get(url, timeout=(10, 60), retries=2)
+        resp = http_get(ARCHIVE + url if archive else url, timeout=(10, 60), retries=2)
     except Exception:
         return None
     if resp.status_code != 200 or not resp.content:
@@ -167,7 +172,7 @@ def select(only_state: str | None = None) -> None:
                 continue
             base = {"corpus": CORPUS, "stratum": name, "rank": rank, "source_url": url,
                     "title": link["anchor"]}
-            got = _fetch(url)
+            got = _fetch(url, archive=link.get("archive", False))
             if got is None:
                 log_decision({**base, "decision": "exclude", "criterion": "accessible full text",
                               "reason": "No retrievable PDF or HTML document with extractable text.",
@@ -175,8 +180,9 @@ def select(only_state: str | None = None) -> None:
                 print(f"   #{rank:<3d} no text   {url[:80]}", flush=True)
                 continue
             text, content, ext = got
-            header = (f"State: {name}\nSource host: {link['host']}\n"
-                      f"Linked from The Reading League Compass, answering: {link['question']}\n"
+            via = (link["question"] if not link["question"].endswith("?")
+                   else f"Linked from The Reading League Compass, answering: {link['question']}")
+            header = (f"State: {name}\nSource host: {link['host']}\n{via}\n"
                       f"Link text: {link['anchor']}\n\n")
             result = screen(CORPUS, link["anchor"] or url, header + text)
             log_decision({**base, "decision": "include" if result["eligible"] else "exclude",

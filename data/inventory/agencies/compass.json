@@ -4366,7 +4366,51 @@
    "page": "https://compass.thereadingleague.org/paths/policymakers-and-state-education-agencies/texas/",
    "status": 200,
    "updated": "",
-   "links": []
+   "links": [
+    {
+     "source_url": "https://tea.texas.gov/texas-educators/certification/educator-testing/texas-leas",
+     "anchor": "STR certification exam",
+     "question": "Linked from the Texas Education Agency Reading Practices page",
+     "host": "tea.texas.gov",
+     "pdf": false,
+     "archive": true
+    },
+    {
+     "source_url": "https://tea.texas.gov/academics/early-childhood-education/hb-3-reading-academies",
+     "anchor": "K-5 Reading Academies",
+     "question": "Linked from the Texas Education Agency Reading Practices page",
+     "host": "tea.texas.gov",
+     "pdf": false,
+     "archive": true
+    },
+    {
+     "source_url": "https://tea.texas.gov/academics/early-childhood-education/texas-reading-advisory-committee",
+     "anchor": "Reading Advisory Committee",
+     "question": "Linked from the Texas Education Agency Reading Practices page",
+     "host": "tea.texas.gov",
+     "pdf": false,
+     "archive": true
+    },
+    {
+     "source_url": "https://texasresourcereview.org/commissioners-list-recommended-phonics-programs",
+     "anchor": "Phonics Curriculum",
+     "question": "Linked from the Texas Education Agency Reading Practices page",
+     "host": "texasresourcereview.org",
+     "pdf": false
+    },
+    {
+     "source_url": "https://tea.texas.gov/sites/default/files/Reading%20Academies%20HB%203%20Videos%20Part%202.pdf",
+     "anchor": "Downloadable PDF of Presentation",
+     "question": "Linked from the Texas Education Agency Reading Practices page",
+     "host": "tea.texas.gov",
+     "pdf": true,
+     "archive": true
+    }
+   ],
+   "fallback_page": "https://tea.texas.gov/academics/early-childhood-education/reading",
+   "fallback_snapshot": "https://web.archive.org/web/20260215135254/https://tea.texas.gov/academics/early-childhood-education/reading",
+   "fallback_retrieved": "2026-11-29T20:31:11+00:00",
+   "source": "agency literacy page via Internet Archive (no Compass links; tea.texas.gov refuses requests)"
   },
   "utah": {
    "page": "https://compass.thereadingleague.org/paths/policymakers-and-state-education-agencies/utah/",
