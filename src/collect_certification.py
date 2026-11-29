@@ -14,8 +14,8 @@ from urllib.parse import urlparse
 from atlas.common import RAW_DIR, ROOT, add_to_manifest, read_manifest, sha256_bytes
 from collect_agencies import _fetch
 
-CORPUS = "agency"
-PREFIX = "AGY"
+CORPUS = "certification"
+PREFIX = "CRT"
 FOLDER = RAW_DIR / "certification"
 
 # state: (url, read from the Internet Archive, title)

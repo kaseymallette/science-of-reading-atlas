@@ -154,7 +154,7 @@ def write_manifest(rows: list[dict]) -> None:
         writer.writerows({k: r.get(k, "") for k in MANIFEST_FIELDS} for r in sorted(rows, key=manifest_key))
 
 
-CORPUS_ORDER = {"LEG": 0, "SCH": 1, "SCC": 2, "PRS": 3, "PNP": 4, "AGY": 5}
+CORPUS_ORDER = {"LEG": 0, "SCH": 1, "SCC": 2, "PRS": 3, "PNP": 4, "CRT": 5}
 
 
 def manifest_key(row: dict) -> tuple:
