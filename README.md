@@ -259,6 +259,17 @@ Retain substantive headings, body text, in-text citations, legislative definitio
 
 Do not perform stemming, stop-word removal, or paraphrasing.
 
+Non-content elements are identified as follows:
+
+- **Headers, footers, and watermarks (PDF):** text blocks under 400 characters that recur, ignoring digits, on at least 3 pages and 25% of a document's pages.
+- **Page and line numbers (PDF):** lines consisting only of a number or Roman numeral (optionally "Page n of m").
+- **Bibliographies (scholarly research and commentary):** the reference list, starting at the first References, Works Cited, Literature Cited, or Bibliography heading after the first 25% of the text (or, without a heading, at the final run of reference entries) and ending before an appendix or the next paragraph of prose; reference entries left at the end of the text by two-column page layouts are also removed. Appendices are kept.
+- **Web boilerplate (HTML):** Trafilatura removes navigation and advertisements; paragraphs that recur in 3 or more documents of the same corpus, and newsletter sign-up, "Related," and partner-network notices, are also removed.
+
+Text is normalized to Unicode NFKC, with soft hyphens and zero-width characters removed. PDF words hyphenated across lines are rejoined, and a text block that continues a sentence from the previous block is joined to it.
+
+Per-document extraction statistics are recorded in `data/text_extraction.csv`.
+
 ### 3.2 Passage Segmentation
 
 Divide each document into sequential, non-overlapping passages using sentence-aware token windows.
@@ -270,6 +281,20 @@ Divide each document into sequential, non-overlapping passages using sentence-aw
 - Split sentences exceeding the maximum token length.
 
 Each passage retains its document ID, passage ID, sequence number, source-text offsets, token count, and extracted text.
+
+Sentences are identified with pySBD within each paragraph, and passages are packed greedily with whole sentences. Token counts exclude the tokenizer's special tokens (`[CLS]`, `[SEP]`). The 300 documents yield 20,045 passages:
+
+| Corpus | Passages |
+|---|---:|
+| Scholarly research (`SCH`) | 2,394 |
+| Scholarly commentary (`SCC`) | 2,622 |
+| State legislation (`LEG`) | 9,782 |
+| State literacy (`LIT`) | 4,530 |
+| Trade press (`PRS`) | 359 |
+| Nonprofit newsrooms (`PNP`) | 358 |
+| **Total** | **20,045** |
+
+Extracted texts (`data/text/`) and passages (`data/passages.csv`) contain the source documents' text and are not committed to the repository.
 
 ## 4. Embeddings
 
@@ -342,7 +367,7 @@ Results are also aggregated to the three domains (scholarly, policy, popular pre
 |---|---|
 | Subject areas (Section 1) | Complete |
 | Data collection (Section 2) | Complete: 300 documents, 50 per corpus (2026-11-29) |
-| Text processing (Section 3) | Not started |
+| Text processing (Section 3) | Complete: 20,045 passages (2026-11-29) |
 | Embeddings (Section 4) | Not started |
 | Semantic similarity (Section 5) | Not started |
 
@@ -444,3 +469,12 @@ uv run src/collect_state_literacy.py
 ```
 
 Downloads each state's literacy document to `data/raw/state_literacy/` (if not already there) and adds it to the manifest as LIT-001 to LIT-050.
+
+Text processing:
+
+```bash
+uv run src/extract_text.py
+uv run src/segment.py
+```
+
+`extract_text.py` extracts the text of every document in the manifest to `data/text/<doc_id>.txt` and writes `data/text_extraction.csv`. `segment.py` splits the texts into passages and writes `data/passages.csv` (the first run downloads the `BAAI/bge-small-en-v1.5` tokenizer from Hugging Face).
