@@ -76,7 +76,10 @@ CORPUS_RULES = {
     ),
     "agency": (
         "It is an official instructional standard, regulation, or literacy guidance document "
-        "issued by a state educational agency. Unofficial third-party summaries are NOT eligible."
+        "issued by a state educational agency. Unofficial third-party summaries are NOT eligible. "
+        "Documents setting requirements for the preparation, licensure, or certification of "
+        "teachers of reading in prekindergarten through grade 3 meet the K–3 condition, and "
+        "state teacher licensing boards count as state educational agencies."
     ),
 }
 
