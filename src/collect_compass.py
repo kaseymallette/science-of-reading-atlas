@@ -3,6 +3,7 @@
 Usage:
     uv run src/collect_compass.py inventory   # read each state's Compass page (~9 min)
     uv run src/collect_compass.py ingest-saved   # add pages saved from a browser to data/manual/agencies/
+    uv run src/collect_compass.py select [state]  # screen each state's links in seeded order
 
 The Compass robots.txt sets Crawl-delay: 10, so every request waits 10 s.
 Each state's inventory is every link on its Compass state page, with the link text
@@ -112,11 +113,103 @@ def ingest_saved() -> None:
     print(f"\nStates still without links: {', '.join(empty) or 'none'}")
 
 
+CORPUS = "agency"
+PREFIX = "AGY"
+FETCH_DELAY = 2  # state agency sites; spread across many hosts
+MIN_TEXT_CHARS = 1000
+
+
+def _fetch(url: str) -> tuple[str, bytes, str] | None:
+    """Return (text, original bytes, extension) for a PDF or HTML document, or None."""
+    import pymupdf
+    time.sleep(FETCH_DELAY)
+    try:
+        resp = http_get(url, timeout=(10, 60), retries=2)
+    except Exception:
+        return None
+    if resp.status_code != 200 or not resp.content:
+        return None
+    if resp.content.startswith(b"%PDF"):
+        try:
+            with pymupdf.open(stream=resp.content, filetype="pdf") as doc:
+                text = "\n".join(page.get_text() for page in doc)
+        except Exception:
+            return None
+        ext = "pdf"
+    elif "html" in resp.headers.get("Content-Type", ""):
+        text = trafilatura.extract(resp.text) or ""
+        ext = "html"
+    else:
+        return None
+    return (text, resp.content, ext) if len(text.strip()) >= MIN_TEXT_CHARS else None
+
+
+def select(only_state: str | None = None) -> None:
+    """For each state, screen its Compass links in seeded order; keep the first eligible."""
+    from atlas.common import RAW_DIR, ROOT, add_to_manifest, log_decision, read_log, read_manifest, \
+        seeded_order, sha256_bytes
+    from atlas.screen import screen  # needs OPENAI_API_KEY
+
+    states = json.loads(INVENTORY.read_text())["states"]
+    logged = {(r["stratum"], r["source_url"]) for r in read_log() if r["corpus"] == CORPUS}
+    for slug in sorted(states):
+        if only_state and slug != only_state:
+            continue
+        name = slug.replace("-", " ").title()
+        if any(r["corpus"] == CORPUS and r["state"] == name for r in read_manifest()):
+            continue
+        links = seeded_order(states[slug]["links"])
+        print(f"== {name}: {len(links)} links", flush=True)
+        chosen = None
+        for rank, link in enumerate(links, start=1):
+            url = link["source_url"]
+            if (name, url) in logged:
+                continue
+            base = {"corpus": CORPUS, "stratum": name, "rank": rank, "source_url": url,
+                    "title": link["anchor"]}
+            got = _fetch(url)
+            if got is None:
+                log_decision({**base, "decision": "exclude", "criterion": "accessible full text",
+                              "reason": "No retrievable PDF or HTML document with extractable text.",
+                              "model": ""})
+                print(f"   #{rank:<3d} no text   {url[:80]}", flush=True)
+                continue
+            text, content, ext = got
+            header = (f"State: {name}\nSource host: {link['host']}\n"
+                      f"Linked from The Reading League Compass, answering: {link['question']}\n"
+                      f"Link text: {link['anchor']}\n\n")
+            result = screen(CORPUS, link["anchor"] or url, header + text)
+            log_decision({**base, "decision": "include" if result["eligible"] else "exclude",
+                          "criterion": result["criterion"], "reason": result["reason"],
+                          "model": result["model"]})
+            if not result["eligible"]:
+                print(f"   #{rank:<3d} exclude  {result['criterion'][:40]:40s} {url[:60]}", flush=True)
+                continue
+            chosen = (link, content, ext)
+            break
+        if chosen is None:
+            print(f"   NONE ELIGIBLE for {name}", flush=True)
+            continue
+        link, content, ext = chosen
+        ids = [int(r["doc_id"].split("-")[1]) for r in read_manifest() if r["corpus"] == CORPUS]
+        doc_id = f"{PREFIX}-{max(ids, default=0) + 1:03d}"
+        dest = RAW_DIR / "agencies" / f"{doc_id}.{ext}"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(content)
+        add_to_manifest({"doc_id": doc_id, "title": link["anchor"], "corpus": CORPUS, "date": "",
+                         "source_url": link["source_url"], "state": name,
+                         "search_group": "compass", "file": str(dest.relative_to(ROOT)),
+                         "sha256": sha256_bytes(content)})
+        print(f"   INCLUDE {doc_id}  {link['anchor'][:60]}  {link['source_url'][:70]}", flush=True)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "inventory":
         build_inventory()
     elif cmd == "ingest-saved":
         ingest_saved()
+    elif cmd == "select":
+        select(sys.argv[2] if len(sys.argv) > 2 else None)
     else:
         print(__doc__)
