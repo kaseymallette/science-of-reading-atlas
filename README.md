@@ -147,7 +147,7 @@ Trade press candidates per year and tier (opinion pieces, videos, and sponsored 
 | 2024 | 16 | 33 | 36 | 5 |
 | 2025 | 8 | 44 | 28 | 5 |
 
-State legislation selected for each state (47 of 50 states; no eligible law for Hawaii, Massachusetts, or Washington):
+State legislation selected for each state (50 of 50 states):
 
 | State | Laws in inventory | Selected law | Enacted | Document |
 |---|---|---|---|---|
@@ -161,7 +161,7 @@ State legislation selected for each state (47 of 50 states; no eligible law for 
 | Delaware | 9 | HB 304 | 2022 | LEG-008 |
 | Florida | 30 | CS/CS/HB 1255 | 2025 | LEG-009 |
 | Georgia | 9 | HB 307 | 2025 | LEG-010 |
-| Hawaii | 0 | None eligible: no enacted laws in the Shanker database | — | — |
+| Hawaii | 0 | HB 1891 | 2026 | LEG-050 |
 | Idaho | 10 | S 1069 | 2025 | LEG-011 |
 | Illinois | 11 | SB 1672 | 2025 | LEG-012 |
 | Indiana | 19 | SB 0358 | 2025 | LEG-013 |
@@ -171,7 +171,7 @@ State legislation selected for each state (47 of 50 states; no eligible law for 
 | Louisiana | 22 | SB 336 | 2024 | LEG-017 |
 | Maine | 2 | HP 981 | 2023 | LEG-018 |
 | Maryland | 7 | HB 0475 | 2024 | LEG-019 |
-| Massachusetts | 2 | None eligible: both laws are appropriations bills | — | — |
+| Massachusetts | 2 | H 4227 | 2025 | LEG-048 |
 | Michigan | 15 | SB 0567 | 2024 | LEG-020 |
 | Minnesota | 8 | HF 5 | 2025 | LEG-021 |
 | Mississippi | 10 | SB 2681 | 2024 | LEG-022 |
@@ -197,7 +197,7 @@ State legislation selected for each state (47 of 50 states; no eligible law for 
 | Utah | 21 | HB 76 | 2025 | LEG-042 |
 | Vermont | 3 | HB 480 | 2025 | LEG-043 |
 | Virginia | 35 | SB 955 | 2025 | LEG-044 |
-| Washington | 6 | None eligible: five operating budgets and one bill not focused on reading | — | — |
+| Washington | 6 | SB 5167 | 2025 | LEG-049 |
 | West Virginia | 3 | HB 5158 | 2024 | LEG-045 |
 | Wisconsin | 5 | SB 45 | 2025 | LEG-046 |
 | Wyoming | 3 | SF 0013 | 2025 | LEG-047 |
