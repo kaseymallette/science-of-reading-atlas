@@ -112,9 +112,9 @@ Source URLs are normalized before sorting: scholarly articles use their DOI URL 
 
 **Trade press (`PRS`).** 5 eligible Education Week articles from each year from 2016 through 2025, for a total of 50. Within each year, candidates are screened in seeded order tier by tier: all science of reading candidates, then all reading candidates, then subject-area candidates. Three articles (`PRS-048` to `PRS-050`) were added by the researchers.
 
-Candidates per year and tier (S = science of reading, R = reading) and selected articles:
+Candidates per year and tier (SOR = science of reading) and selected articles:
 
-| Year | Scholarly S | Scholarly R | Scholarly articles | Trade press S | Trade press R | Trade press articles |
+| Year | Scholarly SOR | Scholarly Reading | Scholarly articles | Trade press SOR | Trade press Reading | Trade press articles |
 |---|---|---|---|---|---|---|
 | 2016 | 1 | 122 | 5 | 0 | 72 | 5 |
 | 2017 | 1 | 109 | 5 | 0 | 73 | 5 |
