@@ -2,6 +2,15 @@
 
 A computational comparative analysis of the semantic representation of the science of reading across three domains (scholarly, policy, and popular press), each represented by two corpora: scholarly research and scholarly commentary; state legislation and state educational agency guidance; and trade press and nonprofit education newsrooms.
 
+## Status
+
+| Step | Status |
+|---|---|
+| Data collection (Section 2) | Complete: 300 documents, 50 per corpus (2026-11-29) |
+| Text extraction and passage segmentation (Section 3) | Not started |
+| Embeddings (Section 4) | Not started |
+| Semantic similarity (Section 5) | Not started |
+
 ## Research Question
 
 How does the semantic representation of the major subject areas of the science of reading vary across different sources of information?
