@@ -188,7 +188,172 @@
    "page": "https://compass.thereadingleague.org/paths/policymakers-and-state-education-agencies/alaska/",
    "status": 200,
    "updated": "Updated 2025",
-   "links": []
+   "links": [
+    {
+     "source_url": "https://drive.google.com/file/d/14bU8l0yLyvksuu01xKnEb5gBvT2r4VbU/view",
+     "anchor": "Alaska\u2019s Road to Reading",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "drive.google.com",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/Media/Default/akreads/DEED%20Alaska%20Reads%20Act%20-%20Evaluation%20Report%20(March%202025).pdf",
+     "anchor": "Full Report",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://education.alaska.gov/Media/Default/akreads/Yr%201%20AK%20Reads%20Infographic_Updated.pdf",
+     "anchor": "Infographic",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://education.alaska.gov/akreads/2026-03-06_AK%20Reads Evaluation Report_Year 2_Final.pdf",
+     "anchor": "Full Report",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://education.alaska.gov/akreads/2026-03-17_Alaska_Reads_Act_Year_2-Infographic.pdf",
+     "anchor": "Infographic",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://education.alaska.gov/akreads/2025-07-03_Infographic_for_2023-24.pdf",
+     "anchor": "2023-24 K\u20133 Literacy Snapshot",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://education.alaska.gov/akreads/2025-07-03_Infographic_for_2024-25.pdf",
+     "anchor": "2024-25 K\u20133 Literacy Snapshot",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://education.alaska.gov/akreads/district-reading-intervention",
+     "anchor": "District Reading Improvement Plan",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/akreads/department-reading-program",
+     "anchor": "Department Reading Program",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/earlylearning",
+     "anchor": "Early Education Programs",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/virtual-learning-consortium",
+     "anchor": "Virtual Learning Consortium",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/endorsements",
+     "anchor": "Alaska Reads Act Endorsements",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/alaska-reading-resources/DEED-approved-courses-and-exams",
+     "anchor": "DEED Approved Courses and Exams",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/Alaska-Reading-Resources/World-and-Alaska-Language-Literacy",
+     "anchor": "Alaska Native Language Literacy",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/attendance-akreads",
+     "anchor": "Attendance",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/clsd-cohort-2",
+     "anchor": "CLSD",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/Alaska-Reading-Resources/parent-resources",
+     "anchor": "Family & Community Support Resources",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/akreads/2026-11-25_AK%20Reads FAQ.pdf",
+     "anchor": "FAQs",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": true
+    },
+    {
+     "source_url": "https://education.alaska.gov/frequently-accessed-resources",
+     "anchor": "Frequently Accessed Resources",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/Alaska-Reading-Resources/Statewide-Early-Literacy-Screener",
+     "anchor": "Literacy Screener",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/akreads/course-reviews",
+     "anchor": "Review Process for Courses",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/AKSOR",
+     "anchor": "Science of Reading Symposium",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    },
+    {
+     "source_url": "https://education.alaska.gov/writenow",
+     "anchor": "Write Now Conference",
+     "question": "Linked from the Alaska Department of Education and Early Development Alaska Reads Act page",
+     "host": "education.alaska.gov",
+     "pdf": false
+    }
+   ],
+   "fallback_page": "https://education.alaska.gov/akreads",
+   "fallback_retrieved": "2026-11-29T20:28:27+00:00",
+   "source": "agency literacy page (no Compass links)"
   },
   "arizona": {
    "page": "https://compass.thereadingleague.org/paths/policymakers-and-state-education-agencies/arizona/",
