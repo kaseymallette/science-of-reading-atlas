@@ -1,0 +1,55 @@
+corpus,domain,subject,n_passages,n_documents,mean,sd,p10,p25,median,p75,p90
+Scholarly research,Scholarly,Phonemic Awareness,2394,50,0.5759,0.0526,0.512,0.5429,0.5732,0.6076,0.6383
+Scholarly research,Scholarly,Phonics,2394,50,0.6049,0.0556,0.5329,0.5671,0.6082,0.6427,0.6709
+Scholarly research,Scholarly,Fluency,2394,50,0.6245,0.0591,0.5407,0.5863,0.6282,0.6657,0.697
+Scholarly research,Scholarly,Vocabulary,2394,50,0.5968,0.0602,0.5196,0.5575,0.596,0.6353,0.6747
+Scholarly research,Scholarly,Reading Comprehension,2394,50,0.6014,0.0626,0.5201,0.5615,0.6026,0.6405,0.6821
+Scholarly research,Scholarly,Oral Language,2394,50,0.6164,0.0573,0.5417,0.5789,0.6174,0.6555,0.6912
+Scholarly research,Scholarly,Assessment,2394,50,0.6251,0.0519,0.5567,0.5939,0.6301,0.6621,0.6867
+Scholarly research,Scholarly,Motivation and Engagement,2394,50,0.6275,0.0583,0.5519,0.5919,0.633,0.6682,0.695
+Scholarly research,Scholarly,Writing and Spelling,2394,50,0.5982,0.056,0.5232,0.562,0.6016,0.6368,0.6663
+Scholarly commentary,Scholarly,Phonemic Awareness,2622,50,0.5966,0.0544,0.5307,0.5625,0.595,0.6307,0.6638
+Scholarly commentary,Scholarly,Phonics,2622,50,0.6417,0.0551,0.5729,0.6067,0.6419,0.6775,0.7119
+Scholarly commentary,Scholarly,Fluency,2622,50,0.6482,0.0533,0.5777,0.6155,0.6531,0.685,0.7095
+Scholarly commentary,Scholarly,Vocabulary,2622,50,0.6163,0.0517,0.5515,0.5834,0.6189,0.6515,0.6788
+Scholarly commentary,Scholarly,Reading Comprehension,2622,50,0.6263,0.0575,0.5527,0.5891,0.6284,0.6653,0.6977
+Scholarly commentary,Scholarly,Oral Language,2622,50,0.6396,0.0492,0.576,0.6092,0.6424,0.6731,0.6967
+Scholarly commentary,Scholarly,Assessment,2622,50,0.6244,0.05,0.5555,0.5958,0.6307,0.6584,0.6817
+Scholarly commentary,Scholarly,Motivation and Engagement,2622,50,0.6433,0.0557,0.5716,0.6104,0.6486,0.6808,0.707
+Scholarly commentary,Scholarly,Writing and Spelling,2622,50,0.6307,0.0474,0.5724,0.6023,0.6324,0.6604,0.6875
+State legislation,Policy,Phonemic Awareness,9782,50,0.4619,0.0435,0.4106,0.4328,0.4581,0.4874,0.5171
+State legislation,Policy,Phonics,9782,50,0.4504,0.0503,0.3956,0.416,0.4428,0.478,0.516
+State legislation,Policy,Fluency,9782,50,0.4541,0.056,0.3955,0.4172,0.4441,0.4788,0.5223
+State legislation,Policy,Vocabulary,9782,50,0.4565,0.0462,0.4034,0.4255,0.4519,0.4823,0.5159
+State legislation,Policy,Reading Comprehension,9782,50,0.4332,0.0584,0.371,0.3941,0.4237,0.4605,0.5061
+State legislation,Policy,Oral Language,9782,50,0.4718,0.047,0.4189,0.4406,0.4664,0.4965,0.5299
+State legislation,Policy,Assessment,9782,50,0.4888,0.0644,0.4232,0.4465,0.4755,0.5166,0.5719
+State legislation,Policy,Motivation and Engagement,9782,50,0.4586,0.057,0.3965,0.4193,0.4493,0.4868,0.5339
+State legislation,Policy,Writing and Spelling,9782,50,0.4708,0.0522,0.4119,0.4345,0.4628,0.4991,0.5414
+State literacy,Policy,Phonemic Awareness,4530,50,0.5603,0.0552,0.5001,0.5272,0.5548,0.5874,0.6236
+State literacy,Policy,Phonics,4530,50,0.5928,0.0641,0.5148,0.5517,0.5899,0.6326,0.672
+State literacy,Policy,Fluency,4530,50,0.6075,0.0668,0.5219,0.5654,0.6084,0.6509,0.6903
+State literacy,Policy,Vocabulary,4530,50,0.5859,0.0656,0.5074,0.5403,0.5807,0.6302,0.6713
+State literacy,Policy,Reading Comprehension,4530,50,0.5942,0.0671,0.5106,0.5533,0.5932,0.6349,0.6793
+State literacy,Policy,Oral Language,4530,50,0.6105,0.0631,0.5342,0.5705,0.6047,0.6498,0.6915
+State literacy,Policy,Assessment,4530,50,0.6363,0.0592,0.5596,0.6026,0.6399,0.6745,0.7074
+State literacy,Policy,Motivation and Engagement,4530,50,0.6219,0.0583,0.5465,0.5887,0.6244,0.6608,0.6893
+State literacy,Policy,Writing and Spelling,4530,50,0.5988,0.0615,0.5201,0.5608,0.5978,0.638,0.6757
+Trade press,Popular press,Phonemic Awareness,359,50,0.5385,0.0592,0.4794,0.5004,0.5311,0.5665,0.6152
+Trade press,Popular press,Phonics,359,50,0.5882,0.0661,0.5167,0.5446,0.5834,0.6272,0.6819
+Trade press,Popular press,Fluency,359,50,0.6054,0.0482,0.5512,0.5757,0.6075,0.6377,0.6624
+Trade press,Popular press,Vocabulary,359,50,0.5548,0.0522,0.4908,0.5239,0.553,0.5893,0.6194
+Trade press,Popular press,Reading Comprehension,359,50,0.5861,0.0511,0.5233,0.5556,0.5872,0.6168,0.647
+Trade press,Popular press,Oral Language,359,50,0.5824,0.0502,0.5213,0.5547,0.5798,0.6172,0.6447
+Trade press,Popular press,Assessment,359,50,0.606,0.0469,0.5501,0.5815,0.6131,0.6366,0.659
+Trade press,Popular press,Motivation and Engagement,359,50,0.6196,0.0456,0.5639,0.594,0.6234,0.6497,0.6705
+Trade press,Popular press,Writing and Spelling,359,50,0.5725,0.0488,0.5196,0.5435,0.5736,0.6027,0.6318
+Nonprofit newsrooms,Popular press,Phonemic Awareness,358,50,0.5212,0.0649,0.4562,0.4829,0.516,0.5513,0.5858
+Nonprofit newsrooms,Popular press,Phonics,358,50,0.5666,0.07,0.4876,0.5204,0.5625,0.608,0.6602
+Nonprofit newsrooms,Popular press,Fluency,358,50,0.5865,0.0528,0.5236,0.5539,0.5939,0.6236,0.6462
+Nonprofit newsrooms,Popular press,Vocabulary,358,50,0.5231,0.0555,0.4571,0.4897,0.5248,0.5601,0.5912
+Nonprofit newsrooms,Popular press,Reading Comprehension,358,50,0.5655,0.0553,0.5063,0.5363,0.5699,0.6034,0.6285
+Nonprofit newsrooms,Popular press,Oral Language,358,50,0.5621,0.0526,0.5032,0.5297,0.5656,0.5971,0.6244
+Nonprofit newsrooms,Popular press,Assessment,358,50,0.5828,0.0531,0.5236,0.5558,0.5902,0.6169,0.6405
+Nonprofit newsrooms,Popular press,Motivation and Engagement,358,50,0.5904,0.0478,0.5339,0.566,0.5954,0.6205,0.6419
+Nonprofit newsrooms,Popular press,Writing and Spelling,358,50,0.5479,0.0527,0.4849,0.5167,0.5461,0.5828,0.61

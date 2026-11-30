@@ -363,6 +363,24 @@ The primary comparison is across the six corpora: each corpus's distribution of 
 
 Results are also aggregated to the three domains (scholarly, policy, popular press) by pooling each domain's two corpora, to compare domains with each other.
 
+### 5.5 Results
+
+`src/similarity.py` writes the passage-level matrix (`data/similarity/passage_similarity.csv`, 20,045 rows) and, for each corpus and each domain, the distribution of each subject area's scores (number of passages and documents, mean, standard deviation, and 10th, 25th, 50th, 75th, and 90th percentiles) to `data/similarity/corpus_summary.csv` and `data/similarity/domain_summary.csv`. `data/similarity/corpus_pairs.csv` lists the difference in mean and median score between every pair of corpora for each subject area.
+
+Mean cosine similarity by corpus and subject area:
+
+| Subject area | `SCH` | `SCC` | `LEG` | `LIT` | `PRS` | `PNP` |
+|---|---:|---:|---:|---:|---:|---:|
+| Phonemic Awareness | 0.576 | 0.597 | 0.462 | 0.560 | 0.538 | 0.521 |
+| Phonics | 0.605 | 0.642 | 0.450 | 0.593 | 0.588 | 0.567 |
+| Fluency | 0.625 | 0.648 | 0.454 | 0.608 | 0.605 | 0.587 |
+| Vocabulary | 0.597 | 0.616 | 0.457 | 0.586 | 0.555 | 0.523 |
+| Reading Comprehension | 0.601 | 0.626 | 0.433 | 0.594 | 0.586 | 0.566 |
+| Oral Language | 0.616 | 0.640 | 0.472 | 0.611 | 0.582 | 0.562 |
+| Assessment | 0.625 | 0.624 | 0.489 | 0.636 | 0.606 | 0.583 |
+| Motivation and Engagement | 0.627 | 0.643 | 0.459 | 0.622 | 0.620 | 0.590 |
+| Writing and Spelling | 0.598 | 0.631 | 0.471 | 0.599 | 0.573 | 0.548 |
+
 ## Status
 
 | Step | Status |
@@ -371,7 +389,7 @@ Results are also aggregated to the three domains (scholarly, policy, popular pre
 | Data collection (Section 2) | Complete: 300 documents, 50 per corpus (2026-11-29) |
 | Text processing (Section 3) | Complete: 20,045 passages (2026-11-29) |
 | Embeddings (Section 4) | Complete: 20,045 passage and 9 subject embeddings (2026-11-29) |
-| Semantic similarity (Section 5) | Not started |
+| Semantic similarity (Section 5) | Complete: passage-level matrix and corpus and domain summaries (2026-11-29) |
 
 ## Setup
 
@@ -489,3 +507,11 @@ uv run src/embed.py subjects
 ```
 
 `passages` encodes every passage in `data/passages.csv` and saves `data/embeddings/passages.npy` (one row per passage, in the order of `passage_ids.txt`). `subjects` encodes each `Subject name: Subject definition` from `subject_definitions.md` and saves `data/embeddings/subjects.npy`; it stops if any definition is blank.
+
+Semantic similarity:
+
+```bash
+uv run src/similarity.py
+```
+
+Computes `S = P @ Q.T` from the saved embeddings and writes the passage-level similarity matrix and the corpus, domain, and corpus-pair summaries to `data/similarity/`.
