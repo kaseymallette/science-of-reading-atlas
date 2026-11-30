@@ -38,7 +38,7 @@ Each subject area is represented by:
 - One subject name.
 - One definition quoted word for word from a published source, with its page.
 
-Subject areas 1–5 are defined by the National Reading Panel (2000). Duke and Cartwright (2021) does not define subject areas 6–9, so they are defined by the Institute of Education Sciences practice guides for the primary grades (Gersten et al., 2009; Shanahan et al., 2010; Graham et al., 2012; Foorman et al., 2016). Where a source gives no single-sentence definition (vocabulary, assessment), its descriptive sentences on the subject are quoted. The definitions are established before semantic analysis and are listed, with their sources and pages, in [subject_definitions.md](subject_definitions.md).
+Subject areas 1–5 are defined by the National Reading Panel (2000). Duke and Cartwright (2021) does not define subject areas 6–9, so they are defined by the Institute of Education Sciences practice guides for the primary grades (Gersten et al., 2009; Shanahan et al., 2010; Graham et al., 2012; Foorman et al., 2016). Where a source gives no single-sentence definition (vocabulary, assessment), its descriptive sentences on the subject are quoted. The science of reading itself is defined by Petscher et al. (2020, p. S268), written by reading researchers, and is entry 10; it is scored the same way as the subject areas but is not one of them. The definitions are established before semantic analysis and are listed, with their sources and pages, in [subject_definitions.md](subject_definitions.md).
 
 ## 2. Data Collection
 
@@ -317,7 +317,7 @@ Concatenate each subject name and its corresponding definition into a single inp
 
 Format: `Subject name: Subject definition`
 
-Generate one embedding per subject area, producing 9 subject embeddings.
+Generate one embedding per subject area and one for the science of reading definition, producing 10 embeddings.
 
 ### 4.3 Passage Embeddings
 
@@ -387,6 +387,9 @@ Mean document score by corpus and subject area:
 | Assessment | 0.645 | 0.638 | 0.604 | 0.651 | 0.635 | 0.613 |
 | Motivation and Engagement | 0.606 | 0.629 | 0.524 | 0.595 | 0.595 | 0.569 |
 | Writing and Spelling | 0.584 | 0.612 | 0.513 | 0.557 | 0.551 | 0.526 |
+| *Science of Reading (Petscher et al., 2020)* | 0.608 | 0.648 | 0.534 | 0.596 | 0.614 | 0.604 |
+
+The science of reading score is not a subject area, so it is not counted as a document's highest or lowest subject area.
 
 ## 6. Definitions of the Science of Reading
 
@@ -427,6 +430,21 @@ Outputs (`data/sor/`):
 - `corpus_summary.csv`: per corpus, documents mentioning and defining the science of reading, share of defining documents naming each term, and mean similarity.
 - `mentions.csv` and `definitions_report.md`: every mention and every definition, quoted. These contain document text and are not committed.
 
+Mean document similarity to the science of reading definition (Petscher et al., 2020), for documents that use the phrase and documents that do not:
+
+| Corpus | Use the phrase | Score | Do not use it | Score |
+|---|---:|---:|---:|---:|
+| Scholarly research | 8 | 0.603 | 42 | 0.609 |
+| Scholarly commentary | 48 | 0.648 | 2 | 0.634 |
+| State legislation | 20 | 0.547 | 30 | 0.526 |
+| State literacy | 39 | 0.603 | 11 | 0.569 |
+| Trade press | 27 | 0.628 | 23 | 0.598 |
+| Nonprofit newsrooms | 46 | 0.606 | 4 | 0.572 |
+
+### 6.5 Limits
+
+The scholarly research corpus excludes literature reviews and meta-analyses (Section 2.3), and the scholarly commentary corpus excludes statistical meta-analyses, so research syntheses are not represented in either corpus.
+
 ## Status
 
 | Step | Status |
@@ -434,7 +452,7 @@ Outputs (`data/sor/`):
 | Subject areas (Section 1) | Complete |
 | Data collection (Section 2) | Complete: 300 documents, 50 per corpus (2026-11-29) |
 | Text processing (Section 3) | Complete: 20,045 passages (2026-11-29) |
-| Embeddings (Section 4) | Complete: 20,045 passage and 9 subject embeddings (2026-11-29) |
+| Embeddings (Section 4) | Complete: 20,045 passage embeddings; 9 subject and 1 science of reading embeddings (2026-11-30) |
 | Semantic similarity (Section 5) | Complete: document-level scores and corpus and domain summaries (2026-11-29) |
 | Science of reading definitions (Section 6) | Complete: 2,078 mentions, 107 definitions in 69 documents (2026-11-29) |
 

@@ -1,6 +1,6 @@
 # Science of Reading Atlas: Subject-Area Definitions
 
-Each definition is quoted word for word from its source, with the printed page where it appears. In-text citations and footnote numbers inside a quotation are moved to the Source line. Subject areas 1–5 are defined by the National Reading Panel (2000). Duke and Cartwright (2021) does not define subject areas 6–9, so they are defined by the Institute of Education Sciences practice guides for the primary grades.
+Each definition is quoted word for word from its source, with the printed page where it appears. In-text citations and footnote numbers inside a quotation are moved to the Source line. Subject areas 1–5 are defined by the National Reading Panel (2000). Duke and Cartwright (2021) does not define subject areas 6–9, so they are defined by the Institute of Education Sciences practice guides for the primary grades. Entry 10, the science of reading itself, is defined by Petscher et al. (2020), written by reading researchers; it is scored alongside the subject areas but is not one of them.
 
 ## 1. Phonemic Awareness
 
@@ -56,6 +56,12 @@ Writing is the process through which people communicate thoughts and ideas. Enco
 
 Source: Graham et al. (2012), Glossary, p. 42 (writing); Foorman et al. (2016), Glossary, p. 39 (encoding).
 
+## 10. Science of Reading
+
+"The science of reading" is a phrase representing the accumulated knowledge about reading, reading development, and best practices for reading instruction obtained by the use of the scientific method.
+
+Source: Petscher et al. (2020), p. S268. This article is also in the scholarly commentary corpus as SCC-003.
+
 ## Sources
 
 - National Reading Panel (2000). *Teaching Children to Read: An Evidence-Based Assessment of the Scientific Research Literature on Reading and Its Implications for Reading Instruction. Reports of the Subgroups* (NIH Publication No. 00-4754). National Institute of Child Health and Human Development.
@@ -63,4 +69,5 @@ Source: Graham et al. (2012), Glossary, p. 42 (writing); Foorman et al. (2016), 
 - Gersten, R., Compton, D., Connor, C. M., Dimino, J., Santoro, L., Linan-Thompson, S., & Tilly, W. D. (2009). *Assisting Students Struggling with Reading: Response to Intervention (RtI) and Multi-Tier Intervention in the Primary Grades* (NCEE 2009-4045). Institute of Education Sciences, U.S. Department of Education.
 - Graham, S., Bollinger, A., Booth Olson, C., D'Aoust, C., MacArthur, C., McCutchen, D., & Olinghouse, N. (2012). *Teaching Elementary School Students to Be Effective Writers* (NCEE 2012-4058). Institute of Education Sciences, U.S. Department of Education.
 - Shanahan, T., Callison, K., Carriere, C., Duke, N. K., Pearson, P. D., Schatschneider, C., & Torgesen, J. (2010). *Improving Reading Comprehension in Kindergarten Through 3rd Grade* (NCEE 2010-4038). Institute of Education Sciences, U.S. Department of Education.
+- Petscher, Y., Cabell, S. Q., Catts, H. W., Compton, D. L., Foorman, B. R., Hart, S. A., Lonigan, C. J., Phillips, B. M., Schatschneider, C., Steacy, L. M., Terry, N. P., & Wagner, R. K. (2020). How the science of reading informs 21st-century education. *Reading Research Quarterly, 55*(S1), S267–S282.
 - Duke, N. K., & Cartwright, K. B. (2021). The science of reading progresses: Communicating advances beyond the simple view of reading. *Reading Research Quarterly, 56*(S1), S25–S44.
