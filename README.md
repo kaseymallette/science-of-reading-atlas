@@ -441,27 +441,7 @@ Mean document similarity to the science of reading definition (Petscher et al., 
 | Trade press | 27 | 0.628 | 23 | 0.598 |
 | Nonprofit newsrooms | 46 | 0.606 | 4 | 0.572 |
 
-### 6.5 The Word Versus the Definition
-
-`src/sor_word_vs_definition.py` separates three measures for each document:
-- **Word use:** how often the phrase "science of reading" appears, per 10,000 words.
-- **Word similarity:** mean similarity of the document's passages to the bare phrase "Science of Reading", embedded with no definition.
-- **Definition similarity:** mean similarity of the document's passages to the Petscher et al. (2020) definition.
-
-It also compares, within documents that use the phrase, the definition similarity of passages that use it and passages that do not. Each document counts once.
-
-| Corpus | Documents using the word | Word use per 10,000 words | Word similarity | Definition similarity | Definition similarity: passages using the word | Definition similarity: passages not using it | Correlation of word use and definition similarity |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Scholarly research | 8 | 1.3 | 0.641 | 0.608 | 0.656 | 0.597 | 0.02 |
-| Scholarly commentary | 48 | 17.1 | 0.678 | 0.648 | 0.695 | 0.638 | 0.42 |
-| State legislation | 20 | 7.4 | 0.538 | 0.534 | 0.618 | 0.531 | 0.25 |
-| State literacy | 39 | 24.2 | 0.607 | 0.596 | 0.648 | 0.591 | 0.61 |
-| Trade press | 27 | 13.9 | 0.646 | 0.614 | 0.659 | 0.613 | 0.41 |
-| Nonprofit newsrooms | 46 | 70.4 | 0.636 | 0.604 | 0.632 | 0.558 | 0.34 |
-
-Outputs: `data/sor/word_vs_definition_documents.csv` (one row per document) and `data/sor/word_vs_definition_corpus.csv` (one row per corpus, including the correlation of word similarity and definition similarity).
-
-### 6.6 Limits
+### 6.5 Limits
 
 The scholarly research corpus excludes literature reviews and meta-analyses (Section 2.3), and the scholarly commentary corpus excludes statistical meta-analyses, so research syntheses are not represented in either corpus.
 
@@ -608,11 +588,3 @@ uv run src/sor_definitions.py
 ```
 
 Extracts every mention of "science of reading" from `data/text/`, flags definitions, maps them to the subject areas and framing terms, and writes `data/sor/`.
-
-The word versus the definition:
-
-```bash
-uv run src/sor_word_vs_definition.py
-```
-
-Compares how often each document uses the phrase "science of reading" with how closely its passages match the bare phrase and the Petscher et al. (2020) definition, and writes `data/sor/word_vs_definition_*.csv`.

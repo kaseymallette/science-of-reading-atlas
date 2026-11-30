@@ -1,0 +1,71 @@
+term,corpus,uses,documents_using,documents,percent_documents_using
+Phonemic/Phonological Awareness,Scholarly research,329,30,50,60.0
+Phonemic/Phonological Awareness,Scholarly commentary,301,41,50,82.0
+Phonemic/Phonological Awareness,State legislation,98,26,50,52.0
+Phonemic/Phonological Awareness,State literacy,573,36,50,72.0
+Phonemic/Phonological Awareness,Trade press,70,19,50,38.0
+Phonemic/Phonological Awareness,Nonprofit newsrooms,61,23,50,46.0
+Phonemic/Phonological Awareness,All corpora,1432,175,300,58.3
+Phonics and Decoding,Scholarly research,433,36,50,72.0
+Phonics and Decoding,Scholarly commentary,1358,48,50,96.0
+Phonics and Decoding,State legislation,176,31,50,62.0
+Phonics and Decoding,State literacy,1019,40,50,80.0
+Phonics and Decoding,Trade press,256,37,50,74.0
+Phonics and Decoding,Nonprofit newsrooms,214,45,50,90.0
+Phonics and Decoding,All corpora,3456,237,300,79.0
+Fluency,Scholarly research,325,38,50,76.0
+Fluency,Scholarly commentary,270,40,50,80.0
+Fluency,State legislation,117,30,50,60.0
+Fluency,State literacy,719,36,50,72.0
+Fluency,Trade press,35,19,50,38.0
+Fluency,Nonprofit newsrooms,30,23,50,46.0
+Fluency,All corpora,1496,186,300,62.0
+Vocabulary,Scholarly research,1233,39,50,78.0
+Vocabulary,Scholarly commentary,871,45,50,90.0
+Vocabulary,State legislation,96,29,50,58.0
+Vocabulary,State literacy,1214,36,50,72.0
+Vocabulary,Trade press,41,25,50,50.0
+Vocabulary,Nonprofit newsrooms,43,30,50,60.0
+Vocabulary,All corpora,3498,204,300,68.0
+Reading Comprehension,Scholarly research,1426,43,50,86.0
+Reading Comprehension,Scholarly commentary,1349,48,50,96.0
+Reading Comprehension,State legislation,134,29,50,58.0
+Reading Comprehension,State literacy,1482,37,50,74.0
+Reading Comprehension,Trade press,76,33,50,66.0
+Reading Comprehension,Nonprofit newsrooms,53,30,50,60.0
+Reading Comprehension,All corpora,4520,220,300,73.3
+Oral Language,Scholarly research,161,28,50,56.0
+Oral Language,Scholarly commentary,210,31,50,62.0
+Oral Language,State legislation,52,15,50,30.0
+Oral Language,State literacy,542,32,50,64.0
+Oral Language,Trade press,16,12,50,24.0
+Oral Language,Nonprofit newsrooms,4,4,50,8.0
+Oral Language,All corpora,985,122,300,40.7
+Assessment,Scholarly research,1393,48,50,96.0
+Assessment,Scholarly commentary,775,48,50,96.0
+Assessment,State legislation,1978,41,50,82.0
+Assessment,State literacy,5909,47,50,94.0
+Assessment,Trade press,88,33,50,66.0
+Assessment,Nonprofit newsrooms,103,36,50,72.0
+Assessment,All corpora,10246,253,300,84.3
+Motivation and Engagement,Scholarly research,31,5,50,10.0
+Motivation and Engagement,Scholarly commentary,31,13,50,26.0
+Motivation and Engagement,State legislation,1,1,50,2.0
+Motivation and Engagement,State literacy,35,7,50,14.0
+Motivation and Engagement,Trade press,1,1,50,2.0
+Motivation and Engagement,Nonprofit newsrooms,1,1,50,2.0
+Motivation and Engagement,All corpora,100,28,300,9.3
+Writing and Spelling,Scholarly research,563,30,50,60.0
+Writing and Spelling,Scholarly commentary,873,45,50,90.0
+Writing and Spelling,State legislation,91,23,50,46.0
+Writing and Spelling,State literacy,980,38,50,76.0
+Writing and Spelling,Trade press,60,19,50,38.0
+Writing and Spelling,Nonprofit newsrooms,39,20,50,40.0
+Writing and Spelling,All corpora,2606,175,300,58.3
+Science of Reading,Scholarly research,212,8,50,16.0
+Science of Reading,Scholarly commentary,1183,48,50,96.0
+Science of Reading,State legislation,135,20,50,40.0
+Science of Reading,State literacy,933,39,50,78.0
+Science of Reading,Trade press,84,27,50,54.0
+Science of Reading,Nonprofit newsrooms,392,46,50,92.0
+Science of Reading,All corpora,2939,188,300,62.7

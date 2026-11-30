@@ -87,7 +87,7 @@ def load_subjects() -> list[tuple[str, str]]:
 def embed_subjects() -> None:
     subjects = load_subjects()
     model = load_model()
-    texts = [f"{name}: {definition}" for name, definition in subjects]  # Section 4.2
+    texts = [definition for _, definition in subjects]  # definition text only, no subject name (Section 4.2)
     emb = encode(model, texts)
     np.save(OUT / "subjects.npy", emb)
     (OUT / "subjects.txt").write_text("\n".join(name for name, _ in subjects) + "\n")
