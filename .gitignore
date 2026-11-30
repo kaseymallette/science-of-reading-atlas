@@ -7,3 +7,5 @@ data/manual/
 data/text/
 data/passages.csv
 data/embeddings/
+data/sor/mentions.csv
+data/sor/definitions_report.md

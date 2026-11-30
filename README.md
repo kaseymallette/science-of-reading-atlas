@@ -388,6 +388,45 @@ Mean document score by corpus and subject area:
 | Motivation and Engagement | 0.606 | 0.629 | 0.524 | 0.595 | 0.595 | 0.569 |
 | Writing and Spelling | 0.584 | 0.612 | 0.513 | 0.557 | 0.551 | 0.526 |
 
+## 6. Definitions of the Science of Reading
+
+### 6.1 Mentions
+
+Every sentence in every document that contains "science of reading" (case-insensitive, with or without hyphens) is extracted with its document and character offset.
+
+### 6.2 Definitions
+
+A mention counts as a definition when the sentence says what the science of reading is:
+- the phrase is the subject of a defining verb ("means", "refers to", "is defined as", "is a/an/the/not …");
+- the phrase is followed by an appositive (", which is …", "— a body of research …");
+- the phrase is preceded by "define(s) … as", "describe(s) … as", "known as", or "referred to as".
+
+A definition ending in a colon keeps the list that follows it.
+
+### 6.3 Mapping
+
+Each definition is mapped two ways:
+- **Named terms:** whether the definition names each of the 9 subject areas, and recurring framing terms (body of research, evidence-based, interdisciplinary, brain and cognitive science, explicit and systematic, structured literacy, simple view of reading, reading rope, three-cueing, not a program).
+- **Similarity:** cosine similarity of the definition to each subject-area definition, with the same model and subject embeddings as Section 5.
+
+A document names a term if any of its definitions names it, and its similarity is the mean over its definitions, so every document counts once.
+
+### 6.4 Results
+
+| Corpus | Documents mentioning | Documents defining |
+|---|---:|---:|
+| Scholarly research | 8 | 3 |
+| Scholarly commentary | 48 | 18 |
+| State legislation | 20 | 7 |
+| State literacy | 39 | 22 |
+| Trade press | 27 | 4 |
+| Nonprofit newsrooms | 46 | 15 |
+
+Outputs (`data/sor/`):
+- `document_summary.csv`: per document, mention counts, mentions per 10,000 words, number of definitions, terms named, and similarity to each subject area.
+- `corpus_summary.csv`: per corpus, documents mentioning and defining the science of reading, share of defining documents naming each term, and mean similarity.
+- `mentions.csv` and `definitions_report.md`: every mention and every definition, quoted. These contain document text and are not committed.
+
 ## Status
 
 | Step | Status |
@@ -397,6 +436,7 @@ Mean document score by corpus and subject area:
 | Text processing (Section 3) | Complete: 20,045 passages (2026-11-29) |
 | Embeddings (Section 4) | Complete: 20,045 passage and 9 subject embeddings (2026-11-29) |
 | Semantic similarity (Section 5) | Complete: document-level scores and corpus and domain summaries (2026-11-29) |
+| Science of reading definitions (Section 6) | Complete: 2,078 mentions, 107 definitions in 69 documents (2026-11-29) |
 
 ## Setup
 
@@ -522,3 +562,11 @@ uv run src/similarity.py
 ```
 
 Computes `S = P @ Q.T` from the saved embeddings, averages each document's passages, and writes the passage and document matrices and the corpus, domain, and corpus-pair summaries to `data/similarity/`, and the per-document report to `document_report.md`.
+
+Science of reading definitions:
+
+```bash
+uv run src/sor_definitions.py
+```
+
+Extracts every mention of "science of reading" from `data/text/`, flags definitions, maps them to the subject areas and framing terms, and writes `data/sor/`.
