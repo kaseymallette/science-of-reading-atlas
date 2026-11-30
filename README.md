@@ -36,10 +36,9 @@ The taxonomy consists of 9 subject areas: the five components identified by the 
 Each subject area is represented by:
 
 - One subject name.
-- One domain-expert-authored definition.
-- Supporting scholarly references.
+- One definition quoted word for word from a published source, with its page.
 
-The subject definitions are established before semantic analysis and are listed, with their supporting research, in [subject_definitions.md](subject_definitions.md).
+Subject areas 1–5 are defined by the National Reading Panel (2000). Duke and Cartwright (2021) does not define subject areas 6–9, so they are defined by the Institute of Education Sciences practice guides for the primary grades (Gersten et al., 2009; Shanahan et al., 2010; Graham et al., 2012; Foorman et al., 2016). Where a source gives no single-sentence definition (vocabulary, assessment), its descriptive sentences on the subject are quoted. The definitions are established before semantic analysis and are listed, with their sources and pages, in [subject_definitions.md](subject_definitions.md).
 
 ## 2. Data Collection
 
@@ -357,29 +356,37 @@ Cosine similarity measures semantic relatedness to the expert-defined subject ar
 
 The pipeline produces a passage-level similarity matrix containing one row per passage and one similarity score per subject area, with passage identifiers linking each observation to its original document.
 
+Each document's score for a subject area is the mean of its passages' scores, so every document counts once regardless of its length.
+
 ### 5.4 Comparison
 
-The primary comparison is across the six corpora: each corpus's distribution of passage similarity scores for each of the 9 subject areas is compared with every other corpus. Each corpus is kept separate in all analyses, so differences within a domain (for example, scholarly research versus scholarly commentary) remain visible.
+The primary comparison is across the six corpora: each corpus's distribution of document scores (50 documents per corpus) for each of the 9 subject areas is compared with every other corpus. Each corpus is kept separate in all analyses, so differences within a domain (for example, scholarly research versus scholarly commentary) remain visible.
 
-Results are also aggregated to the three domains (scholarly, policy, popular press) by pooling each domain's two corpora, to compare domains with each other.
+Results are also aggregated to the three domains (scholarly, policy, popular press) by pooling each domain's two corpora (100 documents per domain), to compare domains with each other. Document scores are also reported one document at a time for close reading.
 
 ### 5.5 Results
 
-`src/similarity.py` writes the passage-level matrix (`data/similarity/passage_similarity.csv`, 20,045 rows) and, for each corpus and each domain, the distribution of each subject area's scores (number of passages and documents, mean, standard deviation, and 10th, 25th, 50th, 75th, and 90th percentiles) to `data/similarity/corpus_summary.csv` and `data/similarity/domain_summary.csv`. `data/similarity/corpus_pairs.csv` lists the difference in mean and median score between every pair of corpora for each subject area.
+`src/similarity.py` writes:
 
-Mean cosine similarity by corpus and subject area:
+- `data/similarity/passage_similarity.csv`: the passage-level matrix (20,045 rows).
+- `data/similarity/document_similarity.csv`: each document's score per subject area, with its title, date, state, number of passages, and highest-scoring subject area (300 rows).
+- `data/similarity/corpus_summary.csv` and `data/similarity/domain_summary.csv`: for each corpus and each domain, the distribution of document scores per subject area (number of documents, mean, standard deviation, minimum, quartiles, and maximum).
+- `data/similarity/corpus_pairs.csv`: the difference in mean and median document score between every pair of corpora for each subject area.
+- [document_report.md](document_report.md): every document's scores, by corpus, with its highest and lowest subject area and the corpus mean.
+
+Mean document score by corpus and subject area:
 
 | Subject area | `SCH` | `SCC` | `LEG` | `LIT` | `PRS` | `PNP` |
 |---|---:|---:|---:|---:|---:|---:|
-| Phonemic Awareness | 0.576 | 0.597 | 0.462 | 0.560 | 0.538 | 0.521 |
-| Phonics | 0.605 | 0.642 | 0.450 | 0.593 | 0.588 | 0.567 |
-| Fluency | 0.625 | 0.648 | 0.454 | 0.608 | 0.605 | 0.587 |
-| Vocabulary | 0.597 | 0.616 | 0.457 | 0.586 | 0.555 | 0.523 |
-| Reading Comprehension | 0.601 | 0.626 | 0.433 | 0.594 | 0.586 | 0.566 |
-| Oral Language | 0.616 | 0.640 | 0.472 | 0.611 | 0.582 | 0.562 |
-| Assessment | 0.625 | 0.624 | 0.489 | 0.636 | 0.606 | 0.583 |
-| Motivation and Engagement | 0.627 | 0.643 | 0.459 | 0.622 | 0.620 | 0.590 |
-| Writing and Spelling | 0.598 | 0.631 | 0.471 | 0.599 | 0.573 | 0.548 |
+| Phonemic Awareness | 0.568 | 0.585 | 0.489 | 0.539 | 0.533 | 0.513 |
+| Phonics | 0.638 | 0.672 | 0.564 | 0.622 | 0.644 | 0.631 |
+| Fluency | 0.642 | 0.669 | 0.543 | 0.609 | 0.628 | 0.615 |
+| Vocabulary | 0.612 | 0.632 | 0.509 | 0.565 | 0.589 | 0.558 |
+| Reading Comprehension | 0.598 | 0.624 | 0.518 | 0.569 | 0.581 | 0.562 |
+| Oral Language | 0.565 | 0.587 | 0.494 | 0.543 | 0.536 | 0.522 |
+| Assessment | 0.645 | 0.638 | 0.604 | 0.651 | 0.635 | 0.613 |
+| Motivation and Engagement | 0.606 | 0.629 | 0.524 | 0.595 | 0.595 | 0.569 |
+| Writing and Spelling | 0.584 | 0.612 | 0.513 | 0.557 | 0.551 | 0.526 |
 
 ## Status
 
@@ -389,7 +396,7 @@ Mean cosine similarity by corpus and subject area:
 | Data collection (Section 2) | Complete: 300 documents, 50 per corpus (2026-11-29) |
 | Text processing (Section 3) | Complete: 20,045 passages (2026-11-29) |
 | Embeddings (Section 4) | Complete: 20,045 passage and 9 subject embeddings (2026-11-29) |
-| Semantic similarity (Section 5) | Complete: passage-level matrix and corpus and domain summaries (2026-11-29) |
+| Semantic similarity (Section 5) | Complete: document-level scores and corpus and domain summaries (2026-11-29) |
 
 ## Setup
 
@@ -514,4 +521,4 @@ Semantic similarity:
 uv run src/similarity.py
 ```
 
-Computes `S = P @ Q.T` from the saved embeddings and writes the passage-level similarity matrix and the corpus, domain, and corpus-pair summaries to `data/similarity/`.
+Computes `S = P @ Q.T` from the saved embeddings, averages each document's passages, and writes the passage and document matrices and the corpus, domain, and corpus-pair summaries to `data/similarity/`, and the per-document report to `document_report.md`.

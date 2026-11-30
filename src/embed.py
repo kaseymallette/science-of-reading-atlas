@@ -69,11 +69,16 @@ def embed_passages() -> None:
 
 
 def load_subjects() -> list[tuple[str, str]]:
-    """(name, definition) for each numbered "## N. Name" section of the markdown."""
+    """(name, definition) for each numbered "## N. Name" section of the markdown.
+
+    The definition is the section's text before its "Source:" line."""
     md = SUBJECTS.read_text(encoding="utf-8")
     sections = re.findall(r"^## \d+\. (.+?)\s*\n(.*?)(?=^## |\Z)", md, re.M | re.S)
-    subjects = [(name.strip(), " ".join(body.split())) for name, body in sections]
-    missing = [name for name, definition in subjects if not definition]
+    subjects = []
+    for name, body in sections:
+        definition = " ".join(re.split(r"^Source:", body, flags=re.M)[0].split())
+        subjects.append((name.strip(), definition))
+    missing = [name for name, d in subjects if not d or d.startswith("PENDING")]
     if missing:
         raise SystemExit(f"Missing definitions in {SUBJECTS.name}: {', '.join(missing)}")
     return subjects

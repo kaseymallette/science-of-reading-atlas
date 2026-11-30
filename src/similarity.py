@@ -4,11 +4,18 @@ S = P @ Q.T: cosine similarity between every passage embedding (P, N x 384) and
 every subject embedding (Q, 9 x 384); both are L2-normalized. Scores are kept
 continuous, with no thresholds or normalization across subjects.
 
+Each document's score for a subject is the mean of its passages' scores, so every
+document counts once regardless of length. Corpora and domains are compared on
+these document scores.
+
 Outputs (data/similarity/):
-    passage_similarity.csv  one row per passage, one score per subject (Section 5.3)
-    corpus_summary.csv      distribution of scores per corpus and subject (Section 5.4)
-    domain_summary.csv      the same, pooling each domain's two corpora
-    corpus_pairs.csv        differences in mean and median between every pair of corpora
+    passage_similarity.csv   one row per passage, one score per subject (Section 5.3)
+    document_similarity.csv  one row per document: mean score per subject
+    corpus_summary.csv       distribution of document scores per corpus and subject
+    domain_summary.csv       the same, pooling each domain's two corpora
+    corpus_pairs.csv         differences in mean and median document score between
+                             every pair of corpora
+and document_report.md, a per-document report for close reading.
 
 Usage:
     uv run src/similarity.py
@@ -25,7 +32,9 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 EMB = DATA / "embeddings"
+MANIFEST = DATA / "manifest.csv"
 OUT = DATA / "similarity"
+REPORT = ROOT / "document_report.md"
 
 # Corpus order and domains (README Section 2.1), keyed by document-ID prefix.
 CORPORA = {
@@ -37,21 +46,20 @@ CORPORA = {
     "PNP": ("Nonprofit newsrooms", "Popular press"),
 }
 DOMAINS = ["Scholarly", "Policy", "Popular press"]
-STAT_FIELDS = ["n_passages", "n_documents", "mean", "sd", "p10", "p25", "median", "p75", "p90"]
+STAT_FIELDS = ["n_documents", "mean", "sd", "min", "p25", "median", "p75", "max"]
 
 
-def describe(scores: np.ndarray, doc_ids: np.ndarray) -> dict:
-    q = np.percentile(scores, [10, 25, 50, 75, 90])
+def describe(scores: np.ndarray) -> dict:
+    q = np.percentile(scores, [0, 25, 50, 75, 100])
     return {
-        "n_passages": len(scores),
-        "n_documents": len(np.unique(doc_ids)),
+        "n_documents": len(scores),
         "mean": round(float(scores.mean()), 4),
         "sd": round(float(scores.std(ddof=1)), 4),
-        "p10": round(float(q[0]), 4),
+        "min": round(float(q[0]), 4),
         "p25": round(float(q[1]), 4),
         "median": round(float(q[2]), 4),
         "p75": round(float(q[3]), 4),
-        "p90": round(float(q[4]), 4),
+        "max": round(float(q[4]), 4),
     }
 
 
@@ -61,39 +69,53 @@ def main() -> None:
     passage_ids = (EMB / "passage_ids.txt").read_text().split()
     subjects = (EMB / "subjects.txt").read_text().strip().split("\n")
     assert P.shape == (len(passage_ids), Q.shape[1]) and Q.shape[0] == len(subjects)
+    manifest = {r["doc_id"]: r for r in csv.DictReader(MANIFEST.open(encoding="utf-8"))}
 
     S = P @ Q.T  # Section 5.1
-    doc_ids = np.array([pid.rsplit("-", 1)[0] for pid in passage_ids])
-    prefixes = np.array([d[:3] for d in doc_ids])
+    passage_docs = np.array([pid.rsplit("-", 1)[0] for pid in passage_ids])
     OUT.mkdir(parents=True, exist_ok=True)
 
     with (OUT / "passage_similarity.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["passage_id", "doc_id", "corpus", "domain", *subjects])
-        for pid, doc, pre, row in zip(passage_ids, doc_ids, prefixes, S):
-            corpus, domain = CORPORA[pre]
+        for pid, doc, row in zip(passage_ids, passage_docs, S):
+            corpus, domain = CORPORA[doc[:3]]
             w.writerow([pid, doc, corpus, domain, *(f"{x:.6f}" for x in row)])
+
+    # Document scores: mean over each document's passages.
+    doc_ids = sorted(set(passage_docs), key=lambda d: (list(CORPORA).index(d[:3]), d))
+    D = np.array([S[passage_docs == d].mean(axis=0) for d in doc_ids])
+    n_passages = {d: int((passage_docs == d).sum()) for d in doc_ids}
+    prefixes = np.array([d[:3] for d in doc_ids])
+    domains = np.array([CORPORA[p][1] for p in prefixes])
+
+    with (OUT / "document_similarity.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["doc_id", "title", "corpus", "domain", "date", "state", "n_passages",
+                    *subjects, "top_subject"])
+        for d, row in zip(doc_ids, D):
+            m = manifest[d]
+            corpus, domain = CORPORA[d[:3]]
+            w.writerow([d, m["title"], corpus, domain, m["date"], m["state"], n_passages[d],
+                        *(f"{x:.6f}" for x in row), subjects[int(row.argmax())]])
 
     corpus_stats: dict[tuple[str, str], dict] = {}
     with (OUT / "corpus_summary.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["corpus", "domain", "subject", *STAT_FIELDS])
         w.writeheader()
         for pre, (corpus, domain) in CORPORA.items():
-            mask = prefixes == pre
             for j, subject in enumerate(subjects):
-                stats = describe(S[mask, j], doc_ids[mask])
+                stats = describe(D[prefixes == pre, j])
                 corpus_stats[(corpus, subject)] = stats
                 w.writerow({"corpus": corpus, "domain": domain, "subject": subject, **stats})
 
-    domain_of = np.array([CORPORA[p][1] for p in prefixes])
     with (OUT / "domain_summary.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["domain", "subject", *STAT_FIELDS])
         w.writeheader()
         for domain in DOMAINS:
-            mask = domain_of == domain
             for j, subject in enumerate(subjects):
                 w.writerow({"domain": domain, "subject": subject,
-                            **describe(S[mask, j], doc_ids[mask])})
+                            **describe(D[domains == domain, j])})
 
     names = [c for c, _ in CORPORA.values()]
     with (OUT / "corpus_pairs.csv").open("w", newline="", encoding="utf-8") as f:
@@ -107,7 +129,41 @@ def main() -> None:
                             round(sa["mean"] - sb["mean"], 4), sa["median"], sb["median"],
                             round(sa["median"] - sb["median"], 4)])
 
-    print(f"S: {S.shape[0]} passages x {S.shape[1]} subjects -> {OUT.relative_to(ROOT)}/")
+    write_report(doc_ids, D, subjects, manifest, n_passages)
+    print(f"{len(doc_ids)} documents x {len(subjects)} subjects -> {OUT.relative_to(ROOT)}/, "
+          f"{REPORT.name}")
+
+
+def write_report(doc_ids, D, subjects, manifest, n_passages) -> None:
+    """Per-document report: each document's mean score per subject, its highest and
+    lowest subject, and its corpus's mean for comparison."""
+    short = [s.replace("Reading ", "").replace(" and ", " & ") for s in subjects]
+    lines = [
+        "# Document Report",
+        "",
+        "Mean cosine similarity of each document's passages to each subject-area "
+        "definition (README Section 5). Every document counts once. Generated by "
+        "`src/similarity.py`.",
+        "",
+    ]
+    prefixes = np.array([d[:3] for d in doc_ids])
+    for pre, (corpus, _) in CORPORA.items():
+        rows = D[prefixes == pre]
+        ids = [d for d in doc_ids if d.startswith(pre)]
+        lines += [f"## {corpus} (`{pre}`)", "",
+                  "| Document | Title | Passages | " + " | ".join(short) + " | Highest | Lowest |",
+                  "|---|---|---:|" + "---:|" * len(subjects) + "---|---|"]
+        for d, row in zip(ids, rows):
+            title = manifest[d]["title"].replace("|", "/")
+            lines.append(
+                f"| {d} | {title} | {n_passages[d]} | "
+                + " | ".join(f"{x:.3f}" for x in row)
+                + f" | {short[int(row.argmax())]} | {short[int(row.argmin())]} |")
+        mean = rows.mean(axis=0)
+        lines.append(f"| **Corpus mean** | | | " + " | ".join(f"**{x:.3f}**" for x in mean)
+                     + f" | {short[int(mean.argmax())]} | {short[int(mean.argmin())]} |")
+        lines.append("")
+    REPORT.write_text("\n".join(lines), encoding="utf-8")
 
 
 if __name__ == "__main__":
