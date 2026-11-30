@@ -39,7 +39,7 @@ Each subject area is represented by:
 - One domain-expert-authored definition.
 - Supporting scholarly references.
 
-The subject definitions are established before semantic analysis.
+The subject definitions are established before semantic analysis and are listed, with their supporting research, in [subject_definitions.md](subject_definitions.md).
 
 ## 2. Data Collection
 
@@ -326,6 +326,8 @@ Generate one embedding per document passage using the same model and encoding pr
 
 L2-normalize all subject and passage embeddings.
 
+Subject names and definitions are read from the numbered sections of `subject_definitions.md`. Embeddings are computed on CPU in batches of 64, and the model revision used is recorded in `data/embeddings/model.json`. Embedding matrices (`data/embeddings/`) are not committed to the repository.
+
 ## 5. Semantic Similarity
 
 ### 5.1 Cosine Similarity
@@ -368,7 +370,7 @@ Results are also aggregated to the three domains (scholarly, policy, popular pre
 | Subject areas (Section 1) | Complete |
 | Data collection (Section 2) | Complete: 300 documents, 50 per corpus (2026-11-29) |
 | Text processing (Section 3) | Complete: 20,045 passages (2026-11-29) |
-| Embeddings (Section 4) | Not started |
+| Embeddings (Section 4) | Complete: 20,045 passage and 9 subject embeddings (2026-11-29) |
 | Semantic similarity (Section 5) | Not started |
 
 ## Setup
@@ -478,3 +480,12 @@ uv run src/segment.py
 ```
 
 `extract_text.py` extracts the text of every document in the manifest to `data/text/<doc_id>.txt` and writes `data/text_extraction.csv`. `segment.py` splits the texts into passages and writes `data/passages.csv` (the first run downloads the `BAAI/bge-small-en-v1.5` tokenizer from Hugging Face).
+
+Embeddings:
+
+```bash
+uv run src/embed.py passages
+uv run src/embed.py subjects
+```
+
+`passages` encodes every passage in `data/passages.csv` and saves `data/embeddings/passages.npy` (one row per passage, in the order of `passage_ids.txt`). `subjects` encodes each `Subject name: Subject definition` from `subject_definitions.md` and saves `data/embeddings/subjects.npy`; it stops if any definition is blank.
