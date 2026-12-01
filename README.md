@@ -155,61 +155,6 @@ Selected articles per year:
 
 **State literacy (`LIT`).** One document per state: the state department of education's literacy plan, or its closest statewide literacy guidance document, chosen by hand (not screened). Indiana, Minnesota, and North Carolina were saved by the researchers because their sites block automated downloads.
 
-Documents per state (50 of 50 states):
-
-| State | Laws in inventory | Selected law | Enacted | Document | State literacy document | Document |
-|---|---|---|---|---|---|---|
-| Alabama | 13 | HB 430 | 2023 | LEG-001 | Alabama Literacy Act Implementation Guide | LIT-001 |
-| Alaska | 1 | HB 114 | 2022 | LEG-002 | Alaska Literacy Blueprint | LIT-002 |
-| Arizona | 13 | SB 1502 | 2025 | LEG-003 | Arizona State Literacy Instruction Plan (2024) | LIT-003 |
-| Arkansas | 17 | SB 206 | 2025 | LEG-004 | Arkansas District Literacy Plan Improvement and Requirements (2021) | LIT-004 |
-| California | 19 | SB 101 | 2025 | LEG-005 | California Comprehensive State Literacy Plan | LIT-005 |
-| Colorado | 16 | SB 25-200 | 2025 | LEG-006 | Colorado Literacy | LIT-006 |
-| Connecticut | 14 | SB 14 | 2024 | LEG-007 | Connecticut's K-3 Literacy Strategy | LIT-007 |
-| Delaware | 9 | HB 304 | 2022 | LEG-008 | Delaware Early Literacy Plan 2025-2028 | LIT-008 |
-| Florida | 30 | CS/CS/HB 1255 | 2025 | LEG-009 | Florida Literacy Policy and Initiatives | LIT-009 |
-| Georgia | 9 | HB 307 | 2025 | LEG-010 | Georgia Unified Literacy Plan (SBOE Rule 160-4-2-.40) | LIT-010 |
-| Hawaii | 0 | HB 1891 | 2026 | LEG-050 | Hawaii Comprehensive Literacy State Development Plan | LIT-011 |
-| Idaho | 10 | S 1069 | 2025 | LEG-011 | 2026 Idaho Comprehensive Literacy Plan | LIT-012 |
-| Illinois | 11 | SB 1672 | 2025 | LEG-012 | Illinois Comprehensive Literacy Plan (2024) | LIT-013 |
-| Indiana | 19 | SB 0358 | 2025 | LEG-013 | Indiana's Priorities for Early Literacy | LIT-014 |
-| Iowa | 9 | HF 2545 | 2024 | LEG-014 | Iowa Comprehensive State Literacy Plan Brief 2024-2032 | LIT-015 |
-| Kansas | 7 | HB 438 | 2024 | LEG-015 | Kansas Education Framework for Literacy | LIT-016 |
-| Kentucky | 15 | HB 240 | 2025 | LEG-016 | Fulfilling the KyMTSS Vision of Equitable Literacy Access | LIT-017 |
-| Louisiana | 22 | SB 336 | 2024 | LEG-017 | Louisiana Comprehensive Literacy Plan | LIT-018 |
-| Maine | 2 | HP 981 | 2023 | LEG-018 | Maine State Literacy Action Plan (2025) | LIT-019 |
-| Maryland | 7 | HB 0475 | 2024 | LEG-019 | Maryland Comprehensive Literacy Policy | LIT-020 |
-| Massachusetts | 2 | H 4227 | 2025 | LEG-048 | Massachusetts Early Literacy Screening Guidance | LIT-021 |
-| Michigan | 15 | SB 0567 | 2024 | LEG-020 | Michigan Science of Reading Professional Learning Statewide Implementation Plan | LIT-022 |
-| Minnesota | 8 | HF 5 | 2025 | LEG-021 | Minnesota READ Act K-3 Screening Tool Review Criteria | LIT-023 |
-| Mississippi | 10 | SB 2681 | 2024 | LEG-022 | Mississippi Comprehensive Literacy Plan | LIT-024 |
-| Missouri | 9 | MO SB 68 | 2025 | LEG-023 | Missouri Comprehensive Literacy Guidance | LIT-025 |
-| Montana | 3 | HB 338 | 2025 | LEG-024 | Montana Comprehensive Literacy Project Narrative | LIT-026 |
-| Nebraska | 5 | LB 1284 | 2024 | LEG-025 | Nebraska Literacy Project Plan and Overview | LIT-027 |
-| Nevada | 12 | SB 460 | 2025 | LEG-026 | Nevada Department of Education Announces Release of Revised State Literacy Plan | LIT-028 |
-| New Hampshire | 2 | HB 1015 | 2024 | LEG-027 | New Hampshire Technical Advisory: HB 1015 Literacy | LIT-029 |
-| New Jersey | 1 | A 2288 | 2024 | LEG-028 | New Jersey Literacy Framework | LIT-030 |
-| New Mexico | 8 | HB 156 | 2025 | LEG-029 | New Mexico Statewide Literacy Framework (2026) | LIT-031 |
-| New York | 4 | A.2687 | 2025 | LEG-030 | New York State Literacy Initiative: Science of Reading: What Is It? (Brief 1 of 7) | LIT-032 |
-| North Carolina | 6 | SB 387 | 2021 | LEG-031 | North Carolina 2026-27 Comprehensive Plan for Reading Achievement | LIT-033 |
-| North Dakota | 4 | HB 1231 | 2023 | LEG-032 | North Dakota Comprehensive Literacy State Development Application Narrative | LIT-034 |
-| Ohio | 10 | HB 101 | 2024 | LEG-033 | Ohio's Plan to Raise Literacy Achievement | LIT-035 |
-| Oklahoma | 13 | SB 841 | 2025 | LEG-034 | Oklahoma Literacy for All Comprehensive Literacy Plan (2024) | LIT-036 |
-| Oregon | 4 | SB 141 | 2025 | LEG-035 | Oregon's Early Literacy Framework (2023) | LIT-037 |
-| Pennsylvania | 4 | SB 801 | 2024 | LEG-036 | Pennsylvania State Literacy Plan | LIT-038 |
-| Rhode Island | 3 | HB 7164 | 2022 | LEG-037 | Rhode Island Comprehensive Literacy Guidance | LIT-039 |
-| South Carolina | 3 | SB 0418 | 2024 | LEG-038 | South Carolina State Reading Plan 2024-2025 | LIT-040 |
-| South Dakota | 1 | HB 1175 | 2020 | LEG-039 | South Dakota Literacy Framework | LIT-041 |
-| Tennessee | 5 | SB 2163 | 2022 | LEG-040 | Tennessee's Commitment to Early Literacy | LIT-042 |
-| Texas | 12 | HB 3928 | 2023 | LEG-041 | 2025 Texas State Literacy Plan | LIT-043 |
-| Utah | 21 | HB 76 | 2025 | LEG-042 | Utah Early Literacy Handbook | LIT-044 |
-| Vermont | 3 | HB 480 | 2025 | LEG-043 | Vermont Review and Recommendations for Universal Reading Screeners (2025) | LIT-045 |
-| Virginia | 35 | SB 955 | 2025 | LEG-044 | Virginia Literacy Updates | LIT-046 |
-| Washington | 6 | SB 5167 | 2025 | LEG-049 | Washington State Literacy Framework K-6 (2026) | LIT-047 |
-| West Virginia | 3 | HB 5158 | 2024 | LEG-045 | West Virginia Policy Brief: Science of Reading | LIT-048 |
-| Wisconsin | 5 | SB 45 | 2025 | LEG-046 | Wisconsin Act 20 Early Literacy Remediation Plan Toolkit | LIT-049 |
-| Wyoming | 3 | SF 0013 | 2025 | LEG-047 | Wyoming K-3 Literacy Guidance Framework (2024) | LIT-050 |
-
 ### 2.6 Screening
 
 Criteria that can be verified from source metadata (document type, language, date, open-access status, enactment status, and state) are checked automatically.
