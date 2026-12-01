@@ -1,0 +1,73 @@
+state,corpus,uses_science_of_reading,documents,min,mean,max
+Georgia,Scholarly research,yes,8,0.594,0.633,0.662
+Georgia,Scholarly research,no,42,0.531,0.617,0.687
+Georgia,Scholarly commentary,yes,48,0.565,0.640,0.687
+Georgia,Scholarly commentary,no,2,0.619,0.619,0.619
+Georgia,State legislation,yes,20,0.474,0.592,0.660
+Georgia,State legislation,no,30,0.450,0.565,0.694
+Georgia,State literacy,yes,39,0.582,0.640,0.681
+Georgia,State literacy,no,11,0.549,0.610,0.675
+Georgia,Trade press,yes,27,0.564,0.648,0.708
+Georgia,Trade press,no,23,0.559,0.609,0.641
+Georgia,Nonprofit newsrooms,yes,46,0.556,0.616,0.702
+Georgia,Nonprofit newsrooms,no,4,0.554,0.599,0.627
+Kansas,Scholarly research,yes,8,0.639,0.672,0.710
+Kansas,Scholarly research,no,42,0.619,0.679,0.722
+Kansas,Scholarly commentary,yes,48,0.625,0.701,0.745
+Kansas,Scholarly commentary,no,2,0.688,0.698,0.708
+Kansas,State legislation,yes,20,0.470,0.598,0.678
+Kansas,State legislation,no,30,0.450,0.574,0.706
+Kansas,State literacy,yes,39,0.590,0.664,0.728
+Kansas,State literacy,no,11,0.556,0.639,0.702
+Kansas,Trade press,yes,27,0.609,0.688,0.769
+Kansas,Trade press,no,23,0.601,0.663,0.719
+Kansas,Nonprofit newsrooms,yes,46,0.594,0.656,0.750
+Kansas,Nonprofit newsrooms,no,4,0.642,0.659,0.670
+North Carolina,Scholarly research,yes,8,0.634,0.661,0.685
+North Carolina,Scholarly research,no,42,0.607,0.669,0.712
+North Carolina,Scholarly commentary,yes,48,0.614,0.691,0.736
+North Carolina,Scholarly commentary,no,2,0.648,0.674,0.699
+North Carolina,State legislation,yes,20,0.505,0.622,0.694
+North Carolina,State legislation,no,30,0.478,0.598,0.730
+North Carolina,State literacy,yes,39,0.601,0.673,0.719
+North Carolina,State literacy,no,11,0.586,0.648,0.701
+North Carolina,Trade press,yes,27,0.594,0.688,0.776
+North Carolina,Trade press,no,23,0.578,0.646,0.702
+North Carolina,Nonprofit newsrooms,yes,46,0.583,0.651,0.723
+North Carolina,Nonprofit newsrooms,no,4,0.622,0.644,0.655
+Oklahoma,Scholarly research,yes,8,0.609,0.637,0.668
+Oklahoma,Scholarly research,no,42,0.580,0.644,0.698
+Oklahoma,Scholarly commentary,yes,48,0.581,0.663,0.711
+Oklahoma,Scholarly commentary,no,2,0.617,0.644,0.671
+Oklahoma,State legislation,yes,20,0.464,0.591,0.671
+Oklahoma,State legislation,no,30,0.442,0.569,0.706
+Oklahoma,State literacy,yes,39,0.595,0.649,0.687
+Oklahoma,State literacy,no,11,0.555,0.623,0.683
+Oklahoma,Trade press,yes,27,0.568,0.647,0.713
+Oklahoma,Trade press,no,23,0.561,0.622,0.671
+Oklahoma,Nonprofit newsrooms,yes,46,0.543,0.621,0.692
+Oklahoma,Nonprofit newsrooms,no,4,0.596,0.624,0.638
+South Carolina,Scholarly research,yes,8,0.599,0.631,0.657
+South Carolina,Scholarly research,no,42,0.556,0.629,0.682
+South Carolina,Scholarly commentary,yes,48,0.600,0.663,0.706
+South Carolina,Scholarly commentary,no,2,0.636,0.644,0.652
+South Carolina,State legislation,yes,20,0.445,0.554,0.627
+South Carolina,State legislation,no,30,0.412,0.529,0.644
+South Carolina,State literacy,yes,39,0.569,0.623,0.719
+South Carolina,State literacy,no,11,0.523,0.588,0.666
+South Carolina,Trade press,yes,27,0.606,0.651,0.705
+South Carolina,Trade press,no,23,0.556,0.633,0.697
+South Carolina,Nonprofit newsrooms,yes,46,0.554,0.622,0.690
+South Carolina,Nonprofit newsrooms,no,4,0.577,0.607,0.640
+Combined,Scholarly research,yes,8,0.659,0.701,0.731
+Combined,Scholarly research,no,42,0.647,0.710,0.762
+Combined,Scholarly commentary,yes,48,0.673,0.732,0.766
+Combined,Scholarly commentary,no,2,0.695,0.717,0.739
+Combined,State legislation,yes,20,0.506,0.630,0.710
+Combined,State legislation,no,30,0.481,0.606,0.736
+Combined,State literacy,yes,39,0.641,0.703,0.780
+Combined,State literacy,no,11,0.606,0.671,0.746
+Combined,Trade press,yes,27,0.650,0.715,0.760
+Combined,Trade press,no,23,0.604,0.693,0.744
+Combined,Nonprofit newsrooms,yes,46,0.619,0.683,0.752
+Combined,Nonprofit newsrooms,no,4,0.641,0.669,0.699

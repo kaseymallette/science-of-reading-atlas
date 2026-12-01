@@ -2,7 +2,7 @@
 
 Cosine similarity with this model is not on a 0-to-1 "percent" scale: any two
 English texts score well above 0. To give the corpus scores a floor to compare
-against, this scores six short passages on topics unrelated to reading (written
+against, this scores ten short passages on topics unrelated to reading (written
 for this purpose, about the length of a median corpus passage, 167 words) against
 the 10 definitions, using the same model and settings as the corpus (src/embed.py).
 
@@ -101,6 +101,53 @@ UNRELATED = {
         "over billions of years. Much more massive stars follow a different path, fusing "
         "heavier elements until the core collapses in a supernova explosion that can leave "
         "behind a neutron star or a black hole."),
+    "Gardening": (
+        "Tomatoes grow best in full sun with at least six to eight hours of direct light each "
+        "day. Before planting, work a few inches of compost into the soil and test the pH, "
+        "aiming for slightly acidic conditions between six and seven. Set transplants deeper "
+        "than they grew in their pots, burying part of the stem, because tomatoes form roots "
+        "along any buried section and develop a stronger base. Space plants about two feet "
+        "apart to allow air to circulate, which helps prevent fungal diseases such as early "
+        "blight. Water deeply at the base of the plant rather than on the leaves, and keep the "
+        "soil evenly moist to avoid cracked fruit and blossom end rot. A layer of straw mulch "
+        "conserves moisture and keeps soil from splashing onto the lower leaves. Stake or cage "
+        "indeterminate varieties early, and pinch off suckers to direct energy toward fruit. "
+        "Harvest when the fruit is fully colored but still firm."),
+    "Travel": (
+        "The coastal road south of the city winds along cliffs above the ocean, with pullouts "
+        "every few miles where travelers can stop to watch the waves crash against the rocks "
+        "below. Plan to leave early in the morning, before the fog lifts and traffic builds, "
+        "and allow a full day for the drive even though the distance is under two hundred "
+        "miles. The small harbor town at the halfway point has a handful of seafood "
+        "restaurants, a lighthouse that is open for tours on weekends, and a short trail to a "
+        "beach where seals gather in the spring. Gas stations are scarce along the most remote "
+        "stretch, so fill the tank before leaving town. Lodging books up months ahead during "
+        "the summer, but campgrounds in the state park often have openings on weeknights. "
+        "Bring layers, since temperatures can swing twenty degrees between the foggy coast and "
+        "the sunny inland valleys."),
+    "Music": (
+        "A symphony orchestra is divided into four sections: strings, woodwinds, brass, and "
+        "percussion. The strings, including violins, violas, cellos, and double basses, form "
+        "the largest group and usually carry the main melodic lines. Woodwinds such as flutes, "
+        "oboes, clarinets, and bassoons add color and often play solo passages. The brass "
+        "section, with trumpets, horns, trombones, and tuba, provides power at climactic "
+        "moments, while timpani, cymbals, and other percussion instruments mark rhythm and "
+        "accent. The conductor stands in front of the ensemble, setting the tempo with the "
+        "right hand and shaping dynamics and phrasing with the left. Before a concert, the "
+        "principal oboist sounds a single pitch so the rest of the orchestra can tune. A "
+        "typical symphony has four movements that contrast in tempo and character, often "
+        "ending with a fast and energetic finale."),
+    "Plumbing": (
+        "A running toilet usually means water is leaking from the tank into the bowl, wasting "
+        "hundreds of gallons a day. Start by removing the tank lid and checking the flapper, the "
+        "rubber seal at the bottom of the tank. If it is warped, cracked, or covered in mineral "
+        "buildup, it will not seal properly against the flush valve. Turn off the water supply "
+        "at the valve behind the toilet, flush to empty the tank, and unhook the old flapper "
+        "from the overflow tube. Take it to a hardware store to find a matching replacement, "
+        "then attach the new one and adjust the chain so it has just a little slack. If the "
+        "water level is too high and spills into the overflow tube, lower the float on the "
+        "fill valve. Turn the water back on, let the tank refill, and listen for any hissing "
+        "that would indicate a continuing leak."),
 }
 
 

@@ -1,0 +1,13 @@
+corpus,uses_science_of_reading,documents,min,mean,max
+Scholarly research,yes,8,0.590,0.631,0.665
+Scholarly research,no,42,0.582,0.641,0.684
+Scholarly commentary,yes,48,0.629,0.679,0.735
+Scholarly commentary,no,2,0.660,0.668,0.676
+State legislation,yes,20,0.444,0.552,0.622
+State legislation,no,30,0.412,0.531,0.641
+State literacy,yes,39,0.570,0.624,0.769
+State literacy,no,11,0.529,0.586,0.661
+Trade press,yes,27,0.601,0.653,0.718
+Trade press,no,23,0.548,0.628,0.674
+Nonprofit newsrooms,yes,46,0.548,0.628,0.695
+Nonprofit newsrooms,no,4,0.572,0.593,0.612
