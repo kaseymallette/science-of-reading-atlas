@@ -391,6 +391,64 @@ Mean document score by corpus and subject area:
 
 The science of reading score is not a subject area, so it is not counted as a document's highest or lowest subject area.
 
+## 6. Science of Reading
+
+Three experiments on the science of reading score alone. The full results, with charts, the top 10 documents, and each definition quoted, are in [sor_presentation.md](sor_presentation.md) (written by `src/sor_experiments.py`).
+
+### 6.1 Experiment 1: The Floor
+
+Ten passages on topics unrelated to reading (weather, cooking, baseball, and so on) were scored against the science of reading definition (Petscher et al., 2020, and The Reading League, 2022) to show what an unrelated text scores. They scored 0.280 to 0.482 (mean 0.392). Every corpus scores well above that:
+
+| Corpus | Min | Mean | Max |
+|---|---:|---:|---:|
+| Scholarly research | 0.582 | 0.639 | 0.684 |
+| Scholarly commentary | 0.629 | 0.678 | 0.735 |
+| State legislation | 0.412 | 0.539 | 0.641 |
+| State literacy | 0.529 | 0.616 | 0.769 |
+| Trade press | 0.548 | 0.641 | 0.718 |
+| Nonprofit newsrooms | 0.548 | 0.626 | 0.695 |
+
+### 6.2 Experiment 2: Documents That Use the Term
+
+Documents that use the term "science of reading" compared with documents that do not:
+
+| Corpus | Uses the term | Mean | Does not use it | Mean |
+|---|---:|---:|---:|---:|
+| Scholarly research | 8 | 0.631 | 42 | 0.641 |
+| Scholarly commentary | 48 | 0.679 | 2 | 0.668 |
+| State legislation | 20 | 0.552 | 30 | 0.531 |
+| State literacy | 39 | 0.624 | 11 | 0.586 |
+| Trade press | 27 | 0.653 | 23 | 0.628 |
+| Nonprofit newsrooms | 46 | 0.628 | 4 | 0.593 |
+
+In five corpora, documents that use the term score higher. In scholarly research, documents that do not use the term score as high as or higher than those that do.
+
+![Number of documents that use the term and that do not, by corpus](data/sor/experiment2_counts.png)
+
+![Mean similarity of documents that use the term and documents that do not](data/sor/experiment2_used.png)
+
+### 6.3 Experiment 3: State Definitions
+
+The definition was replaced with each of five states' legislative definitions (Georgia, Kansas, North Carolina, Oklahoma, South Carolina), then with one combined definition that includes everything in the five, each element once. Mean similarity by corpus:
+
+| Corpus | Georgia | Kansas | North Carolina | Oklahoma | South Carolina | **Combined** |
+|---|---:|---:|---:|---:|---:|---:|
+| Scholarly research | 0.619 | 0.678 | 0.667 | 0.643 | 0.630 | **0.709** |
+| Scholarly commentary | 0.639 | 0.701 | 0.691 | 0.662 | 0.662 | **0.732** |
+| State legislation | 0.575 | 0.584 | 0.608 | 0.577 | 0.539 | **0.616** |
+| State literacy | 0.633 | 0.658 | 0.668 | 0.643 | 0.615 | **0.696** |
+| Trade press | 0.630 | 0.677 | 0.669 | 0.636 | 0.643 | **0.705** |
+| Nonprofit newsrooms | 0.615 | 0.657 | 0.650 | 0.621 | 0.621 | **0.682** |
+| *Unrelated passages* | *0.375* | *0.383* | *0.392* | *0.370* | *0.390* | *0.428* |
+
+![Combined state definition: documents that use the term vs. documents that do not](data/sor/experiment3_combined.png)
+
+### 6.4 Findings
+
+The first definition describes the science of reading as a body of research; the combined state definition names its components (oral language, phonological and phonemic awareness, phonics and decoding, spelling, fluency, vocabulary, and comprehension). When we defined the science of reading by its components, the way state legislatures do, every type of document, from research to policy to press, matched the definition more closely, and by about twice as much as unrelated text did.
+
+*Note: The unrelated passages also rose (mean 0.392 to 0.428, +0.036), so part of the rise comes from a longer, more detailed definition. Every corpus rose more than that (+0.053 to +0.080).*
+
 ## Status
 
 | Step | Status |
@@ -400,6 +458,7 @@ The science of reading score is not a subject area, so it is not counted as a do
 | Text processing (Section 3) | Complete: 20,045 passages (2026-11-29) |
 | Embeddings (Section 4) | Complete: 20,045 passage embeddings; 9 subject and 1 science of reading embeddings (2026-11-30) |
 | Semantic similarity (Section 5) | Complete: document-level scores and corpus and domain summaries (2026-11-29) |
+| Science of reading (Section 6) | Complete: three experiments, [sor_presentation.md](sor_presentation.md) (2026-11-30) |
 
 ## Setup
 
@@ -525,3 +584,12 @@ uv run src/similarity.py
 ```
 
 Computes `S = P @ Q.T` from the saved embeddings, averages each document's passages, and writes the passage and document matrices and the corpus, domain, and corpus-pair summaries to `data/similarity/`, and the per-document report to `document_report.md`.
+
+Science of reading experiments:
+
+```bash
+uv run src/baseline.py
+uv run src/sor_experiments.py
+```
+
+`baseline.py` scores ten unrelated passages against the definitions and writes `data/similarity/baseline.csv`. `sor_experiments.py` runs the three science of reading experiments and writes `sor_presentation.md`, with its charts and tables in `data/sor/`.
